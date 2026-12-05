@@ -109,7 +109,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--brand", help="Only this brand (default: all in config/brands.json)")
     ap.add_argument("--days", type=float, default=2, help="How far back to collect (default 2)")
-    ap.add_argument("--max-pages", type=int, default=30, help="Requests per query, 100 posts each")
+    ap.add_argument("--max-pages", type=int, default=80,
+                    help="Requests per query, 100 posts each (busy brands reach about 2,000 posts a day)")
     ap.add_argument("--sleep", type=float, default=1.0, help="Seconds between requests")
     args = ap.parse_args()
 
