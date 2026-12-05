@@ -51,9 +51,15 @@ BATCH_SIZE = 20
 MAX_REQUESTS_PER_RUN = 300        # stays well inside the free tier's daily limit
 MIN_SECONDS_BETWEEN_CALLS = 4.5   # free tier allows about 15 requests a minute
 MAX_CHARS = 1200
-PROMPT_VERSION = "live-v1"
+PROMPT_VERSION = "live-v2"
+EMOTIONS = ["joy", "excitement", "gratitude", "surprise", "none",
+            "disappointment", "frustration", "anger", "sadness", "fear"]
+STANCES = ["favour", "against", "neutral", "not_applicable"]
+INTENTS = ["none", "cancel", "switch", "buy_or_try", "recommend"]
+EXTRA = ["emotion", "stance", "intent", "competitor", "sarcasm", "aspects_detail"]
 
-PROMPT = """You label public social media posts for a brand-monitoring dashboard.
+PROMPT = """You label public social media posts for a public-sentiment dashboard.
+The topic is: {brand}.
 For each post, return:
 - is_opinion: true if the author expresses a view, experience, question or complaint
   that relates to {brand}. false for adverts, deals, shop listings, automatic
@@ -62,6 +68,18 @@ For each post, return:
 - sentiment: the overall tone the author expresses (positive, neutral or negative).
   Use neutral for questions, announcements, factual posts or mixed posts with no clear lean.
 - aspect: the main subject of the post, one of: {aspects}.
+- aspects_detail: every subject the post gives a view on (at most 3), each with its own
+  sentiment. "Love the app, hate the price" gives features_ux positive and pricing negative.
+- emotion: the strongest emotion the author shows, one of: {emotions}.
+- stance: is the author for or against {brand} itself (for a company or product: do they
+  favour using it; for an issue or policy: do they support it)? One of: {stances}.
+  Use not_applicable when the post takes no position.
+- intent: does the author say they will act? cancel (stop using or leave), switch (move to
+  a named alternative), buy_or_try (start, buy or try), recommend (tell others to use it),
+  or none.
+- competitor: the alternative they mention switching to or comparing with, as a short
+  name, or an empty string.
+- sarcasm: true if the literal words mean the opposite of what the author means.
 Return one JSON object per post, using the same id.
 
 Posts:
@@ -71,7 +89,7 @@ POST_COLUMNS = [
     "id", "brand", "platform", "community", "query", "created_date", "date_is_estimated",
     "text", "vader_compound", "vader_label", "aspect", "is_opinion",
     "sentiment_label", "sentiment_source",
-]
+] + EXTRA
 
 
 def stable_rank(post_id: str) -> int:
@@ -102,7 +120,8 @@ def merge_sample(brand: str, fresh: pd.DataFrame) -> pd.DataFrame:
                 .groupby("created_date", group_keys=False).head(SAMPLE_PER_DAY)
                 .drop(columns="_rank"))
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
-    both = both[both["created_date"] >= cutoff]
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    both = both[(both["created_date"] >= cutoff) & (both["created_date"] <= today)]   # no made-up future dates
     both["sentiment_label"] = both["sentiment_label"].fillna("pending")
     both["sentiment_source"] = both["sentiment_source"].fillna("pending")
     return both.sort_values(["created_date", "id"]).reset_index(drop=True)
@@ -129,8 +148,18 @@ class Labeller:
             "id": {"type": "STRING"},
             "is_opinion": {"type": "BOOLEAN"},
             "sentiment": {"type": "STRING", "enum": LABELS},
-            "aspect": {"type": "STRING", "enum": ASPECTS}},
-            "required": ["id", "is_opinion", "sentiment", "aspect"]}}
+            "aspect": {"type": "STRING", "enum": ASPECTS},
+            "aspects_detail": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+                "aspect": {"type": "STRING", "enum": ASPECTS},
+                "sentiment": {"type": "STRING", "enum": LABELS}},
+                "required": ["aspect", "sentiment"]}},
+            "emotion": {"type": "STRING", "enum": EMOTIONS},
+            "stance": {"type": "STRING", "enum": STANCES},
+            "intent": {"type": "STRING", "enum": INTENTS},
+            "competitor": {"type": "STRING"},
+            "sarcasm": {"type": "BOOLEAN"}},
+            "required": ["id", "is_opinion", "sentiment", "aspect", "aspects_detail", "emotion",
+                         "stance", "intent", "competitor", "sarcasm"]}}
 
     def call(self, prompt: str):
         if self.requests >= self.max_requests:
@@ -161,40 +190,54 @@ def load_cache() -> pd.DataFrame:
     if CACHE_PATH.exists():
         c = pd.read_csv(CACHE_PATH, dtype={"id": str})
         return c[(c["model"] == MODEL) & (c["prompt_version"] == PROMPT_VERSION)]
-    return pd.DataFrame(columns=["id", "gemini_label", "aspect", "is_opinion", "model", "prompt_version"])
+    return pd.DataFrame(columns=["id", "gemini_label", "aspect", "is_opinion", *EXTRA, "model", "prompt_version"])
 
 
-def label_pending(samples: dict[str, pd.DataFrame], max_requests: int) -> tuple[int, str]:
+def label_pending(samples: dict[str, pd.DataFrame], max_requests: int,
+                  batch_size: int = BATCH_SIZE) -> tuple[int, str]:
     cache = load_cache()
     todo = {b: d[~d["id"].isin(cache["id"])] for b, d in samples.items()}
     if sum(len(d) for d in todo.values()) == 0:
         return 0, "nothing to label"
+    # Newest day first, taking brands in turn, so that if the quota runs out
+    # every brand has its most recent days labelled.
+    jobs = []
+    for brand, d in todo.items():
+        for day, g in d.groupby("created_date"):
+            for start in range(0, len(g), batch_size):
+                jobs.append((day, brand, g.iloc[start:start + batch_size]))
+    jobs.sort(key=lambda j: j[0], reverse=True)
     lab = Labeller(max_requests)
     done, note = 0, "all labelled"
     try:
-        for brand, d in todo.items():
-            d = d.sort_values("created_date", ascending=False)   # newest first
-            for start in range(0, len(d), BATCH_SIZE):
-                batch = d.iloc[start:start + BATCH_SIZE]
-                payload = json.dumps([{"id": r.id, "text": str(r.text)[:MAX_CHARS]} for r in batch.itertuples()],
-                                     ensure_ascii=False)
-                resp = lab.call(PROMPT.format(brand=brand, aspects=", ".join(ASPECTS), posts=payload))
-                try:
-                    items = json.loads(resp.text)
-                except (json.JSONDecodeError, TypeError):
-                    continue
-                ids = set(batch["id"])
-                rows = {str(it["id"]): {"id": str(it["id"]), "gemini_label": it["sentiment"],
-                                        "aspect": it["aspect"], "is_opinion": bool(it["is_opinion"]),
-                                        "model": MODEL, "prompt_version": PROMPT_VERSION}
-                        for it in items if str(it.get("id")) in ids
-                        and it.get("sentiment") in LABELS and it.get("aspect") in ASPECTS}
-                if rows:
-                    out = pd.DataFrame(rows.values())
-                    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-                    out.to_csv(CACHE_PATH, mode="a", header=not CACHE_PATH.exists(), index=False)
-                    done += len(out)
-            print(f"  {brand}: labelling done")
+        for _day, brand, batch in jobs:
+            payload = json.dumps([{"id": r.id, "text": str(r.text)[:MAX_CHARS]} for r in batch.itertuples()],
+                                 ensure_ascii=False)
+            resp = lab.call(PROMPT.format(brand=brand, aspects=", ".join(ASPECTS), emotions=", ".join(EMOTIONS),
+                                          stances=", ".join(STANCES), posts=payload))
+            try:
+                items = json.loads(resp.text)
+            except (json.JSONDecodeError, TypeError):
+                continue
+            ids = set(batch["id"])
+            rows = {str(it["id"]): {"id": str(it["id"]), "gemini_label": it["sentiment"],
+                                    "aspect": it["aspect"], "is_opinion": bool(it["is_opinion"]),
+                                    "emotion": it.get("emotion", "none"), "stance": it.get("stance", "not_applicable"),
+                                    "intent": it.get("intent", "none"),
+                                    "competitor": str(it.get("competitor") or "").strip()[:40],
+                                    "sarcasm": bool(it.get("sarcasm", False)),
+                                    "aspects_detail": ";".join(f"{a['aspect']}:{a['sentiment']}"
+                                                               for a in (it.get("aspects_detail") or [])[:3]
+                                                               if a.get("aspect") in ASPECTS and a.get("sentiment") in LABELS),
+                                    "model": MODEL, "prompt_version": PROMPT_VERSION}
+                    for it in items if str(it.get("id")) in ids
+                    and it.get("sentiment") in LABELS and it.get("aspect") in ASPECTS}
+            if rows:
+                out = pd.DataFrame(rows.values())
+                CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+                out.to_csv(CACHE_PATH, mode="a", header=not CACHE_PATH.exists(), index=False)
+                done += len(out)
+        print(f"  labelling done: {lab.requests} requests")
     except QuotaExhausted as e:
         note = f"stopped early: {e}; the rest wait for the next run"
         print(f"  {note}")
@@ -202,10 +245,10 @@ def label_pending(samples: dict[str, pd.DataFrame], max_requests: int) -> tuple[
 
 
 def apply_labels(samples: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
-    cache = load_cache()[["id", "gemini_label", "aspect", "is_opinion"]].drop_duplicates("id", keep="last")
+    cache = load_cache()[["id", "gemini_label", "aspect", "is_opinion", *EXTRA]].drop_duplicates("id", keep="last")
     out = {}
     for brand, d in samples.items():
-        d = d.drop(columns=["aspect", "is_opinion"]).merge(cache, on="id", how="left")
+        d = d.drop(columns=["aspect", "is_opinion", *EXTRA], errors="ignore").merge(cache, on="id", how="left")
         has = d["gemini_label"].notna()
         d["sentiment_label"] = d["gemini_label"].where(has, "pending")
         d["sentiment_source"] = has.map({True: "gemini", False: "pending"})
@@ -218,6 +261,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-label", action="store_true", help="Skip Gemini labelling")
     ap.add_argument("--max-requests", type=int, default=MAX_REQUESTS_PER_RUN)
+    ap.add_argument("--batch-size", type=int, default=BATCH_SIZE,
+                    help="Posts per Gemini request (a larger batch is useful for a backfill)")
     args = ap.parse_args()
 
     brands = [b["name"] for b in json.loads(CONFIG.read_text(encoding="utf-8"))["brands"]]
@@ -234,7 +279,7 @@ def main() -> None:
     counts.to_csv(COUNTS_PATH, index=False)
 
     samples = {b: merge_sample(b, prepared[b]) for b in brands}
-    labelled, note = (0, "labelling skipped") if args.no_label else label_pending(samples, args.max_requests)
+    labelled, note = (0, "labelling skipped") if args.no_label else label_pending(samples, args.max_requests, args.batch_size)
     samples = apply_labels(samples)
 
     status = {"updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

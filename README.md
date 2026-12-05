@@ -1,8 +1,10 @@
-# Social Listening Dashboard
+# Public Sentiment Monitor
 
-What people are saying about Spotify, Netflix and Apple Music on Bluesky and YouTube, collected and labelled by AI every day, for free.
+What people feel about any topic on Bluesky and YouTube, how it changes, and which events caused the jumps. Collected and labelled by AI every day, for free. Started with Spotify, Netflix and Apple Music.
 
-**Dashboard:** https://prans-code.github.io/spotify-social-listening-demo/
+**Research question:** does public sentiment on social media track real-world events, and can cheap sentiment tools be trusted to measure it?
+
+**Main page:** https://prans-code.github.io/spotify-social-listening-demo/ · **Technical view:** https://prans-code.github.io/spotify-social-listening-demo/technical.html
 
 **Streamlit app (with live AI questions):** https://spotify-social-listening-demo-n7nv2yqjzfxfc92cnqtk4n.streamlit.app
 
@@ -14,15 +16,17 @@ The brands are examples chosen because they attract a lot of public discussion. 
 
 - **Collects** public Bluesky posts and YouTube comments about each brand once a day (GitHub Actions).
 - **Samples** up to 200 posts per brand per day at random, while counting every post collected.
-- **Labels** each sampled post with Gemini: is it an opinion at all, what is its sentiment, and what is it about.
+- **Labels** each sampled post with Gemini: is it an opinion at all, its sentiment, emotion, stance (for or against the topic), any plan to act (cancel, switch, buy, recommend, and which competitor), sarcasm, and a sentiment for each subject it mentions.
+- **Finds events:** flags days when the number of Bluesky posts, or the share of negative or positive opinions, jumps far above the previous 14 days; Gemini explains each one from that day's posts and matches it to news headlines from GDELT (with the Guardian as a backup).
 - **Publishes** a static dashboard on GitHub Pages: overview, trends, drivers, a post explorer, period comparison, AI summaries and answers.
 - **Adds companies on request:** the "Suggest a company" button opens a GitHub form that anyone signed in to GitHub can fill in. The AI proposes search terms (up to 5 requests a day, to protect the free AI quota), the owner approves them with `/approve`, and the company appears on the dashboard within about 10 minutes. Only the owner's `/approve` changes anything.
 
-Three pages:
+Four pages:
 
 | Page | What it shows |
 |---|---|
-| `docs/index.html` | Live dashboard: last 30 days of sampled Bluesky and YouTube posts |
+| `docs/index.html` | Main page: headline, mood over time with events, praise and complaints by subject, emotions, plans to act, mood calendar, example posts, AI weekly brief |
+| `docs/technical.html` | Technical view: every labelled post with filters, explorer, topics, drivers, period comparison, AI versus VADER |
 | `docs/archive.html` | Reddit archive: 2,113 posts about Spotify, Netflix and Nike, February 2025 to February 2026 (no longer updated) |
 | `docs/method.html` | About the method: collection, sampling, labelling, AI versus VADER, limits |
 
@@ -79,6 +83,7 @@ The daily pipeline needs two free keys, set as environment variables (on Windows
 
 - `GEMINI_API_KEY`: from Google AI Studio. Use a project without billing to stay on the free tier.
 - `YOUTUBE_API_KEY`: from Google Cloud Console, with the YouTube Data API v3 enabled.
+- `GUARDIAN_API_KEY` (optional): a free non-commercial developer key from the Guardian's Open Platform, used only when GDELT returns no news.
 
 On GitHub, add both as repository secrets (Settings, Secrets and variables, Actions). The Streamlit app's AI questions also read `GEMINI_API_KEY`, or `.streamlit/secrets.toml` (git-ignored).
 
@@ -89,7 +94,9 @@ pip install -r requirements-pipeline.txt
 python -I scripts/collect_bluesky.py          # last 2 days of Bluesky posts -> data/raw/live/
 python -I scripts/collect_youtube.py          # recent YouTube comments -> data/raw/live/
 python -I src/live_update.py                  # count, sample, label -> data/live/
-python -I src/export_dashboard.py             # live page -> docs/index.html
+python -I src/events.py                       # detect, explain and match events -> data/live/events.json
+python -I src/build_monitor.py                # main page -> docs/index.html
+python -I src/export_dashboard.py             # technical view -> docs/technical.html
 python -I src/build_method_page.py            # -> docs/method.html
 ```
 
@@ -102,7 +109,9 @@ config/brands.json                  brands and their search terms (the Add a com
 scripts/collect_bluesky.py          Bluesky public search, walks back by date
 scripts/collect_youtube.py          YouTube Data API v3 comments
 src/live_update.py                  daily count, sample and Gemini labelling
-src/export_dashboard.py             builds docs/index.html or docs/archive.html from src/dashboard_template.html
+src/build_monitor.py                builds docs/index.html (main page) from src/monitor_template.html
+src/export_dashboard.py             builds docs/technical.html or docs/archive.html from src/dashboard_template.html
+src/events.py                       event detection, AI explanations, news matching
 src/build_method_page.py            builds docs/method.html
 src/brand_requests.py               AI proposal and approval for new companies
 data/live/                          sampled, labelled live posts, daily counts, label cache, status
