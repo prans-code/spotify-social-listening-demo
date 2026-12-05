@@ -1,0 +1,1544 @@
+{
+ "generated_utc": "2026-12-05T15:11:08Z",
+ "method": {
+  "baseline_days": 14,
+  "volume_z": 3.0,
+  "volume_ratio": 1.5,
+  "share_z": 3.0,
+  "share_rise": 0.1,
+  "min_opinions": 30
+ },
+ "brands": {
+  "Spotify": {
+   "series": [
+    {
+     "date": "2026-11-04",
+     "volume": 384,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-05",
+     "volume": 560,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-06",
+     "volume": 839,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-07",
+     "volume": 469,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-08",
+     "volume": 432,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-09",
+     "volume": 568,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-10",
+     "volume": 617,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-11",
+     "volume": 599,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-12",
+     "volume": 654,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-13",
+     "volume": 738,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-14",
+     "volume": 459,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-15",
+     "volume": 436,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-16",
+     "volume": 556,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-17",
+     "volume": 600,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-18",
+     "volume": 615,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-19",
+     "volume": 582,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-20",
+     "volume": 747,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-21",
+     "volume": 521,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-22",
+     "volume": 499,
+     "opinions": 61,
+     "positive": 21,
+     "neutral": 15,
+     "negative": 25
+    },
+    {
+     "date": "2026-11-23",
+     "volume": 581,
+     "opinions": 57,
+     "positive": 21,
+     "neutral": 11,
+     "negative": 25
+    },
+    {
+     "date": "2026-11-24",
+     "volume": 1474,
+     "opinions": 133,
+     "positive": 31,
+     "neutral": 26,
+     "negative": 76
+    },
+    {
+     "date": "2026-11-25",
+     "volume": 773,
+     "opinions": 82,
+     "positive": 22,
+     "neutral": 24,
+     "negative": 36
+    },
+    {
+     "date": "2026-11-26",
+     "volume": 525,
+     "opinions": 51,
+     "positive": 18,
+     "neutral": 9,
+     "negative": 24
+    },
+    {
+     "date": "2026-11-27",
+     "volume": 644,
+     "opinions": 57,
+     "positive": 28,
+     "neutral": 14,
+     "negative": 15
+    },
+    {
+     "date": "2026-11-28",
+     "volume": 474,
+     "opinions": 50,
+     "positive": 13,
+     "neutral": 18,
+     "negative": 19
+    },
+    {
+     "date": "2026-11-29",
+     "volume": 580,
+     "opinions": 85,
+     "positive": 31,
+     "neutral": 14,
+     "negative": 40
+    },
+    {
+     "date": "2026-11-30",
+     "volume": 690,
+     "opinions": 87,
+     "positive": 22,
+     "neutral": 33,
+     "negative": 32
+    },
+    {
+     "date": "2026-12-01",
+     "volume": 1110,
+     "opinions": 81,
+     "positive": 22,
+     "neutral": 31,
+     "negative": 28
+    },
+    {
+     "date": "2026-12-02",
+     "volume": 8528,
+     "opinions": 153,
+     "positive": 57,
+     "neutral": 55,
+     "negative": 41
+    },
+    {
+     "date": "2026-12-03",
+     "volume": 5660,
+     "opinions": 146,
+     "positive": 46,
+     "neutral": 63,
+     "negative": 37
+    },
+    {
+     "date": "2026-12-04",
+     "volume": 2358,
+     "opinions": 116,
+     "positive": 42,
+     "neutral": 42,
+     "negative": 32
+    },
+    {
+     "date": "2026-12-05",
+     "volume": 645,
+     "opinions": 109,
+     "positive": 33,
+     "neutral": 40,
+     "negative": 36
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-24",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 5.4,
+       "value": 1474,
+       "usual": 590
+      }
+     ],
+     "score": 5.4,
+     "news": [
+      {
+       "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+       "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+       "source": "theguardian.com",
+       "date": "20261125",
+       "image": "https://media.guim.co.uk/b8638ee431643455ce8b3251c145e5241b067c0a/1120_0_5600_4480/500.jpg"
+      },
+      {
+       "title": "Which gaming headsets are worth the cost? I put 20 to the test – here are the best for 2026",
+       "url": "https://www.theguardian.com/thefilter/2026/nov/25/best-gaming-headsets-tested-uk",
+       "source": "theguardian.com",
+       "date": "20261125",
+       "image": "https://media.guim.co.uk/3a276f2e93b202239afa2ec435374399390e14f5/0_0_5000_4000/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Tidal ban on AI music drives users to leave Spotify",
+      "summary": "Users discussed canceling their Spotify subscriptions and switching to Tidal after Tidal announced a complete ban on AI-generated music. The conversation spiked as people criticized Spotify's handling of AI content and artist compensation.",
+      "trigger": "Tidal banning AI-generated music",
+      "confidence": "high"
+     },
+     "news_match": [
+      0
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 10.3,
+       "value": 8528,
+       "usual": 598
+      }
+     ],
+     "score": 10.3,
+     "news": [
+      {
+       "title": "Looking For Your Spotify Twin ? These Websites Are Trying to Help",
+       "url": "https://www.today.com/popculture/music/find-spotify-audio-twin-wrapped-2026-rcna612587",
+       "source": "today.com",
+       "date": "20261203",
+       "image": ""
+      },
+      {
+       "title": "Who is your Spotify Wrapped Audio Twin ?",
+       "url": "https://www.kens5.com/article/news/nation-world/audio-twin-spotify-wrapped-2026/507-1a7f5c80-093e-425c-a280-da12b08990cd",
+       "source": "kens5.com",
+       "date": "20261203",
+       "image": "https://media.kens5.com/assets/CCT/images/cb21928f-f051-48fd-93a5-393a5c3ed2bf/20241204T140223/cb21928f-f051-48fd-93a5-393a5c3ed2bf_1920x1080.jpg"
+      },
+      {
+       "title": "Bad Bunny Sets Spotify Record With Fifth Year As Most - Streamed Artist Worldwide",
+       "url": "https://allhiphop.com/news/bad-bunny-sets-spotify-record-with-fifth-year-as-most-streamed-artist-worldwide/",
+       "source": "allhiphop.com",
+       "date": "20261203",
+       "image": "https://allhiphop.com/wp-content/uploads/2026/02/Bad-Bunny-1.jpg"
+      },
+      {
+       "title": "A song about Chicago tops Spotify Wrapped four years after its debut",
+       "url": "https://www.fox32chicago.com/news/song-about-chicago-tops-spotify-wrapped-four-years-after-its-debut",
+       "source": "fox32chicago.com",
+       "date": "20261203",
+       "image": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/12/1280/720/gettyimages-2228148163-scaled-e1796246961728.jpg?ve=1&tl=1"
+      },
+      {
+       "title": "Folks are discovering Metro Vancouver cities thanks to Spotify Wrapped | Daily Hive",
+       "url": "https://dailyhive.com/vancouver/metro-vancouver-spotify-wrapped",
+       "source": "dailyhive.com",
+       "date": "20261203",
+       "image": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/spotify-vancouver.jpg?format=auto"
+      },
+      {
+       "title": "Sophie Bickerdike to host Harrogate songwriting retreat",
+       "url": "https://www.yorkpress.co.uk/news/26773634.sophie-bickerdike-host-harrogate-songwriting-retreat/",
+       "source": "yorkpress.co.uk",
+       "date": "20261201",
+       "image": "https://www.yorkpress.co.uk/resources/images/21778889.jpg?type=og-image&xType=0&yType=212"
+      },
+      {
+       "title": "Maine radio station plays 24 hours of Mariah Christmas classic",
+       "url": "https://www.koco.com/article/mariah-carey-christmas-song-maine-radio-station-24-hours/74589388",
+       "source": "koco.com",
+       "date": "20261203",
+       "image": "https://kubrick.htvapps.com/htv-prod/images/dcd0266f-2122-4ad3-8a2b-e40cfe288e2f.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop"
+      },
+      {
+       "title": "Apple Music Replay is out with Ella Langley dominating the charts",
+       "url": "https://www.wtkr.com/entertainment/apple-music-replay-is-out-with-ella-langley-dominating-the-charts",
+       "source": "wtkr.com",
+       "date": "20261201",
+       "image": "https://ewscripps.brightspotcdn.com/c6/37/7d693f6b446c82e6f14343631307/single-2026-11-30t135834-351.jpg"
+      },
+      {
+       "title": "Rockstar Spent More on GTA 6 Music Licenses than Clair Obscur Cost to Develop",
+       "url": "https://www.dualshockers.com/rockstar-spent-more-on-gta-6-music-licenses-than-clair-obscur-cost-to-develop/",
+       "source": "dualshockers.com",
+       "date": "20261203",
+       "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/c0663f7e30db5677-gta-6-jason-lucia-car-and-guns.jpg?&fit=crop"
+      },
+      {
+       "title": "The Spotify Wrapped 2026 Stats for Over 40 Rock + Metal Bands",
+       "url": "https://95rockfm.com/ixp/366/p/spotify-wrapped-2026-stats-rock-metal-bands-wendys/",
+       "source": "95rockfm.com",
+       "date": "20261203",
+       "image": "https://townsquare.media/site/366/files/2026/12/attachment-social-image-366-2026-12-02-13-46-44.jpg?&q=75&format=natural"
+      },
+      {
+       "title": "What the Supreme Court Bill 21 ruling means for Charter rights",
+       "url": "https://www.theglobeandmail.com/podcasts/the-decibel/article-what-the-supreme-courts-bill-21-ruling-means-for-charter-rights/",
+       "source": "theglobeandmail.com",
+       "date": "20261201",
+       "image": "https://www.theglobeandmail.com/resizer/v2/MZFJY76FZNCLXOPO7N3Q2HIUQ4.JPG?auth=73bc917fbdad259ba8feb944268d0fc5c4e88ddadb28c30321d51433c4b880af&quality=80&smart=true"
+      },
+      {
+       "title": "The Issue : Year in Music , Measles , Council Reduction , More | Theissue",
+       "url": "https://www.nashvillescene.com/podcast/theissue/the-issue-episode-1-year-in-music/article_a5418c07-0bc6-42c7-a404-6ae78ceded9e.html",
+       "source": "nashvillescene.com",
+       "date": "20261203",
+       "image": "https://bloximages.newyork1.vip.townnews.com/nashvillescene.com/content/tncms/assets/v3/editorial/a/54/a5418c07-0bc6-42c7-a404-6ae78ceded9e/6b10a38732b42.preview.jpg?crop=1920%2C1008%2C0%2C35"
+      }
+     ],
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Spotify Wrapped release drives surge in public discussion.",
+      "summary": "Users flooded social media to share, critique, and react to their annual Spotify Wrapped music statistics. The massive spike in posts clearly centers around this yearly release event.",
+      "trigger": "Spotify Wrapped release",
+      "confidence": "high"
+     },
+     "news_match": [
+      0,
+      1,
+      3,
+      4,
+      9
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 7.0,
+       "value": 5660,
+       "usual": 612
+      }
+     ],
+     "score": 7.0,
+     "news": [
+      {
+       "title": "Spotify Wrapped is an embarrassment for Australia. It’s time to let Vance Joy’s Riptide go",
+       "url": "https://www.theguardian.com/music/2026/dec/03/spotify-wrapped-2026-an-embarrassment-for-australia-time-to-let-vance-joy-riptide-go",
+       "source": "theguardian.com",
+       "date": "20261202",
+       "image": "https://media.guim.co.uk/6599212cc7d015066c3af1a1adfdf737a7292350/372_0_2498_1999/500.jpg"
+      },
+      {
+       "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
+       "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+       "source": "theguardian.com",
+       "date": "20261202",
+       "image": "https://media.guim.co.uk/1f7fe2851392197c2c43b1dfe8815d0b2abd0c65/67_0_1365_1092/500.jpg"
+      },
+      {
+       "title": "Cross Roads album review – delightful, and even surprising, transcriptions via a Russian filter",
+       "url": "https://www.theguardian.com/music/2026/dec/03/cross-roads-album-review-federico-colli",
+       "source": "theguardian.com",
+       "date": "20261203",
+       "image": "https://media.guim.co.uk/ae83da243b3a06bdd0d43db225e2dc96aa7aaf42/560_0_5600_4480/500.jpg"
+      },
+      {
+       "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
+       "url": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/3869408f979d4b9063b6fa7a0ddb5dd54f9d8aa9/0_303_3761_3009/500.jpg"
+      },
+      {
+       "title": "Morning Mail: Supermarket prices leaving shoppers worse off; more ball-tampering allegations; and the PM’s reading list",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/03/morning-mail-thursday-ntwnfb",
+       "source": "theguardian.com",
+       "date": "20261202",
+       "image": "https://media.guim.co.uk/f2ed389fe545b2cff9bf082f8401c5f2e0acd39d/283_869_2372_1898/500.jpg"
+      },
+      {
+       "title": "Digested week: Jilly v Jackie, Sussex v Wales. Which side to choose? | Emma Brockes",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/7e3d55320da34c75ad21aa494b1d4210c8c94a53/85_0_2577_2062/500.jpg"
+      },
+      {
+       "title": "The best Christmas gifts in the UK for kids under 11 – as chosen by children (and parents)",
+       "url": "https://www.theguardian.com/thefilter/2026/dec/03/best-christmas-gifts-kids-under-11-uk",
+       "source": "theguardian.com",
+       "date": "20261203",
+       "image": "https://media.guim.co.uk/bc06c826c1c8427a32916091a1ba1e82e9c5bd71/0_1_4000_3200/500.jpg"
+      },
+      {
+       "title": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic",
+       "url": "https://www.theguardian.com/music/2026/dec/04/hippest-christmas-album-flop-ze-records",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/f30ac4f64fe6759941e51cde966b0aa6e2696ee7/119_0_2594_2075/500.jpg"
+      },
+      {
+       "title": "Brentford 1-1 Arsenal, Aston Villa 2-1 Everton, Chelsea 2-1 C Palace and more: Premier League – as it happened",
+       "url": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
+       "source": "theguardian.com",
+       "date": "20261202",
+       "image": "https://media.guim.co.uk/17928f3aa8aa7684bc5a9ac68d7ff45665ae6aec/456_0_3542_2833/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Spotify Wrapped release sparks massive discussion and humorous user sharing on Bluesky",
+      "summary": "Users flooded Bluesky to share, joke about, and critique their annual Spotify Wrapped results, focusing on quirky metrics like music listening age and sound twins. The topic drove a massive surge in posts as people compared their personalized stats or expressed frustration with the platform.",
+      "trigger": "Spotify Wrapped release",
+      "confidence": "high"
+     },
+     "news_match": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 3.1,
+       "value": 2358,
+       "usual": 667
+      }
+     ],
+     "score": 3.1,
+     "news": [
+      {
+       "title": "Cross Roads album review – delightful, and even surprising, transcriptions via a Russian filter",
+       "url": "https://www.theguardian.com/music/2026/dec/03/cross-roads-album-review-federico-colli",
+       "source": "theguardian.com",
+       "date": "20261203",
+       "image": "https://media.guim.co.uk/ae83da243b3a06bdd0d43db225e2dc96aa7aaf42/560_0_5600_4480/500.jpg"
+      },
+      {
+       "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
+       "url": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/3869408f979d4b9063b6fa7a0ddb5dd54f9d8aa9/0_303_3761_3009/500.jpg"
+      },
+      {
+       "title": "Chelsea 3-0 Liverpool: Premier League – as it happened",
+       "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
+       "source": "theguardian.com",
+       "date": "20261205",
+       "image": "https://media.guim.co.uk/c1e22a98dc2e5c293a09a2d2673244fa20ca2e3d/284_0_2094_1676/500.jpg"
+      },
+      {
+       "title": "Digested week: Jilly v Jackie, Sussex v Wales. Which side to choose? | Emma Brockes",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/7e3d55320da34c75ad21aa494b1d4210c8c94a53/85_0_2577_2062/500.jpg"
+      },
+      {
+       "title": "The best Christmas gifts in the UK for kids under 11 – as chosen by children (and parents)",
+       "url": "https://www.theguardian.com/thefilter/2026/dec/03/best-christmas-gifts-kids-under-11-uk",
+       "source": "theguardian.com",
+       "date": "20261203",
+       "image": "https://media.guim.co.uk/bc06c826c1c8427a32916091a1ba1e82e9c5bd71/0_1_4000_3200/500.jpg"
+      },
+      {
+       "title": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic",
+       "url": "https://www.theguardian.com/music/2026/dec/04/hippest-christmas-album-flop-ze-records",
+       "source": "theguardian.com",
+       "date": "20261204",
+       "image": "https://media.guim.co.uk/f30ac4f64fe6759941e51cde966b0aa6e2696ee7/119_0_2594_2075/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian"
+    }
+   ]
+  },
+  "Netflix": {
+   "series": [
+    {
+     "date": "2026-11-04",
+     "volume": 282,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-05",
+     "volume": 672,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-06",
+     "volume": 863,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-07",
+     "volume": 618,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-08",
+     "volume": 605,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-09",
+     "volume": 778,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-10",
+     "volume": 766,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-11",
+     "volume": 683,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-12",
+     "volume": 742,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-13",
+     "volume": 881,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-14",
+     "volume": 666,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-15",
+     "volume": 628,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-16",
+     "volume": 800,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-17",
+     "volume": 851,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-18",
+     "volume": 836,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-19",
+     "volume": 809,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-20",
+     "volume": 786,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-21",
+     "volume": 702,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-22",
+     "volume": 594,
+     "opinions": 156,
+     "positive": 56,
+     "neutral": 59,
+     "negative": 41
+    },
+    {
+     "date": "2026-11-23",
+     "volume": 712,
+     "opinions": 112,
+     "positive": 45,
+     "neutral": 38,
+     "negative": 29
+    },
+    {
+     "date": "2026-11-24",
+     "volume": 823,
+     "opinions": 121,
+     "positive": 37,
+     "neutral": 43,
+     "negative": 41
+    },
+    {
+     "date": "2026-11-25",
+     "volume": 784,
+     "opinions": 123,
+     "positive": 42,
+     "neutral": 40,
+     "negative": 41
+    },
+    {
+     "date": "2026-11-26",
+     "volume": 1119,
+     "opinions": 136,
+     "positive": 38,
+     "neutral": 37,
+     "negative": 61
+    },
+    {
+     "date": "2026-11-27",
+     "volume": 745,
+     "opinions": 133,
+     "positive": 57,
+     "neutral": 42,
+     "negative": 34
+    },
+    {
+     "date": "2026-11-28",
+     "volume": 854,
+     "opinions": 131,
+     "positive": 52,
+     "neutral": 32,
+     "negative": 47
+    },
+    {
+     "date": "2026-11-29",
+     "volume": 1071,
+     "opinions": 145,
+     "positive": 41,
+     "neutral": 41,
+     "negative": 63
+    },
+    {
+     "date": "2026-11-30",
+     "volume": 1081,
+     "opinions": 137,
+     "positive": 41,
+     "neutral": 45,
+     "negative": 51
+    },
+    {
+     "date": "2026-12-01",
+     "volume": 1330,
+     "opinions": 119,
+     "positive": 45,
+     "neutral": 35,
+     "negative": 39
+    },
+    {
+     "date": "2026-12-02",
+     "volume": 1298,
+     "opinions": 117,
+     "positive": 47,
+     "neutral": 36,
+     "negative": 34
+    },
+    {
+     "date": "2026-12-03",
+     "volume": 1338,
+     "opinions": 121,
+     "positive": 45,
+     "neutral": 43,
+     "negative": 33
+    },
+    {
+     "date": "2026-12-04",
+     "volume": 1348,
+     "opinions": 116,
+     "positive": 37,
+     "neutral": 36,
+     "negative": 43
+    },
+    {
+     "date": "2026-12-05",
+     "volume": 550,
+     "opinions": 131,
+     "positive": 55,
+     "neutral": 43,
+     "negative": 33
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-26",
+     "signals": [
+      {
+       "type": "negative",
+       "z": 3.3,
+       "value": 0.449,
+       "usual": 0.297,
+       "n": 136
+      }
+     ],
+     "score": 3.3,
+     "news": [
+      {
+       "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
+       "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/e950713adce8a6d4dab1da011ae77f4d4b1547fe/600_0_6000_4802/500.jpg"
+      },
+      {
+       "title": "Hulu for $5 a month, HBO Max for $5.49 and all the other Cyber Monday streaming deals",
+       "url": "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals",
+       "source": "theguardian.com",
+       "date": "20261126",
+       "image": "https://media.guim.co.uk/c4f5de8ae476eec4f875c88cb8b714b4cc1be166/435_0_1351_1081/500.jpg"
+      },
+      {
+       "title": "14th review – Ava DuVernay takes on a bully president and his viper’s-nest court of Maga sycophants",
+       "url": "https://www.theguardian.com/film/2026/nov/25/14th-review-ava-duvernay-takes-on-a-bully-president-and-his-vipers-nest-court-of-maga-sycophants",
+       "source": "theguardian.com",
+       "date": "20261125",
+       "image": "https://media.guim.co.uk/e4eed72071cfce7ebee12d57062be46c40bb7c64/141_0_2497_1997/500.jpg"
+      },
+      {
+       "title": "Pride and Prejudice to Trinity: the seven best shows to stream this week",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/the-seven-best-shows-to-stream-this-week",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/9ce695554c1c9df1e526d40a6fe8d27794a38a5c/1519_682_7157_5730/500.jpg"
+      },
+      {
+       "title": "14th to The Brutalist: the seven best films to watch on TV this week",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/the-seven-best-films-to-watch-on-tv-this-week",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/3e2bae0a68b6061db47976c380e8604814339203/675_40_3665_2932/500.jpg"
+      },
+      {
+       "title": "In Waves review – love, grief and surfing at heart of profoundly moving animated tale ",
+       "url": "https://www.theguardian.com/film/2026/nov/25/in-waves-review-love-grief-and-surfing-at-heart-of-profoundly-moving-animated-tale",
+       "source": "theguardian.com",
+       "date": "20261125",
+       "image": "https://media.guim.co.uk/e38e315d6935238b8fc62ecddcf384cf8dbce0d0/1276_0_2007_1606/500.jpg"
+      },
+      {
+       "title": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made ",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/b7cbcddc32e72d9136a6bd96ada1baebec1f1a9b/551_80_1986_1589/500.jpg"
+      },
+      {
+       "title": "TV tonight: cuteness to the max in the Dog House Christmas special",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tv-tonight-cuteness-to-the-max-in-the-dog-house-christmas-special",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/60732dc5f1d6bc41755f5cd027779bb17b9a4d82/1467_1412_3966_3173/500.jpg"
+      },
+      {
+       "title": "IRL Black Friday was a horrifying spectacle. I miss it so much | Dave Schilling",
+       "url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/a6cf028c5b5b7c8083748372fc5cfb6194c51fa6/0_0_3000_2400/500.jpg"
+      },
+      {
+       "title": "Trump claims revised economic data shows pre-midterms figures were ‘fake’ | First Thing",
+       "url": "https://www.theguardian.com/us-news/2026/nov/27/first-thing-trump-claims-revised-economic-data-shows-pre-midterms-figures-were-fake",
+       "source": "theguardian.com",
+       "date": "20261127",
+       "image": "https://media.guim.co.uk/d353cb095aa9f29016163b4d205052437ed22b8a/1957_817_3659_2927/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Netflix NFL live broadcast and pre-game coverage draw viewer complaints",
+      "summary": "Users expressed frustration over technical issues, poor pre-game shows, and commercial interruptions during a live NFL game streamed on Netflix. This discussion stood out due to a sharp increase in negative sentiment compared to normal levels.",
+      "trigger": "Live NFL streaming broadcast on Netflix",
+      "confidence": "medium"
+     },
+     "news_match": []
+    },
+    {
+     "date": "2026-12-01",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 3.2,
+       "value": 1330,
+       "usual": 816
+      }
+     ],
+     "score": 3.2,
+     "news": [
+      {
+       "title": "5 Best New Netflix Series To Binge - Watch This Week ( Nov 30 – Dec 4 , 2026 )",
+       "url": "https://screenrant.com/best-new-netflix-shows-to-watch-week-november-30-2026/",
+       "source": "screenrant.com",
+       "date": "20261130",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/tv-binge-guide-33.jpg?&fit=crop"
+      },
+      {
+       "title": "Box Office :  Cliff Booth  Bombs",
+       "url": "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
+       "source": "deadline.com",
+       "date": "20261202",
+       "image": "https://deadline.com/wp-content/uploads/2026/10/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0612753.jpg"
+      },
+      {
+       "title": "Disney Stock Climbs to Highest Level Since April 2022 as Netflix Lead Shrinks",
+       "url": "https://econotimes.com/Disney-Stock-Climbs-to-Highest-Level-Since-April-2022-as-Netflix-Lead-Shrinks-1782310",
+       "source": "econotimes.com",
+       "date": "20261201",
+       "image": "https://f1.econotimes.com/article-media/articles/3c64f53c31d952d58aca1f374c5ba95d851b2e1f38e906aa6f88b4951d9dff79.webp"
+      },
+      {
+       "title": "Netflix New 12 - Part Hard Sci - Fi Thriller Is Officially a Global Streaming Hit",
+       "url": "https://movieweb.com/fool-night-sci-fi-stream-netflix-november-2026/",
+       "source": "movieweb.com",
+       "date": "20261130",
+       "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/09/netflix-sci-fi-series-scavengers-reign-binge-in-one-day.jpg?&fit=crop"
+      },
+      {
+       "title": "Netflix Bans Streaming Of Pakistani Drama In India",
+       "url": "https://www.gulte.com/movienews/445377/netflix-bans-streaming-of-pakistani-drama-in-india",
+       "source": "gulte.com",
+       "date": "20261130",
+       "image": "https://cdn.gulte.com/wp-content/uploads/2026/05/Netflix-free-.jpg"
+      },
+      {
+       "title": "10 Best Movies Leaving Netflix This Week , Including Zero Dark Thirty",
+       "url": "https://screenrant.com/best-movies-leaving-netflix-this-week-november-30/",
+       "source": "screenrant.com",
+       "date": "20261130",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/chris-pratt-looking-serious-as-justin-in-zero-dark-thirty.jpg?&fit=crop"
+      },
+      {
+       "title": "All 16 Episodes Of Netflix  Supernatural Meets DBZ  Series Are Flawless From Start To Finish",
+       "url": "https://screenrant.com/devil-may-cry-netflix-perfect-start-to-finish/",
+       "source": "screenrant.com",
+       "date": "20261202",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/death-holding-his-scythe-in-supernatural.jpg?&fit=crop"
+      },
+      {
+       "title": "C Is for Cancellation : Dueling Petitions Erupt Over Netflix Ms . Rachel",
+       "url": "https://twitchy.com/rickrobinson/2026/12/01/c-is-for-cancellation-dueling-petitions-erupt-over-netflixs-ms-rachel-n2434925",
+       "source": "twitchy.com",
+       "date": "20261201",
+       "image": "https://media.townhall.com/cdn/hodl/tw/images/up/2026/82/5c9cc0f9-1183-4b4b-8f14-7396faaeae4a-1200x630.jpg"
+      },
+      {
+       "title": "The Hunting Wive Season 2 Sex Scenes , Audience Reactions",
+       "url": "https://www.indiewire.com/features/commentary/the-hunting-wives-season-2-sex-scenes-audience-reaction-1235231776/",
+       "source": "indiewire.com",
+       "date": "20261202",
+       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/TCDHUWI_ZX049.jpg"
+      },
+      {
+       "title": "UK mulls unpopular  Netflix tax  to raise money for BBC license fee",
+       "url": "https://www.washingtonexaminer.com/news/world/4817340/uk-government-netflix-tax-bbc-license-fee-funding/",
+       "source": "washingtonexaminer.com",
+       "date": "20261201",
+       "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26219655260687.jpg"
+      },
+      {
+       "title": "Netflix to appeal over fine for David sculpture penis joke",
+       "url": "https://www.philstar.com/lifestyle/on-the-radar/2026/12/02/2574126/netflix-appeal-over-fine-david-sculpture-penis-joke",
+       "source": "philstar.com",
+       "date": "20261202",
+       "image": "https://media.philstar.com/photos/2026/12/02/afp2024021934jr668v1midresitalyartmichelangelodavidcleaning_2026-12-02_09-12-34.jpg"
+      },
+      {
+       "title": "Netflix Most Romantic Anime of 2026 Finally Delivers the Moment Fans Have Waited 2 Years For",
+       "url": "https://comicbook.com/anime/feature/netflixs-most-romantic-series-of-2026-finally-delivers-the-moment-fans-have-waited-2-years-for/",
+       "source": "comicbook.com",
+       "date": "20261130",
+       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Blue-Box-Netflix.jpg"
+      }
+     ],
+     "news_source": "GDELT"
+    }
+   ]
+  },
+  "Apple Music": {
+   "series": [
+    {
+     "date": "2026-11-04",
+     "volume": 348,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-05",
+     "volume": 653,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-06",
+     "volume": 733,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-07",
+     "volume": 661,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-08",
+     "volume": 609,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-09",
+     "volume": 715,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-10",
+     "volume": 674,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-11",
+     "volume": 667,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-12",
+     "volume": 538,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-13",
+     "volume": 793,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-14",
+     "volume": 669,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-15",
+     "volume": 633,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-16",
+     "volume": 667,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-17",
+     "volume": 886,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-18",
+     "volume": 704,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-19",
+     "volume": 703,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-20",
+     "volume": 738,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-21",
+     "volume": 667,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-11-22",
+     "volume": 701,
+     "opinions": 6,
+     "positive": 2,
+     "neutral": 2,
+     "negative": 2
+    },
+    {
+     "date": "2026-11-23",
+     "volume": 644,
+     "opinions": 30,
+     "positive": 17,
+     "neutral": 9,
+     "negative": 4
+    },
+    {
+     "date": "2026-11-24",
+     "volume": 765,
+     "opinions": 52,
+     "positive": 21,
+     "neutral": 13,
+     "negative": 18
+    },
+    {
+     "date": "2026-11-25",
+     "volume": 711,
+     "opinions": 38,
+     "positive": 29,
+     "neutral": 4,
+     "negative": 5
+    },
+    {
+     "date": "2026-11-26",
+     "volume": 623,
+     "opinions": 30,
+     "positive": 22,
+     "neutral": 1,
+     "negative": 7
+    },
+    {
+     "date": "2026-11-27",
+     "volume": 684,
+     "opinions": 39,
+     "positive": 19,
+     "neutral": 7,
+     "negative": 13
+    },
+    {
+     "date": "2026-11-28",
+     "volume": 660,
+     "opinions": 34,
+     "positive": 27,
+     "neutral": 4,
+     "negative": 3
+    },
+    {
+     "date": "2026-11-29",
+     "volume": 684,
+     "opinions": 45,
+     "positive": 27,
+     "neutral": 9,
+     "negative": 9
+    },
+    {
+     "date": "2026-11-30",
+     "volume": 943,
+     "opinions": 64,
+     "positive": 41,
+     "neutral": 14,
+     "negative": 9
+    },
+    {
+     "date": "2026-12-01",
+     "volume": 1368,
+     "opinions": 60,
+     "positive": 31,
+     "neutral": 20,
+     "negative": 9
+    },
+    {
+     "date": "2026-12-02",
+     "volume": 1654,
+     "opinions": 86,
+     "positive": 39,
+     "neutral": 23,
+     "negative": 24
+    },
+    {
+     "date": "2026-12-03",
+     "volume": 1255,
+     "opinions": 70,
+     "positive": 24,
+     "neutral": 25,
+     "negative": 21
+    },
+    {
+     "date": "2026-12-04",
+     "volume": 2017,
+     "opinions": 22,
+     "positive": 16,
+     "neutral": 2,
+     "negative": 4
+    },
+    {
+     "date": "2026-12-05",
+     "volume": 446,
+     "opinions": 19,
+     "positive": 13,
+     "neutral": 0,
+     "negative": 6
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-25",
+     "signals": [
+      {
+       "type": "positive",
+       "z": 3.2,
+       "value": 0.763,
+       "usual": 0.455,
+       "n": 38
+      }
+     ],
+     "score": 3.2,
+     "news": [
+      {
+       "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+       "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+       "source": "theguardian.com",
+       "date": "20261125",
+       "image": "https://media.guim.co.uk/b8638ee431643455ce8b3251c145e5241b067c0a/1120_0_5600_4480/500.jpg"
+      },
+      {
+       "title": "Lumière album review – finding solace in the rich, lyrical world of French cello music",
+       "url": "https://www.theguardian.com/music/2026/nov/26/lumiere-album-review-laura-van-der-heijden-jams-coleman",
+       "source": "theguardian.com",
+       "date": "20261126",
+       "image": "https://media.guim.co.uk/9a9149a742f15d36e188a26f32a69a979f21f4cb/0_1527_3699_2959/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian"
+    },
+    {
+     "date": "2026-12-01",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 5.3,
+       "value": 1368,
+       "usual": 702
+      }
+     ],
+     "score": 5.3,
+     "news": [
+      {
+       "title": "Apple Music Replay  26 is here with new tricks up its sleeve",
+       "url": "https://www.digitaltrends.com/movies/apple-music-replay-26-is-here-with-new-tricks-up-its-sleeve/",
+       "source": "digitaltrends.com",
+       "date": "20261130",
+       "image": ""
+      },
+      {
+       "title": "Apple Music Replay 2026 : See the top artists and songs of the year – NBC Connecticut",
+       "url": "https://www.nbcconnecticut.com/entertainment/entertainment-news/apple-replay-2026-songs-artists-ella-langley-olivia-dean/3800596/",
+       "source": "nbcconnecticut.com",
+       "date": "20261130",
+       "image": "https://media.nbcconnecticut.com/2026/11/Apple-Music-Replay-26-redesign_big.jpg.jpg?quality=85&strip=all"
+      },
+      {
+       "title": "Apple Music Replay is out with Ella Langley dominating the charts",
+       "url": "https://www.wtkr.com/entertainment/apple-music-replay-is-out-with-ella-langley-dominating-the-charts",
+       "source": "wtkr.com",
+       "date": "20261201",
+       "image": "https://ewscripps.brightspotcdn.com/c6/37/7d693f6b446c82e6f14343631307/single-2026-11-30t135834-351.jpg"
+      },
+      {
+       "title": "Fitterkarma songs top Apple Music 2026 charts in the Philippines",
+       "url": "https://www.philstar.com/music/2026/12/01/2573875/fitterkarma-songs-top-apple-music-2026-charts-philippines",
+       "source": "philstar.com",
+       "date": "20261201",
+       "image": "https://media.philstar.com/photos/2026/01/29/2-1_2026-01-29_19-29-11.jpg"
+      },
+      {
+       "title": "Black Sherif , Lasmid and Kweku Smoke Top Ghana Apple Music 2026 Year - End Charts – Ghanamma . com",
+       "url": "https://www.ghanamma.com/2026/12/01/black-sherif-lasmid-and-kweku-smoke-top-ghanas-apple-music-2026-year-end-charts/",
+       "source": "ghanamma.com",
+       "date": "20261201",
+       "image": ""
+      },
+      {
+       "title": "CORTIS Take Apple Music South Korean Year - End Song Crown With  REDRED",
+       "url": "https://www.kpopstarz.com/articles/323467/20261201/cortis-redred-tops-apple-music-south-korea-chart.htm",
+       "source": "kpopstarz.com",
+       "date": "20261202",
+       "image": "https://d.kpopstarz.com/en/full/1727531/hybe.jpg"
+      },
+      {
+       "title": "Ara Bella releases  No Nonsense  featuring Kwame Nut",
+       "url": "http://www.businessghana.com/site/news/Entertainment/360638/Ara-Bella-releases-%E2%80%9CNo-Nonsense%E2%80%9D-featuring-Kwame-Nut",
+       "source": "businessghana.com",
+       "date": "20261130",
+       "image": "http://www.businessghana.com/cms/img/news/2026-11-28-18564910.jpg"
+      },
+      {
+       "title": "Even GTA 6 : The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+       "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+       "source": "eurogamer.net",
+       "date": "20261130",
+       "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?&fit=crop&enable=upscale&auto=webp"
+      },
+      {
+       "title": "Melania Trump unveils White House hologram Xmas tree before the power cut out",
+       "url": "https://mashable.com/tech/white-house-hologram-christmas-tree-fail",
+       "source": "mashable.com",
+       "date": "20261201",
+       "image": "https://helios-i.mashable.com/imagery/articles/00OWpqbQ1bUL1ikwwe94qcz/hero-image.fill.size_1200x675.v1796075485.jpg"
+      }
+     ],
+     "news_source": "GDELT"
+    },
+    {
+     "date": "2026-12-02",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 6.9,
+       "value": 1654,
+       "usual": 702
+      }
+     ],
+     "score": 6.9,
+     "news": [
+      {
+       "title": "Cross Roads album review – delightful, and even surprising, transcriptions via a Russian filter",
+       "url": "https://www.theguardian.com/music/2026/dec/03/cross-roads-album-review-federico-colli",
+       "source": "theguardian.com",
+       "date": "20261203",
+       "image": "https://media.guim.co.uk/ae83da243b3a06bdd0d43db225e2dc96aa7aaf42/560_0_5600_4480/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian"
+    },
+    {
+     "date": "2026-12-03",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 4.3,
+       "value": 1255,
+       "usual": 702
+      }
+     ],
+     "score": 4.3,
+     "news": [
+      {
+       "title": "CORTIS Take Apple Music South Korean Year - End Song Crown With  REDRED",
+       "url": "https://www.kpopstarz.com/articles/323467/20261201/cortis-redred-tops-apple-music-south-korea-chart.htm",
+       "source": "kpopstarz.com",
+       "date": "20261202",
+       "image": "https://d.kpopstarz.com/en/full/1727531/hybe.jpg"
+      },
+      {
+       "title": "Shenseea & Spice At War Over Dancehall Crown",
+       "url": "https://allhiphop.com/news/shenseea-spice-dancehall-crown-song-challenge/",
+       "source": "allhiphop.com",
+       "date": "20261202",
+       "image": "https://allhiphop.com/wp-content/uploads/2026/12/shenseea.png"
+      },
+      {
+       "title": "2026 Running Music Wrapped : 90 Minutes of Songs to Relive the Year",
+       "url": "https://www.runnersworld.com/about/a74588598/best-running-songs-2026/",
+       "source": "runnersworld.com",
+       "date": "20261203",
+       "image": "https://hips.hearstapps.com/hmg-prod/images/7a6016ed-bbcf-41fd-8545-051928d52688.png?crop=0.9765625xw:1xh;center,top"
+      },
+      {
+       "title": "Apple reveals top podcasts of 2026 , unveils personalized year - in - review podcast  Replay",
+       "url": "https://www.kare11.com/article/news/nation-world/apple-top-podcasts-2026-replay/507-94a91fa5-72a6-4510-94d7-6d4078a37a02",
+       "source": "kare11.com",
+       "date": "20261202",
+       "image": "https://media.kare11.com/assets/CCT/images/f8b57c1a-0a6d-41c0-8209-d6281728a59d/20250609T161929/f8b57c1a-0a6d-41c0-8209-d6281728a59d_1920x1080.jpg"
+      },
+      {
+       "title": "Nancy Glass Has 2 Offers for a Scripted  Love Trapped  TV Series",
+       "url": "https://www.hollywoodreporter.com/tv/tv-news/love-trapped-podcast-scripted-tv-series-coming-exclusive-1236769066/",
+       "source": "hollywoodreporter.com",
+       "date": "20261204",
+       "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2225876921-H-2026.jpg?&crop=1"
+      },
+      {
+       "title": "Apple HomeView Review : The first piece of an Apple smart home ecosystem",
+       "url": "https://www.thehindu.com/sci-tech/technology/apple-homeview-review-the-first-piece-of-an-apple-smart-home-ecosystem/article71775736.ece",
+       "source": "thehindu.com",
+       "date": "20261204",
+       "image": "https://th-i.thgim.com/public/sci-tech/technology/whtzz7/article71775722.ece/alternates/LANDSCAPE_1200/84d01179-eca9-410e-876c-d980909a1023.jpg"
+      },
+      {
+       "title": "Chill to the World  music project supports Chilliwack kids in need this Christmas",
+       "url": "https://theprogress.com/2026/12/03/chill-to-the-world-music-project-supports-chilliwack-kids-in-need-this-christmas/",
+       "source": "theprogress.com",
+       "date": "20261203",
+       "image": "https://theprogress.com/wp-content/uploads/sites/3/2026/12/ChillToTheWorld_MusicProject_Chilliwack.jpg"
+      },
+      {
+       "title": "2026 Was Gabriel Mose Biggest Year Ever . It Not Over Yet ...",
+       "url": "https://www.highsnobiety.com/p/gabriel-moses-trailblazer-2026-award-apple-music-replay/",
+       "source": "highsnobiety.com",
+       "date": "20261202",
+       "image": "https://www.highsnobiety.com/static-assets/dato/1796162833-gettyimages-2307564447.jpg"
+      },
+      {
+       "title": "These 24 iPhone Settings Make Your Phone Work the Way You Actually Want It To",
+       "url": "https://www.cnet.com/tech/mobile/24-iphone-settings-worth-changing-before-you-think-about-upgrading/",
+       "source": "cnet.com",
+       "date": "20261203",
+       "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
+      }
+     ],
+     "news_source": "GDELT"
+    },
+    {
+     "date": "2026-12-04",
+     "signals": [
+      {
+       "type": "volume",
+       "z": 6.6,
+       "value": 2017,
+       "usual": 706
+      }
+     ],
+     "score": 6.6,
+     "news": [
+      {
+       "title": "2026 Running Music Wrapped : 90 Minutes of Songs to Relive the Year",
+       "url": "https://www.runnersworld.com/about/a74588598/best-running-songs-2026/",
+       "source": "runnersworld.com",
+       "date": "20261203",
+       "image": "https://hips.hearstapps.com/hmg-prod/images/7a6016ed-bbcf-41fd-8545-051928d52688.png?crop=0.9765625xw:1xh;center,top"
+      },
+      {
+       "title": "Nancy Glass Has 2 Offers for a Scripted  Love Trapped  TV Series",
+       "url": "https://www.hollywoodreporter.com/tv/tv-news/love-trapped-podcast-scripted-tv-series-coming-exclusive-1236769066/",
+       "source": "hollywoodreporter.com",
+       "date": "20261204",
+       "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2225876921-H-2026.jpg?&crop=1"
+      },
+      {
+       "title": "Apple HomeView Review : The first piece of an Apple smart home ecosystem",
+       "url": "https://www.thehindu.com/sci-tech/technology/apple-homeview-review-the-first-piece-of-an-apple-smart-home-ecosystem/article71775736.ece",
+       "source": "thehindu.com",
+       "date": "20261204",
+       "image": "https://th-i.thgim.com/public/sci-tech/technology/whtzz7/article71775722.ece/alternates/LANDSCAPE_1200/84d01179-eca9-410e-876c-d980909a1023.jpg"
+      },
+      {
+       "title": "Chill to the World  music project supports Chilliwack kids in need this Christmas",
+       "url": "https://theprogress.com/2026/12/03/chill-to-the-world-music-project-supports-chilliwack-kids-in-need-this-christmas/",
+       "source": "theprogress.com",
+       "date": "20261203",
+       "image": "https://theprogress.com/wp-content/uploads/sites/3/2026/12/ChillToTheWorld_MusicProject_Chilliwack.jpg"
+      },
+      {
+       "title": "These 24 iPhone Settings Make Your Phone Work the Way You Actually Want It To",
+       "url": "https://www.cnet.com/tech/mobile/24-iphone-settings-worth-changing-before-you-think-about-upgrading/",
+       "source": "cnet.com",
+       "date": "20261203",
+       "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
+      }
+     ],
+     "news_source": "GDELT"
+    }
+   ]
+  }
+ }
+}

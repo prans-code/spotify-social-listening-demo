@@ -1,0 +1,41 @@
+{
+ "Spotify": {
+  "wikidata": "Q689141",
+  "description": "Swedish audio streaming service",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spotify",
+  "logo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Spotify_logo_with_text.svg/960px-Spotify_logo_with_text.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spotify_logo_with_text.svg",
+   "licence": "Public domain",
+   "author": "Spotify"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/960px-Spotify_HK_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg",
+   "licence": "CC0",
+   "author": "Goombah"
+  }
+ },
+ "Netflix": {
+  "wikidata": "Q907311",
+  "description": "American subscription video on-demand over-the-top streaming service",
+  "wikipedia": "https://en.wikipedia.org/wiki/Netflix",
+  "logo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Netflix_logo.svg/960px-Netflix_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Netflix_logo.svg",
+   "licence": "Public domain",
+   "author": "TM/®Netflix Inc."
+  }
+ },
+ "Apple Music": {
+  "wikidata": "Q20056642",
+  "description": "Internet online music service by Apple",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apple_Music",
+  "logo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Apple_Music_Logo_%282026%29.svg/960px-Apple_Music_Logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Music_Logo_(2026).svg",
+   "licence": "Public domain",
+   "author": "Apple"
+  }
+ }
+}

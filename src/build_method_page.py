@@ -64,7 +64,7 @@ def main() -> None:
     arch = ""
     if e:
         arch = f"""
-<h2>The earlier test on Reddit posts</h2>
+<h2>6. The earlier test on Reddit posts</h2>
 <p>Before the live version, the same comparison was run on {e['sample_size']} archived Reddit posts, sampled so that
 every level of VADER confidence was represented. The plan was a hybrid: keep VADER's label where VADER is confident and
 send only the rest to the AI. VADER agreed with the AI on {pct(e['vader_vs_gemini_agreement_all'])} of posts, and at best
@@ -78,7 +78,7 @@ US${e['cost_usd_per_1000_posts_gemini_only']:.2f} per 1,000 posts; the live vers
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About the method: Social Listening Dashboard</title>
+<title>About the method: Public Sentiment Monitor</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root {{ --bg:#f6f6f4; --surface:#fcfcfb; --border:#e2e1dc; --text:#0b0b0b; --text-2:#52514e; --accent:#2a78d6; }}
@@ -97,7 +97,7 @@ nav a {{ margin-right:14px; }}
 </style>
 </head>
 <body><div class="wrap">
-<nav><a href="index.html">Live dashboard</a><a href="archive.html">Reddit archive</a></nav>
+<nav><a href="index.html">Main page</a><a href="technical.html">Technical view</a><a href="archive.html">Reddit archive</a></nav>
 <h1>About the method</h1>
 <p>How posts are collected, which ones are kept, and how each one gets a sentiment label. Figures below were
 computed from the live data on {html.escape(updated)}.</p>
@@ -126,7 +126,25 @@ post is an <b>opinion</b> at all, its <b>sentiment</b> (positive, neutral or neg
 "now playing" song shares, bots and unrelated uses of a brand name, are hidden on the dashboard unless you choose to
 include them. If the free daily limit runs out, the remaining posts wait and are labelled the next day.</p>
 
-<h2>4. AI versus VADER</h2>
+<h2>4. Finding events</h2>
+<p>The <b>Events</b> tab looks for days when talk about a topic changed sharply, and asks why. Only Bluesky is used
+here, because it is the one source collected the same way every day (YouTube comments keep arriving for weeks after
+a video is posted). Each day is compared with the 14 days before it:</p>
+<ul>
+<li><b>Volume spike:</b> far more posts than usual. The day's count must be at least 1.5 times the usual level and
+stand out by a robust z-score of 3 or more (computed on log counts, using the median and median absolute deviation,
+so one earlier spike does not hide the next).</li>
+<li><b>Negativity or positivity jump:</b> a larger share of negative (or positive) opinions than usual. A
+two-proportion z-test of 3 or more, a rise of at least 10 percentage points and at least 30 opinion posts that day.</li>
+</ul>
+<p>For each event, news headlines from the day before to the day after are fetched from
+<a href="https://www.gdeltproject.org/">GDELT</a>, a free worldwide news index, with
+<a href="https://open-platform.theguardian.com/">the Guardian's Open Platform</a> as a backup. Gemini then reads
+that day's opinion posts and the headlines, writes a short explanation, names the likely trigger and says which
+headlines, if any, are about the same thing. These are likely causes, not proof: the AI can be wrong, and a
+matching headline shows timing, not cause.</p>
+
+<h2>5. AI versus VADER</h2>
 <p>VADER is a fast, rule-based sentiment scorer that counts positive and negative words. It is free and needs no AI,
 but it misreads much of social media: it counts words such as "love" or "best" even in a complaint or a question.
 The dashboard's <b>Sentiment labels from</b> switch redraws every chart with VADER's labels so you can see the

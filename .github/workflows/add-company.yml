@@ -136,7 +136,9 @@ jobs:
           python -I scripts/collect_bluesky.py --brand "$NAME" --days 3 || true
           python -I scripts/collect_youtube.py --brand "$NAME" --days 7 || true
           python -I src/live_update.py
+          python -I src/events.py || true
           python -I src/export_dashboard.py
+          python -I src/build_monitor.py
           python -I src/build_method_page.py
 
       - name: Commit and close the request

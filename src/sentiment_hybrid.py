@@ -55,7 +55,9 @@ MAX_CHARS = 1200
 LABELS = ["positive", "neutral", "negative"]
 ASPECTS = [
     "pricing", "ads", "product_quality", "features_ux", "content_catalogue",
-    "reliability_bugs", "customer_service", "community_culture", "other",
+    "reliability_bugs", "customer_service", "community_culture",
+    # added for public issues and news-driven topics (live data, December 2026)
+    "policy_regulation", "ethics_safety", "people_leadership", "news_events", "other",
 ]
 
 PROMPT = """You label public social media posts for a brand-monitoring dashboard.

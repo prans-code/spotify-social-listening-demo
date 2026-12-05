@@ -23,6 +23,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -47,7 +48,9 @@ jobs:
 
       - name: Build pages
         run: |
+          python -I src/events.py
           python -I src/export_dashboard.py
+          python -I src/build_monitor.py
           python -I src/build_method_page.py
 
       - name: Commit changes
