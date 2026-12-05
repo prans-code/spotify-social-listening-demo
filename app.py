@@ -3,6 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 import re
 import os
+import time
 
 import numpy as np
 import pandas as pd
@@ -12,7 +13,6 @@ import plotly.express as px
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.cluster import KMeans
 
-from dotenv import load_dotenv
 from google import genai
 
 
@@ -27,25 +27,27 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-# Load .env for local runs
-load_dotenv()
-
 # ---------------------------
 # Paths / constants
 # ---------------------------
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
-CLIENTS_DIR = DATA_DIR / "clients"
-LEGACY_DEMO_FILE = DATA_DIR / "sentiment_reddit_spotify.csv"
+BRANDS_DIR = DATA_DIR / "brands"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 
 # ---------------------------
 # Gemini helpers (env + secrets)
 # ---------------------------
 def get_gemini_key() -> str | None:
-    # local: .env -> os.environ
-    # cloud: st.secrets
-    return os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY", None)
+    # Environment variable first, then Streamlit secrets (.streamlit/secrets.toml or the cloud settings).
+    key = os.getenv("GEMINI_API_KEY")
+    if key:
+        return key
+    try:
+        return st.secrets.get("GEMINI_API_KEY")
+    except Exception:  # no secrets file configured
+        return None
 
 
 def gemini_client() -> genai.Client | None:
@@ -62,8 +64,6 @@ def safe_sample_posts(df: pd.DataFrame, max_posts: int = 120) -> list[str]:
     # deterministic for repeatable demos
     return list(pd.Series(texts).sample(n=max_posts, random_state=42))
 
-
-import time
 
 def _gemini_call_with_retry(fn, retries: int = 2):
     """
@@ -84,7 +84,7 @@ def _gemini_call_with_retry(fn, retries: int = 2):
 
 
 @st.cache_data(show_spinner=False)
-def gemini_summary_cached(client_name: str, focus: str, posts: tuple[str, ...]) -> str:
+def gemini_summary_cached(brand_name: str, focus: str, posts: tuple[str, ...]) -> str:
     c = gemini_client()
     if c is None:
         return "AI is not configured (missing `GEMINI_API_KEY`)."
@@ -92,7 +92,7 @@ def gemini_summary_cached(client_name: str, focus: str, posts: tuple[str, ...]) 
     joined = "\n---\n".join(posts)
     prompt = f"""
 You are a product insights analyst.
-Client: {client_name}
+Brand: {brand_name}
 Focus: {focus}
 
 Using ONLY the posts below, produce:
@@ -106,21 +106,21 @@ Posts:
 """.strip()
 
     def _do():
-        return c.models.generate_content(model="gemini-2.0-flash", contents=prompt)
+        return c.models.generate_content(model=GEMINI_MODEL, contents=prompt)
 
     try:
         resp = _gemini_call_with_retry(_do, retries=2)
         return getattr(resp, "text", str(resp))
     except Exception as e:
         return (
-            "⚠️ **Gemini API quota/rate limit hit.**\n\n"
-            "For the demo, AI Insights are disabled until quota resets.\n\n"
+            "**The Gemini request failed (often a quota or rate limit).**\n\n"
+            "Try again later.\n\n"
             f"Details: `{type(e).__name__}`"
         )
 
 
 @st.cache_data(show_spinner=False)
-def gemini_qa_cached(client_name: str, question: str, posts: tuple[str, ...]) -> str:
+def gemini_qa_cached(brand_name: str, question: str, posts: tuple[str, ...]) -> str:
     c = gemini_client()
     if c is None:
         return "AI is not configured (missing `GEMINI_API_KEY`)."
@@ -128,7 +128,7 @@ def gemini_qa_cached(client_name: str, question: str, posts: tuple[str, ...]) ->
     joined = "\n---\n".join(posts)
     prompt = f"""
 You are answering questions about user feedback for a product team.
-Client: {client_name}
+Brand: {brand_name}
 
 Answer using ONLY the posts below.
 Cite 2–3 short quotes (<= 15 words) as evidence.
@@ -140,15 +140,15 @@ Posts:
 """.strip()
 
     def _do():
-        return c.models.generate_content(model="gemini-2.0-flash", contents=prompt)
+        return c.models.generate_content(model=GEMINI_MODEL, contents=prompt)
 
     try:
         resp = _gemini_call_with_retry(_do, retries=2)
         return getattr(resp, "text", str(resp))
     except Exception as e:
         return (
-            "⚠️ **Gemini API quota/rate limit hit.**\n\n"
-            "Try again later, or enable billing / raise quotas.\n\n"
+            "**The Gemini request failed (often a quota or rate limit).**\n\n"
+            "Try again later.\n\n"
             f"Details: `{type(e).__name__}`"
         )
 
@@ -157,11 +157,11 @@ Posts:
 # Data utilities
 # ---------------------------
 @st.cache_data(show_spinner=False)
-def list_clients() -> list[str]:
-    if not CLIENTS_DIR.exists():
+def list_brands() -> list[str]:
+    if not BRANDS_DIR.exists():
         return []
     out: list[str] = []
-    for p in CLIENTS_DIR.glob("*"):
+    for p in BRANDS_DIR.glob("*"):
         if p.is_dir() and (p / "posts.csv").exists():
             out.append(p.name)
     return sorted(out)
@@ -198,7 +198,7 @@ def normalize_posts_df(df: pd.DataFrame) -> pd.DataFrame:
 
     # Minimal requirements
     if "created_utc" not in df.columns:
-        for alt in ["created", "date", "timestamp", "time", "created_at", "datetime"]:
+        for alt in ["created_date", "created", "date", "timestamp", "time", "created_at", "datetime"]:
             if alt in df.columns:
                 df = df.rename(columns={alt: "created_utc"})
                 break
@@ -231,6 +231,8 @@ def normalize_posts_df(df: pd.DataFrame) -> pd.DataFrame:
 
     if "platform" not in df.columns:
         df["platform"] = "unknown"
+    if "subreddit" not in df.columns and "community" in df.columns:
+        df = df.rename(columns={"community": "subreddit"})
     if "subreddit" not in df.columns:
         df["subreddit"] = "unknown"
 
@@ -319,19 +321,16 @@ def topic_clusters_cached(texts: tuple[str, ...], k: int) -> pd.DataFrame:
     return pd.DataFrame(out, columns=["cluster_id", "top_terms"])
 
 
-def daily_net_sentiment(df: pd.DataFrame) -> pd.DataFrame:
+def monthly_net_sentiment(df: pd.DataFrame) -> pd.DataFrame:
     if len(df) == 0:
         return pd.DataFrame(columns=["date", "mentions", "net_sent"])
-
-    d = df.copy()
-    d["date"] = d["created_utc"].dt.date
-    g = d.groupby("date")
-
-    mentions = g.size().rename("mentions")
-    pos = g.apply(lambda x: (x["sentiment_label"] == "positive").sum()).rename("pos")
-    neg = g.apply(lambda x: (x["sentiment_label"] == "negative").sum()).rename("neg")
-
-    out = pd.concat([mentions, pos, neg], axis=1).reset_index()
+    d = df.assign(date=df["created_utc"].dt.strftime("%Y-%m"))
+    g = d.groupby("date")["sentiment_label"]
+    out = pd.DataFrame({
+        "mentions": g.size(),
+        "pos": g.apply(lambda x: int((x == "positive").sum())),
+        "neg": g.apply(lambda x: int((x == "negative").sum())),
+    }).reset_index()
     out["net_sent"] = (out["pos"] - out["neg"]) / out["mentions"]
     return out[["date", "mentions", "net_sent"]]
 
@@ -346,8 +345,8 @@ def apply_keyword_filter(df: pd.DataFrame, keywords: list[str]) -> pd.DataFrame:
 # ---------------------------
 # UI header
 # ---------------------------
-st.title("Sentiment-First Social Listening Dashboard")
-st.caption("Interactive demo — switch clients, filter, drill down, export, compare, and AI insights.")
+st.title("Social Listening Dashboard")
+st.caption("Public Reddit discussion about example brands: sentiment, trends, drivers, topics and AI summaries.")
 
 
 # ---------------------------
@@ -359,18 +358,17 @@ if "driver_keywords" not in st.session_state:
 with st.sidebar:
     st.header("Data source")
 
-    mode = st.radio("Choose dataset", ["Client folders", "Upload CSV", "Legacy demo"], index=0)
+    mode = st.radio("Choose dataset", ["Example brands", "Upload CSV"], index=0)
     df_raw = None
-    client_name = None
+    brand_name = None
 
-    if mode == "Client folders":
-        clients = list_clients()
-        if not clients:
-            st.info("No clients found in data/clients/. Using legacy demo.")
-            mode = "Legacy demo"
-        else:
-            client_name = st.selectbox("Client", clients)
-            df_raw = read_csv_any(CLIENTS_DIR / client_name / "posts.csv")
+    if mode == "Example brands":
+        brands = list_brands()
+        if not brands:
+            st.error("No data found in data/brands/. Upload a CSV instead.")
+            st.stop()
+        brand_name = st.selectbox("Brand", brands)
+        df_raw = read_csv_any(BRANDS_DIR / brand_name / "posts.csv")
 
     if mode == "Upload CSV":
         up = st.file_uploader("Upload posts CSV", type=["csv"])
@@ -382,7 +380,7 @@ with st.sidebar:
         # Remove duplicate columns early
         df_raw = df_raw.loc[:, ~df_raw.columns.duplicated()].copy()
 
-        client_name = "Uploaded dataset"
+        brand_name = "Uploaded dataset"
 
         st.caption("Tip: Choose a datetime column (created_utc/timestamp) and a text column (text/body/title).")
         cols = list(df_raw.columns)
@@ -429,13 +427,6 @@ with st.sidebar:
         if "title" in df_raw.columns and "selftext" in df_raw.columns:
             if st.checkbox("Combine title + selftext as text", value=True):
                 df_raw["text"] = df_raw["title"].astype(str) + "\n\n" + df_raw["selftext"].astype(str)
-
-    if mode == "Legacy demo":
-        if not LEGACY_DEMO_FILE.exists():
-            st.error("Legacy demo missing: data/sentiment_reddit_spotify.csv")
-            st.stop()
-        client_name = "Spotify (legacy)"
-        df_raw = read_csv_any(LEGACY_DEMO_FILE)
 
     # Normalize
     df = normalize_posts_df(df_raw)
@@ -484,7 +475,7 @@ with st.sidebar:
 
     st.divider()
     st.header("AI status")
-    st.caption("Gemini key loaded: " + ("✅" if get_gemini_key() else "❌"))
+    st.caption("Gemini key found: " + ("yes" if get_gemini_key() else "no"))
 
 
 # ---------------------------
@@ -522,7 +513,9 @@ f = apply_keyword_filter(f, st.session_state.get("driver_keywords", []))
 # ---------------------------
 # KPI header + highlights
 # ---------------------------
-st.subheader(f"Client: **{client_name}**")
+st.subheader(f"Brand: **{brand_name}**")
+if "date_is_estimated" in f.columns and f["date_is_estimated"].astype(str).str.lower().eq("true").any():
+    st.caption("Post dates are estimated from Reddit post IDs (accurate to about two weeks), so trends are shown by week or month.")
 k = compute_kpis(f)
 
 a, b, c, d = st.columns(4)
@@ -533,13 +526,14 @@ d.metric("Net Sentiment", f"{k['net_sent']:+.2f}")
 
 # Highlights
 if len(f) > 0:
-    dn = daily_net_sentiment(f)
+    dn = monthly_net_sentiment(f)
+    dn = dn[dn["mentions"] >= 20]
     if len(dn) > 0:
         worst = dn.sort_values("net_sent").iloc[0]
         st.markdown("### Highlights")
         st.info(
-            f"**Most negative period:** {worst['date']} — Net sentiment {float(worst['net_sent']):+.2f} "
-            f"across {int(worst['mentions']):,} mentions."
+            f"**Most negative month (20+ posts):** {worst['date']}: net sentiment {float(worst['net_sent']):+.2f} "
+            f"across {int(worst['mentions']):,} posts."
         )
 
 
@@ -558,22 +552,12 @@ with tab1:
             dist = f["sentiment_label"].value_counts().reset_index()
             dist.columns = ["sentiment_label", "count"]
             st.markdown("### Sentiment mix")
-            st.plotly_chart(px.pie(dist, names="sentiment_label", values="count", hole=0.45), use_container_width=True)
-
-            # Activity heatmap
-            h = f.copy()
-            h["weekday"] = h["created_utc"].dt.day_name()
-            h["hour"] = h["created_utc"].dt.hour
-            weekday_order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-            h["weekday"] = pd.Categorical(h["weekday"], categories=weekday_order, ordered=True)
-            heat = h.groupby(["weekday", "hour"]).size().reset_index(name="mentions")
-            st.markdown("### Activity heatmap (weekday × hour)")
-            st.plotly_chart(px.density_heatmap(heat, x="hour", y="weekday", z="mentions"), use_container_width=True)
+            st.plotly_chart(px.pie(dist, names="sentiment_label", values="count", hole=0.45), width="stretch")
 
         with right:
             by_plat = f.groupby(["platform", "sentiment_label"]).size().reset_index(name="count")
             st.markdown("### Platform mix")
-            st.plotly_chart(px.bar(by_plat, x="platform", y="count", color="sentiment_label", barmode="stack"), use_container_width=True)
+            st.plotly_chart(px.bar(by_plat, x="platform", y="count", color="sentiment_label", barmode="stack"), width="stretch")
 
             neg_sources = (
                 f[f["sentiment_label"] == "negative"]
@@ -587,10 +571,10 @@ with tab1:
             if len(neg_sources) == 0:
                 st.caption("No negative posts in this filter set.")
             else:
-                st.plotly_chart(px.bar(neg_sources, x="negative_mentions", y="subreddit", orientation="h"), use_container_width=True)
+                st.plotly_chart(px.bar(neg_sources, x="negative_mentions", y="subreddit", orientation="h"), width="stretch")
 
         # AI Insights expander
-        with st.expander("✨ AI Insights (Gemini, based on current filters)", expanded=False):
+        with st.expander("AI insights (Gemini, based on current filters)", expanded=False):
             focus = st.text_input("Focus", value="subscription / pricing / cancellation")
             colA, colB = st.columns([1, 1])
             with colA:
@@ -599,7 +583,7 @@ with tab1:
                         st.warning("No posts in the current filter set.")
                     else:
                         sample = safe_sample_posts(f, max_posts=120)
-                        out = gemini_summary_cached(str(client_name), focus, tuple(sample))
+                        out = gemini_summary_cached(str(brand_name), focus, tuple(sample))
                         st.markdown(out)
             with colB:
                 q = st.text_input("Ask the data (AI)", value="What are the biggest subscription pain points?")
@@ -608,27 +592,27 @@ with tab1:
                         st.warning("No posts in the current filter set.")
                     else:
                         sample = safe_sample_posts(f, max_posts=120)
-                        out = gemini_qa_cached(str(client_name), q, tuple(sample))
+                        out = gemini_qa_cached(str(brand_name), q, tuple(sample))
                         st.markdown(out)
 
 with tab2:
     if len(f) == 0:
         st.warning("No data for the current filters.")
     else:
-        freq_label = st.selectbox("Aggregation", ["Daily", "Weekly", "Monthly"], index=0)
-        freq = {"Daily": "D", "Weekly": "W", "Monthly": "M"}[freq_label]
+        freq_label = st.selectbox("Aggregation", ["Monthly", "Weekly"], index=0)
+        freq = {"Weekly": "W", "Monthly": "MS"}[freq_label]
 
         st.markdown("### Volume over time (by sentiment)")
         ts = time_series(f, freq=freq)
         if len(ts) == 0:
             st.info("No data for this filter set.")
         else:
-            st.plotly_chart(px.area(ts, x="date", y="count", color="sentiment_label"), use_container_width=True)
+            st.plotly_chart(px.area(ts, x="date", y="count", color="sentiment_label"), width="stretch")
 
-        st.markdown("### Net sentiment over time")
-        dn = daily_net_sentiment(f)
+        st.markdown("### Net sentiment by month")
+        dn = monthly_net_sentiment(f)
         if len(dn) > 0:
-            st.plotly_chart(px.line(dn, x="date", y="net_sent"), use_container_width=True)
+            st.plotly_chart(px.line(dn, x="date", y="net_sent"), width="stretch")
 
 with tab3:
     if len(f) == 0:
@@ -644,7 +628,7 @@ with tab3:
             if len(neg_terms) == 0:
                 st.caption("No negative posts in this filter set.")
             else:
-                st.plotly_chart(px.bar(neg_terms, x="score", y="term", orientation="h"), use_container_width=True)
+                st.plotly_chart(px.bar(neg_terms, x="score", y="term", orientation="h"), width="stretch")
 
                 picked = st.multiselect(
                     "Select keywords to filter the whole dashboard",
@@ -662,11 +646,11 @@ with tab3:
             if len(pos_terms) == 0:
                 st.caption("No positive posts in this filter set.")
             else:
-                st.plotly_chart(px.bar(pos_terms, x="score", y="term", orientation="h"), use_container_width=True)
+                st.plotly_chart(px.bar(pos_terms, x="score", y="term", orientation="h"), width="stretch")
 
         st.divider()
         st.markdown("### Topic clusters (themes)")
-        st.caption("Experimental: TF-IDF + KMeans. Useful for quick client demos.")
+        st.caption("TF-IDF and k-means clustering; each row lists a cluster's most typical terms.")
         enable = st.checkbox("Enable topic clustering", value=False)
         if enable:
             k_topics = st.slider("Number of topics", 2, 10, 5)
@@ -676,7 +660,7 @@ with tab3:
             if len(clusters) == 0:
                 st.warning("Not enough data for clustering with current filters.")
             else:
-                st.dataframe(clusters, use_container_width=True)
+                st.dataframe(clusters, width="stretch")
 
 with tab4:
     if len(f) == 0:
@@ -692,18 +676,16 @@ with tab4:
         st.caption(f"Driver keyword filter active: {st.session_state.get('driver_keywords', [])}")
 
         show_cols = [c for c in ["created_utc", "platform", "subreddit", "sentiment_label",
-                                "sentiment_score", "sentiment_confidence", "text"] if c in f.columns]
+                                "sentiment_source", "aspect", "vader_compound", "text"] if c in f.columns]
         f_show = f.sort_values("created_utc", ascending=False).reset_index(drop=True)
 
-        sort_mode = st.selectbox("Sort by", ["Newest", "Oldest", "Most negative score", "Most confident"], index=0)
+        sort_mode = st.selectbox("Sort by", ["Newest", "Oldest", "Most negative VADER score"], index=0)
         if sort_mode == "Oldest":
             f_show = f_show.sort_values("created_utc", ascending=True).reset_index(drop=True)
-        elif sort_mode == "Most negative score" and "sentiment_score" in f_show.columns:
-            f_show = f_show.sort_values("sentiment_score", ascending=True).reset_index(drop=True)
-        elif sort_mode == "Most confident" and "sentiment_confidence" in f_show.columns:
-            f_show = f_show.sort_values("sentiment_confidence", ascending=False).reset_index(drop=True)
+        elif sort_mode == "Most negative VADER score" and "vader_compound" in f_show.columns:
+            f_show = f_show.sort_values("vader_compound", ascending=True).reset_index(drop=True)
 
-        st.dataframe(f_show[show_cols], use_container_width=True, height=520)
+        st.dataframe(f_show[show_cols], width="stretch", height=520)
 
         idx = st.number_input("Open full post (row #)", 0, len(f_show) - 1, 0, 1)
         st.markdown("#### Full text")
@@ -764,4 +746,4 @@ with tab5:
         dist["pct"] = dist["pct"] * 100
 
         st.markdown("### Sentiment mix comparison")
-        st.plotly_chart(px.bar(dist, x="sentiment_label", y="pct", color="period", barmode="group"), use_container_width=True)
+        st.plotly_chart(px.bar(dist, x="sentiment_label", y="pct", color="period", barmode="group"), width="stretch")
