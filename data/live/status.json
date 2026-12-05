@@ -1,0 +1,25 @@
+{
+  "updated_utc": "2026-12-05T11:39:43Z",
+  "labelled_this_run": 1033,
+  "labelling_note": "all labelled",
+  "brands": {
+    "Spotify": {
+      "sampled": 415,
+      "pending": 0,
+      "opinions": 210,
+      "collected": 1986
+    },
+    "Netflix": {
+      "sampled": 419,
+      "pending": 1,
+      "opinions": 246,
+      "collected": 1327
+    },
+    "Apple Music": {
+      "sampled": 320,
+      "pending": 0,
+      "opinions": 209,
+      "collected": 343
+    }
+  }
+}
