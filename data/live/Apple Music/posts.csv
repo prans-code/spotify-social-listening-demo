@@ -1,0 +1,362 @@
+id,brand,platform,community,query,created_date,date_is_estimated,text,vader_compound,vader_label,aspect,is_opinion,sentiment_label,sentiment_source
+yt_16043f55d3d90f13,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"Nadeska, Tupac‘s own brother said he got to pray before he died. He was awake and conscious, but he couldn’t talk. He knew he was gonna die and he had time to get right before his death Mopreme his brother said this in multiple interviews so he didn’t die with all that anger and hate like you said",-0.9817,negative,other,False,neutral,gemini
+yt_2aa9141745a341d9,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Gotta be larp. Looking at Spotify wrapped im a tad bit upset. Spotify have these interesting visuals and cool interesting statistics. They even have music TWINS so you know someone out there is just like you. Very intriguing stuff on Spotify. Now Apple Music has these uninteresting visuals. mostly a bland slideshow presentation. No personality.,0.6597,positive,features_ux,True,negative,gemini
+yt_36658b695238f687,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Eddie proved that GTA Psychosis is definitely a thing 😂😂😂😂,0.9231,positive,other,False,neutral,gemini
+yt_3a174de8696ec1d2,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"I think if artists started releasing music through online versions of games, that would be wild",0.0,neutral,features_ux,True,neutral,gemini
+yt_3c16b61a2bf19c47,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"Eddie, I UNDERSTAND ABOUT GTA 6!!!!",0.0,neutral,other,False,neutral,gemini
+yt_42d3c70d046931dc,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Tupac stood on business,0.0,neutral,other,False,neutral,gemini
+yt_548f5f3d736df4df,Apple Music,youtube,youtube,apple music review,2026-12-03,False,5:16 but he’s not understanding that the song was for that specific scene. Rockstar curated it perfect,0.7227,positive,other,False,neutral,gemini
+yt_55893a1470d0dc3c,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Sooooo anxious to get my masters back😂,0.2263,positive,other,False,neutral,gemini
+yt_668e681fcc51830c,Apple Music,youtube,youtube,apple music review,2026-12-03,False,mate Spotify was able to tell me where my audio twin was not Apple Music 🤣,0.4939,positive,features_ux,True,negative,gemini
+yt_715f6d080ae3fca5,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Jay Z stopping the full unreleased interview,-0.1531,negative,other,False,neutral,gemini
+yt_71e6d320eeea3d66,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Drake is HIM 💯,0.0,neutral,other,False,neutral,gemini
+yt_7345d8a957ecfea8,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"O Apple Music também funciona bem no Windows e Android.
+https://www.youtube.com/watch?v=HVQ8KX_2ToI",-0.296,negative,features_ux,True,positive,gemini
+yt_7941df156c904876,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Spotify Wrapped has a more Apple Music aesthetic than Apple Music itself. Let’s be for real…Apple Music Reply design is just bad and is not aesthetically pleasing at all 🥲,-0.7412,negative,features_ux,True,negative,gemini
+yt_94571904cff4ca13,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"My Apple Music Replay:
+
+Top Artist: JAY-Z
+Top Album: Let God Sort Em Out - Clipse
+Top Song: So Be It",0.6705,positive,features_ux,False,neutral,gemini
+yt_9de9adf6c9ff664a,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"you can’t be serious this thing is awful and very low res, can’t even share 😭💀",-0.7645,negative,other,False,neutral,gemini
+yt_a9a5e185e0852afc,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Eddie and LA guy number 2 are so hard to listen to sometimes,-0.1447,negative,other,False,neutral,gemini
+yt_b62fd88a775ff222,Apple Music,youtube,youtube,apple music review,2026-12-03,False,I really love this amazing video you make amazing videos,0.934,positive,other,False,neutral,gemini
+yt_b79a1b5b9b77bf10,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Eddie no one cares,-0.569,negative,other,False,neutral,gemini
+yt_c44bea7093d2f845,Apple Music,youtube,youtube,apple music review,2026-12-03,False,wine and gta is crazy ngl,-0.34,negative,other,False,neutral,gemini
+yt_cefe0bfdce5c34f5,Apple Music,youtube,youtube,apple music review,2026-12-03,False,FYI - you CAN adjust the radio volume in the game. Go to Settings < Audio < Media Volume - and adjust from there.,0.368,positive,other,False,neutral,gemini
+yt_e92f5d4a36677f31,Apple Music,youtube,youtube,apple music vs spotify,2026-12-03,False,Honestly? I could do without knowing I have the exact same musical tastes as an actual dictator.,0.4588,positive,other,False,neutral,gemini
+yt_f0497545f58356a0,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Eddie with another life story,0.0,neutral,other,False,neutral,gemini
+yt_f251730cf49cdc96,Apple Music,youtube,youtube,apple music review,2026-12-03,False,Hahahahah no they didn’t. That was the most pathetic replay I’ve ever seen. It has literally gotten worse somehow,-0.8516,negative,features_ux,True,negative,gemini
+yt_fb369cbbb3b11b34,Apple Music,youtube,youtube,apple music review,2026-12-03,False,"Bro same ,I came back from baca this week and all I can think of is what I'm going to do when I leave wirk and yes chap3 I'm there still and taking my sweet time but I love love li e this game 😊😅😊😊😅",0.9935,positive,other,False,neutral,gemini
+yt_00ef8fe58833f733,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Mother mothers message was fun to watch personally,0.5106,positive,features_ux,True,positive,gemini
+yt_010440511a0308e2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,YouTube music is third wheeling 🥹,0.0,neutral,product_quality,True,neutral,gemini
+yt_0493930572891b02,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,okay well apple music doesen't give me adds 🥹,0.4588,positive,ads,True,positive,gemini
+yt_04a4104c6e5a3c05,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Guys my top artist is Kateyes!!,0.3365,positive,product_quality,True,neutral,gemini
+yt_086d92c0358e3a07,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Help I’m still a MINOR and my listening soulmate was 49…,0.765,positive,other,False,neutral,gemini
+yt_097e5a953e95c199,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"My top artist is Freya Skye and I felt so happy when I got her message, it made me feel special :). The only annoying thing is I don't have a general Spotify subscription so I can't listen without ads, I only have free Spotify. I wish I would have subscription but it costs $13 a month. My listening age is 36 hehe",0.7408,positive,pricing,True,negative,gemini
+yt_09fe1c2f9b02f23c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I’ve used Apple Music forever and I love to switch to Spotify but it would just be for the wrapped,0.3818,positive,features_ux,True,positive,gemini
+yt_0a5edf4a6fa959af,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use YouTube music,0.0,neutral,other,False,neutral,gemini
+yt_0add2b9ad2b383d1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My Spotify Wrapped gave me a bunch of artists I don’t even listen to😭✌️,-0.4767,negative,features_ux,True,negative,gemini
+yt_0decc0dca87fd646,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I’ve gotten into the top 100 listeners to Owen of my favorite artists but I’m on Apple so there is nothing,0.34,positive,features_ux,True,negative,gemini
+yt_0ea21ef1b24fdf7d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,The fact that my listening age was 67 makes it even funnier,0.4019,positive,features_ux,True,positive,gemini
+yt_0ef957fc7741ec26,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"""YOUR TOP ARTIST DONT KNOW YOU EXIST"" 
+
+Bro my best friend listened to her favourite podcast they recorded a special message for her specifically😭",0.8602,positive,features_ux,True,positive,gemini
+yt_11411bd68a2dc358,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Bro I got 23,0.0,neutral,other,False,neutral,gemini
+yt_12928ac5146cefb0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Me because I use pandora😭,-0.4767,negative,other,False,neutral,gemini
+yt_131ea6ef8c62c57a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What about YouTube music :(,-0.4404,negative,features_ux,True,neutral,gemini
+yt_13ba4d1b29b0fcfe,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,No but yt music's one is rlly nice as well!!,0.7457,positive,features_ux,True,positive,gemini
+yt_141692534b6d6780,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"my listening ange is 83... im 13
+I LISTENED TO 1 OLD PERSON SONG ( maybe on repeat ) SPOTIFY, 1!!!!!",0.0,neutral,features_ux,True,negative,gemini
+yt_156c169e4729cb2b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age is actually 67... im 25 😭,-0.4767,negative,features_ux,True,neutral,gemini
+yt_16f7107834bbd2f1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I didn’t get a personalised message 😢,-0.4767,negative,features_ux,True,negative,gemini
+yt_17f209abbb0dfcbe,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use amazon music and so does my dad and he got a message from creed,0.1779,positive,features_ux,True,positive,gemini
+yt_18c4da1b8ddec12f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"spotify:
+we listened to what you played the most and organised it in the accurate list!
+
+apple:
+here’s some songs we’re gonna say you play 50 times but have never listened to. your top artists are also random 😌",0.807,positive,reliability_bugs,True,negative,gemini
+yt_196bff8f1a1da3e6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I absolutely hate Spotify,-0.6115,negative,other,True,negative,gemini
+yt_1a074eabc7985c9a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I got chain smokers for my Spotify wrapped,0.0,neutral,features_ux,True,neutral,gemini
+yt_1ab09370f9fdfb2a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,No like I actually got 67 years old on Spotify wrapped 😭😭,-0.8079,negative,features_ux,True,neutral,gemini
+yt_1afd872d3f83964a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,who over is the 26 year old in peurto vallarta mexico... love ya bro,0.6369,positive,other,False,neutral,gemini
+yt_1d1b9a5ae2da2c62,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"Since he didn't include the best music streaming platform YOUTUBE MUSIC I'll do it: 
+YOUUBE MUSIC: hi im your AI. This is your music recap in the most brightest background check ever. And you can ask me whatever you want. Like im gemini",0.5754,positive,features_ux,True,neutral,gemini
+yt_1dcd41c62468ba86,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I would rather pick my own songs and make my own playlists on Amazon music, than listen to spotify or use apple music...",0.1779,positive,features_ux,True,negative,gemini
+yt_21bf25180d93d205,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use Apple Music and I love it 😭,0.2732,positive,product_quality,True,positive,gemini
+yt_2739f07246a8aa5f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Fav artists so old I got a message by someone i listened to once,0.4588,positive,other,True,neutral,gemini
+yt_2899a10c4c140e15,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazon Music has a pretty similar one to Spotify. There’s a personalized video from one of your top artists and then there’s obviously your top songs and podcasts and a playlist for you,0.7579,positive,features_ux,True,positive,gemini
+yt_2bacf519662c6c98,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use harmix bc its for free and works offline without paying for anything exept few ads but oml its good,0.6956,positive,pricing,True,positive,gemini
+yt_2c83581790730f43,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify wrapped was stolen from a Black intern at the company.,-0.4939,negative,other,False,neutral,gemini
+yt_2ca37ce13baf6b90,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age was 72 😭✌️,-0.4767,negative,features_ux,True,neutral,gemini
+yt_2ea8f456220b12b8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use Apple and it’s not that bad 😭😭😭😭,-0.8608,negative,product_quality,True,positive,gemini
+yt_30807d7520f1213e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Person in the back😭,-0.4767,negative,other,False,neutral,gemini
+yt_30e07547f932acb4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Still an Apple Music girl to the endd,0.0,neutral,product_quality,True,positive,gemini
+yt_326d5d92b02923af,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,versus deezer: hi time for a damn horribly made playlist based on your songs you listened to~ oh you listened to this song 0.1 seconds  once this is your top song`we dont give a shit what you want.,-0.2677,negative,features_ux,True,negative,gemini
+yt_332cf5617245d82d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Yo he lost a lot of weight,-0.3182,negative,other,False,neutral,gemini
+yt_39993de9b5afc236,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"Spotify is worse than Apple Music in my opinion, I can’t literally have my music in peace with every 5 minute there’s two ads, and I can’t even chose my music because it’s random😢 I’d rather Apple",-0.4019,negative,ads,True,positive,gemini
+yt_3a37ed5db5c4f1f1,Apple Music,youtube,youtube,apple music review,2026-12-04,False,lol. Let’s be fr. Spotify is just way better at this.,0.6908,positive,product_quality,True,positive,gemini
+yt_3a38f7802b69a030,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify is the the absolute best music streaming service,0.6369,positive,product_quality,True,positive,gemini
+yt_3a8e2255d4af90c1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I got 67 âge too,0.0,neutral,features_ux,True,neutral,gemini
+yt_3cd7a77025ae2cd0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,The guy in the background,0.0,neutral,other,False,neutral,gemini
+yt_3d04566abccad2a4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazon Music delivered this year was actually pretty good,0.7783,positive,product_quality,True,positive,gemini
+yt_3dc3f0de0a10e456,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,spotify vs apple vs pirating mp3s,0.0,neutral,other,False,neutral,gemini
+yt_3fefc3bbef9aa08e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i got 22 years old lmao. my top artist was Kevin Quinn. im pretty happy with my wrapped tbh,0.9118,positive,features_ux,True,positive,gemini
+yt_4190f85e8b0608ed,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i love spotify,0.6369,positive,product_quality,True,positive,gemini
+yt_434898a8e5d51a58,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I’m 0.05% with Megan thee stallion (#4), doja cat (#2) and Artemis lmao. I listened to Artemis for 6,563 out of my 93,496 min on Spotify💀💀 (odetari #5 with .5% and Eminem #3 w 1% :3)",0.5994,positive,features_ux,True,neutral,gemini
+yt_447fd546f2834db1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"My listening age was 63 , I an 15 , I listen to to much michael jackson",0.0,neutral,features_ux,True,neutral,gemini
+yt_459688c7accc149e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,s  o  u  n  d  c  l  o  u  d,0.4588,positive,other,False,neutral,gemini
+yt_4656c099634c9278,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify has adds tho,0.0,neutral,ads,True,negative,gemini
+yt_47ae234fa056aaed,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,But your favourite artist was Michael Jackson...how'd you get that message?,0.0,neutral,other,False,neutral,gemini
+yt_49aab572b4ca65b2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,No i GENUINELY got 67 age,-0.296,negative,features_ux,True,neutral,gemini
+yt_4a447b4ebdef0c2e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I'm in Mitski's top %1 listners 🥹🫰,0.2023,positive,features_ux,True,positive,gemini
+yt_4b44d78dca93e8f9,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I LITTERALLY GOT KATSEYE'S VIDEO OML,0.0,neutral,features_ux,True,positive,gemini
+yt_4f2426280e021d3e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What is listening age,0.0,neutral,other,False,neutral,gemini
+yt_4f3fd94899ba7b16,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,“personal video message” when it’s just one of your top artists saying “i am/we are ______ and   thanks for listening to us on spotify please listen to us more in 2027 bye”,0.7184,positive,features_ux,True,negative,gemini
+yt_4fa04879eb3a240a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,TAY-TAAAAAYY,0.0,neutral,other,False,neutral,gemini
+yt_52ae6db721844265,Apple Music,youtube,youtube,apple music review,2026-12-04,False,You can adjust eq on spotify as well,0.2732,positive,features_ux,True,neutral,gemini
+yt_5396d824f8ed2f17,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I was 0.05% of top AJR listeners 😭,-0.3182,negative,features_ux,True,neutral,gemini
+yt_5689e3d06fb1682b,Apple Music,youtube,youtube,apple music review,2026-12-04,False,"I don’t have Apple Music I have Spoti…..
+
+Boldy James, Larry June, benny the butcher , Dave east and Freddie gibbs my top artists",0.2023,positive,content_catalogue,True,neutral,gemini
+yt_569414b4baa23cc0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,POV: me after he said 67,0.0,neutral,other,False,neutral,gemini
+yt_57b16a885d74b220,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,the weeknd as always.,0.0,neutral,content_catalogue,True,positive,gemini
+yt_57c480888ef13426,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,No bc my listening age was 67..,-0.296,negative,features_ux,True,neutral,gemini
+yt_589e37bb6ee604cf,Apple Music,youtube,youtube,apple music review,2026-12-04,False,says no one,-0.296,negative,other,False,neutral,gemini
+yt_5992eaed8cab6a32,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I love my Apple Music so much but this is the ONE reason I want Spotify 😭,-0.2732,negative,product_quality,True,negative,gemini
+yt_5afdfc76d921adfc,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify cost sooo much more than Apple Music and if u don’t wanna pay for that then there is sooooooo many adds but Apple Music it’s a one time pay,-0.2023,negative,pricing,True,positive,gemini
+yt_5b177b2d2fbc27f4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazon music: 😃,0.4939,positive,other,False,neutral,gemini
+yt_5c9f3c6dbc92813c,Apple Music,youtube,youtube,apple music review,2026-12-04,False,YouTube music is the best tried all 3,0.6369,positive,product_quality,True,positive,gemini
+yt_5d4712a5bad37534,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Apple music took HOURS off my listening hours. Always does. It always says exactly 4k hours whereas i KNOW ive listened for atleast 10k,0.0,neutral,reliability_bugs,True,negative,gemini
+yt_5f4a916ced55b852,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazons better,0.4215,positive,product_quality,True,positive,gemini
+yt_5fdd40b7ad664ee4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"“Only if you wish”
+
+Nah mine forces it on me",-0.1027,negative,features_ux,True,negative,gemini
+yt_60f7a90243c9e3c8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Did u guys know that u can find your song twin or whatever it's called on a website.,0.0,neutral,features_ux,False,neutral,gemini
+yt_61d1502cb423cea0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Poor youtube music,-0.4767,negative,other,False,neutral,gemini
+yt_6323bbf9675c0e85,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age was 67…,0.0,neutral,other,False,neutral,gemini
+yt_63c28845631cd94f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"😂😅😂😅😂 I use neither, but this was sooo good!!",0.8953,positive,other,False,neutral,gemini
+yt_643fe0ba7d846ba6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Yeah ill stick to my ytmusic 😊,0.6597,positive,product_quality,True,positive,gemini
+yt_648700ff74b4d77a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Doesn’t Spotify have ads? Last time I checked AM doesn’t have any,0.0,neutral,ads,True,positive,gemini
+yt_6546abd2f8ae7f95,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I feel that apple music is better. This is a personal opinion,0.4404,positive,product_quality,True,positive,gemini
+yt_662bc09f5d471e29,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Apple Music’s way fucking better don’t even deny,0.2006,positive,product_quality,True,positive,gemini
+yt_669a0ac77b6fd7a0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Im telling ya bro like literally now u need to pay for choosing songs and if you don’t pay they will just choose a random song for ya,0.1779,positive,pricing,True,negative,gemini
+yt_68b1921ad50ecc6e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I play music on my mom's Spotify as her teenage daughter, and I lower her listening age from 72 to 55!",0.126,positive,other,False,neutral,gemini
+yt_69848261ed87efc1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,bro ma number one artist is mj and I got a video from luafy (?) i just figured out why😭,-0.4215,negative,other,False,neutral,gemini
+yt_69e0557b536627ad,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Dead ass my listening age last yr was 67 and this year it’s 40 (I’m 14 btw),-0.8316,negative,other,False,neutral,gemini
+yt_6ab5fd42778a3914,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Am I the only one who uses SoundCloud?🥲,0.0,neutral,other,True,neutral,gemini
+yt_6ae5cfbb1200be44,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Can you do Amazon vs Spotify,0.1779,positive,other,False,neutral,gemini
+yt_6d99462c501d14d2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,As someone who has only used Apple Music this is so true 😭😭😭✋✋,0.1161,positive,product_quality,True,positive,gemini
+yt_741517f3692c3420,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,And then we have YouTube Music;👁️👄👁️,0.0,neutral,other,False,neutral,gemini
+yt_74eb15419a13ee01,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Fr lm 12 but the Spotify gave me 19 as my listening age😅😅❤❤❤,0.9796,positive,features_ux,True,neutral,gemini
+yt_754de8ae16f7fc2c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I‘m in the top 1000 listeners of Overtonight (he has 2,6 Million listeners)",0.2023,positive,other,True,positive,gemini
+yt_76bfcc64490e72d4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,But if we were talking about how each of these treated their artists it would be the opposite,0.0,neutral,community_culture,True,negative,gemini
+yt_77fdb383a3d3551a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,YouTube Music is always missed out ... when it is really the best because you can pay for YouTube Plus and that includes all of YouTube -- so --,0.4364,positive,pricing,True,positive,gemini
+yt_786bc5934af51478,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,At least I can listen to my songs in order unlike Spotify people,0.0,neutral,features_ux,True,positive,gemini
+yt_7964a312d6398ec4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify actively partners with ice,0.3182,positive,community_culture,True,negative,gemini
+yt_7a2a14ca47df69ec,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Like i was a top 0.5 listener of skz,0.5106,positive,other,True,neutral,gemini
+yt_7a8149a1dc77856a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i got 80 years old… IM A TEEN,0.0,neutral,features_ux,True,neutral,gemini
+yt_7aaf2b7b27942434,Apple Music,youtube,youtube,apple music review,2026-12-04,False,low and nadeska for GTA 6,-0.2732,negative,other,False,neutral,gemini
+yt_7c6c9dcf3ae9fd78,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I like apple music still becuzz it actsually givs u ur fav music,0.6705,positive,features_ux,True,positive,gemini
+yt_7c95d5ea457d542d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,SoundCloud isn’t even personalized like it was last year,0.3612,positive,features_ux,True,negative,gemini
+yt_7ccff6dbf45b8d9d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,don’t diss my boy apple like that he’s chill i swear🥹,0.3612,positive,product_quality,True,positive,gemini
+yt_7e0212664522f729,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Bro my top artist is dead and my second and third are a band with 2 dead members so I got Paul McCartney,-0.8316,negative,other,True,neutral,gemini
+yt_7e8784ade3c80757,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,For Panic At The Disco I'm at 0.2% of listeners!!😽✌️,0.2462,positive,other,True,positive,gemini
+yt_837329a9f1e9eb3a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Me with my Amazon music....,0.1779,positive,other,False,neutral,gemini
+yt_83ba78c1951df1c4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I actually got my listening age as 67 lol 😂,0.6908,positive,features_ux,True,neutral,gemini
+yt_84090f2e4429eb15,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I saw the Apple Music of an friend they said KIDS BOP IS HER FAVORITE BAND ? She dosent even listens to them,0.7865,positive,other,True,neutral,gemini
+yt_86a482fcfcc12bc4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My dad actually got 67 as his listening age,0.0,neutral,features_ux,True,neutral,gemini
+yt_89e74e2d830d1df2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"""iguess the rest"" 🤣",0.4939,positive,other,False,neutral,gemini
+yt_8b0df854357cdac3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What about Amazon music 🥲,0.1779,positive,other,True,neutral,gemini
+yt_8d3a0fe7796ae5d8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify is making up for the greed i guess lol,0.0258,neutral,pricing,True,negative,gemini
+yt_8dfbd1c334790361,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,As an apple music listener I genuinely don’t care who my top artist is I get free skips and autoplay that actually plays the same genre 🤷🏻‍♀️,0.8519,positive,features_ux,True,positive,gemini
+yt_8e44e81aa8bc1ea5,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,We had our music teacher share his wrapped and he genuinely got 67 😭,-0.2263,negative,features_ux,True,neutral,gemini
+yt_8e94bbde16ae8d91,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My Spotify age was 89 IM 12!,0.0,neutral,features_ux,True,neutral,gemini
+yt_9018e335fa409df7,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"It’s not that feature specifically, this years Apple wrapped looks like it’s all ai generated, way to much text. The whole point is to have a simple shareable photo of your top 5 artists/somgs",0.5106,positive,features_ux,True,negative,gemini
+yt_917a670cdd2e4743,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age is 68,0.0,neutral,features_ux,True,neutral,gemini
+yt_91d180eae4323cd1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Mine thinks I’m 55 bc I share an account with my dad…,0.296,positive,features_ux,True,neutral,gemini
+yt_92a37d6549ac1f59,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use Amazon music lol,0.5423,positive,other,True,neutral,gemini
+yt_94787b25863955ea,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,me sitting here as a Pandora user,0.0,neutral,other,True,neutral,gemini
+yt_9567c89328d04d5d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,It gave me 68 🫩,0.0,neutral,features_ux,True,neutral,gemini
+yt_98f14974482f70b8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age was 87 😭,-0.4767,negative,features_ux,True,neutral,gemini
+yt_994c741aae60034c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,the fact i actually got 67,0.0,neutral,features_ux,True,neutral,gemini
+yt_9d96dcc72b67ef80,Apple Music,youtube,youtube,apple music review,2026-12-04,False,Features no one wants and no one asked for,-0.5267,negative,features_ux,True,negative,gemini
+yt_9dd1ad5f0f9cfc81,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,😂😂😂😂,0.891,positive,other,False,neutral,gemini
+yt_9ddcfe60cba12129,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"How do I check the video from your top artist, I didn't see it in my wrapped",0.2023,positive,features_ux,True,neutral,gemini
+yt_9ff52c3f96b8e1a6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"So I opened my Spotify wrap today right? And my top 3 songs were by my FAVORITE artist, and I spent HOURS listening to her bc I love her so so much. My top song I played 402 times. And she was my top artist, right? My #1. And guess what artist video I got? WELL NOT HER. I SPENT THE BEGINNING OF JANUARY PREPARING TO GET MY FAVORITE’S ARTIST’S THANK YOU VIDEO, AND I DIDNT GET IT 😭😭 HOW DID I NOT GET HER VIDEO?? SPOTIFY, THIS IS WHY I CANCELED MY SUBSCRIPTION THANKS ALOT 😭😭😂",0.9447,positive,features_ux,True,negative,gemini
+yt_a12adc76bbcb995b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I got 69 years old at 15 years old 💔,0.2732,positive,other,False,neutral,gemini
+yt_a63329b6d02a4b5a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What about Amazon music,0.1779,positive,other,False,neutral,gemini
+yt_a6750ec2a39633e2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,what about Pandora?😢,-0.4767,negative,other,False,neutral,gemini
+yt_a80e4c714f1a5506,Apple Music,youtube,youtube,apple music review,2026-12-04,False,"Bro at the end of Chapter 1 when things are burning, that Travis track hits differently.",0.0,neutral,other,False,neutral,gemini
+yt_a96bd219227e24e4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Bro forgot YouTube music,0.0,neutral,other,False,neutral,gemini
+yt_adedb2b86eca428b,Apple Music,youtube,youtube,apple music review,2026-12-04,False,"🎵 Were you able to find your Apple Music Wrapped 2026 successfully?
+
+👇 Let me know in the comments:
+
+✅ Are you viewing Apple Music Replay 2026 on iPhone, Android, or PC?
+
+✅ Are you trying to see your most played songs, top artists, favourite albums, or total listening time?
+
+✅ Did you have any problems finding Apple Music Replay 2026, or is your yearly recap not showing?
+
+💬 Drop your questions below, and I'll do my best to help!
+
+🔥 Who was your number one most listened-to artist on Apple Music in 2026? Let me know in the comments!
+
+🎧 What was your most played song of 2026? Did your Apple Music Replay surprise you, or was it exactly what you expected?
+
+🚀 Have you checked the new Apple Music Replay All Time feature yet?
+
+👍 If this tutorial helped you, give the video a LIKE and SUBSCRIBE for more easy Apple Music tutorials, music streaming guides, tips, and tricks! 🚀",0.9662,positive,customer_service,False,neutral,gemini
+yt_adf261c14e79f394,Apple Music,youtube,youtube,apple music review,2026-12-04,False,"but the influence of spotify is incomparable, as u can see from 2026 wrapped, they connect with artists better than AM.",0.5927,positive,features_ux,True,negative,gemini
+yt_ae1fd0c2ecf44df7,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,They couldnt do mine bc shes dead so I couldn’t get an artist,-0.6486,negative,other,False,neutral,gemini
+yt_af4e8afb1221723d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i can't even describe it with words how happy i was to see tortilla man's message! (although it was just promoting the (sic)est Stadium Tour),0.7574,positive,other,False,neutral,gemini
+yt_b0152c8b86cf7dd3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,AYYY I GOT 67 TOO FOR MY LISTENING AGE,0.0,neutral,other,False,neutral,gemini
+yt_b040a167311f6374,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"My spotify didn''t give me a wrapped, I'm so sad",-0.6113,negative,other,False,neutral,gemini
+yt_b2652f1c52383229,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,gng Apple Music aint even bad. Ive used it for ages. ts slaps,0.431,positive,product_quality,True,positive,gemini
+yt_b37654f189a4893a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Still mad that apple music doesn’t do the age thing,-0.4939,negative,features_ux,True,negative,gemini
+yt_b4dc376ac6a58934,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify is so true. Just got my 2026 top Playlist yesterday!😂😂,0.8887,positive,other,False,neutral,gemini
+yt_b551c409f4d08c7e,Apple Music,youtube,youtube,apple music review,2026-12-04,False,I like apple music but saying Replay is better than Wrapped is 🧢,0.6808,positive,features_ux,True,neutral,gemini
+yt_b5f3193a446db168,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I got Mj as my top artist so i sorta couldn't get a video 😢,-0.3182,negative,other,False,neutral,gemini
+yt_b617cb81739539d1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify gets to off topic,0.0,neutral,other,False,neutral,gemini
+yt_b69dfeaffcb124b1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listenimg age is actually 67 😔,0.0772,positive,other,False,neutral,gemini
+yt_b7edfbce2c2c8356,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,apple is literally cheaper than spotify 😭,-0.4767,negative,pricing,True,positive,gemini
+yt_bb2707aff23cceaf,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I saw my Apple Music recap the other day and there was sooooooooo much Will Wood, I played The Song with Five Names(My favorite) 425 times! 💀",0.69,positive,features_ux,True,positive,gemini
+yt_bb5d870dea0f8dfa,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,That's my listening age 😂😂 I listen to abba a lot,0.7003,positive,other,False,neutral,gemini
+yt_bbe802ae5ae0ce16,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I didnt get a message from yungblud my top artist 😢 but i did from my second top dermott kennady,0.1406,positive,other,False,neutral,gemini
+yt_bd8031df08251a8b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spo-eh-fy,0.0,neutral,other,False,neutral,gemini
+yt_befe69343953d466,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"For my Spotify wrapped, they gave me the age 23…. IM IN MY TEENS- and apparently im in the top 200 for Straykids listeners😌🥺😭🥹",0.0772,positive,other,False,neutral,gemini
+yt_c131a837a425df17,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My top artist was skz,0.2023,positive,other,False,neutral,gemini
+yt_c1b26186dd3dfbde,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,*me having pandora*,0.0,neutral,other,False,neutral,gemini
+yt_c21ed56b9bfe09b4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"My Spotify always glitches so I'm not able to use it so I use YouTube music. Or sometimes I download songs into an app in my phone (its called just 'Music'). It doesn't have replays or something like that but its without WiFi, free and everything. I mean, YouTube music gave me a more similar one to Spotify and even gave me a whole playlist of 100 songs",-0.422,negative,reliability_bugs,True,negative,gemini
+yt_c288e28503f067b1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazon Music crying in the corner,-0.34,negative,other,False,neutral,gemini
+yt_c2972538549f23cb,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i use kkbox 😁,0.4588,positive,other,False,neutral,gemini
+yt_c2f976a5013b8250,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,All fun and games w spotify until it slaps u w 2 ads and shuffle ur playlist🥀,0.5106,positive,ads,True,negative,gemini
+yt_c40b0c93753d5332,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,YT music replay is so good as well,0.7274,positive,features_ux,True,positive,gemini
+yt_c4ac1867ba46bb53,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i lwk have both lmao,0.5994,positive,other,False,neutral,gemini
+yt_c5adba47a89472b2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My actual age is 12 and my listening age is 41,0.0,neutral,other,False,neutral,gemini
+yt_c6a9089604a5ad92,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,And then the next day Spotify doesn't talk to you or let you choose anything because you stopped giving her your money,0.128,positive,pricing,True,negative,gemini
+yt_cb22e9b985c13720,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,And YouTube Music gives you a whole presentation ✨,0.3182,positive,features_ux,True,positive,gemini
+yt_cd32fad00b596bd8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Apple Music isn’t like this wtf I literally have Apple music and it’s really nice and a really good app,0.5083,positive,product_quality,True,positive,gemini
+yt_cd6c9481cd958187,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I actually got 67 listening age,0.0,neutral,other,False,neutral,gemini
+yt_d08dba641678b6dc,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Amazon Music doesnt even exist ig,0.1779,positive,other,False,neutral,gemini
+yt_d0a5a50f637d94fd,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify is so sweet :3,0.8149,positive,product_quality,True,positive,gemini
+yt_d0e06e48376c93ef,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Holy is that an illit reference,0.0,neutral,other,False,neutral,gemini
+yt_d408dfdbb7612ee2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What about Amazon Music😭🙏,-0.34,negative,other,False,neutral,gemini
+yt_d431b5287f14f601,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,No seriously I ACTUALLY got 67🫩,0.1326,positive,other,False,neutral,gemini
+yt_d8956cd863deff83,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"How did I get a personalized message from Horror Skunx for listening WAY to much to It's me, It's Verity on Spotify",-0.5719,negative,other,False,neutral,gemini
+yt_d89d2bc21b4ace71,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"who also got 0,6% listener of Enhypen on top 1 ?? any Engenes here ??🎀🙌🏻",0.4137,positive,other,False,neutral,gemini
+yt_d925f2c45d7d4fbe,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,What about Amazon music🫩,0.1779,positive,other,False,neutral,gemini
+yt_d98c25ddf2975385,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,In my Spotify wrapped I actually got so HAPPY when I saw the personalized message from ILLIT bc they’re my top 🥹,0.8155,positive,other,False,neutral,gemini
+yt_d991195ca8798a4e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I like apple better~,0.6597,positive,product_quality,True,positive,gemini
+yt_d9fb41b3248044a2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I liked how Apple Music gave the top artist by month,0.5574,positive,features_ux,True,positive,gemini
+yt_dada39995ff106c1,Apple Music,youtube,youtube,apple music review,2026-12-04,False,"No Ebro, no thanks!",-0.4606,negative,content_catalogue,True,negative,gemini
+yt_dae18e9918f0ad29,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I loved the artist messages- I got one from slipknot and other metal bands :3,0.802,positive,other,False,neutral,gemini
+yt_dd0619e545da78c6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"BRO I GOT 88 YEARS OLD. WHAT 88 YEAR OLD LISTENS TO TV GIRL, LANA DEL RAY, PINK PANTHERESS LIKE BROSKI HOW AM I 88 YEARS OLD???",0.5822,positive,other,False,neutral,gemini
+yt_dda7a469a33c390d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Yall…  just so u know spotify is kinda ruining artists rights with ai bots but im mot mad just sharing that its not a very artist friendly app… bandcamp and YouTube music i think is best if yall want smth free to listen too.. imo,0.9474,positive,other,False,neutral,gemini
+yt_ddeaaed66cbff9c9,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"i got top 0.001% listening to queen, listening age 69 and a message from labi siffre 😭 kind of sad brian may and roger taylor dont record videos for it",-0.6901,negative,other,False,neutral,gemini
+yt_e076c65ecd011112,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I don’t care what anyone says. Apple Music is my goat✌️,0.4939,positive,product_quality,True,positive,gemini
+yt_e27405103a1219a0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,apple music slander will NOT be tolerated,0.0,neutral,product_quality,True,positive,gemini
+yt_e2c78415eec1beb4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,U look like you’ve lost weight since the last time I’ve seen your videos!,0.126,positive,other,False,neutral,gemini
+yt_e3b6d9b8ed4958db,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"I got illit talking to ""me"" as my top artist🌸🎀😝💗",0.7717,positive,other,False,neutral,gemini
+yt_e3b80d2a338d3523,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,My listening age was legit 69. And I'm 14. Guess I'm an old soul lmao,0.5994,positive,other,False,neutral,gemini
+yt_e7466b36f105f622,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use Apple Music unfortunately,-0.34,negative,product_quality,True,negative,gemini
+yt_e8d217d2e5bb4064,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I have Apple Music it’s not that bad bro 😭😭😭,-0.7543,negative,product_quality,True,positive,gemini
+yt_e912ab8bc9a63b19,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,jesus saves,0.0,neutral,other,False,neutral,gemini
+yt_ef08dc8b891f5ee1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,For zach bryan I got 0.01% 😭✌️,-0.4767,negative,other,False,neutral,gemini
+yt_f09a279d83afbb29,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"Is it me, or has he lost so much weight?! You look great!!",0.5684,positive,other,False,neutral,gemini
+yt_f1707785f41011f1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I promise you Apple users do not care 😂,0.3761,positive,community_culture,True,neutral,gemini
+yt_f2c03629591de5ac,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,i use apple music and it aint THAT aggressive lol,-0.2235,negative,product_quality,True,positive,gemini
+yt_f404d3e6d9c161eb,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I love Apple Music. Spotify has too many ads.,0.6369,positive,ads,True,positive,gemini
+yt_f5a2d66994b62965,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Omg I got 67 too!!!🐙😝,0.0,neutral,other,False,neutral,gemini
+yt_f648d1f5f1d66e33,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Spotify vs Deezer 😅❤,0.7717,positive,other,False,neutral,gemini
+yt_f70d74cae539020d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I use both,0.0,neutral,other,False,neutral,gemini
+yt_f877b6bef471e2f4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Guys I got Alex G and second on is pinkpantheress 🤤🤤🤤,0.0,neutral,other,False,neutral,gemini
+yt_f8ec081858dad0af,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,"Bro, YT Music tracked my friend's listening routine down to the minute. I'm scared of YT Music now.",-0.4404,negative,features_ux,True,neutral,gemini
+yt_fba3bbd2b1074a87,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I got 67😭,-0.4767,negative,other,False,neutral,gemini
+yt_fba81923a4cbc4ef,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Lark player: 💤,-0.296,negative,other,False,neutral,gemini
+yt_fc7da7ba0481b437,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,and then soundcloud walks in and ends both of them,0.0,neutral,community_culture,True,neutral,gemini
+yt_fd3d9e83a8d59944,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,Anyone else use Amazon,0.1779,positive,other,True,neutral,gemini
+yt_feabf4fc10c5617d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-04,False,I just realised why I didn’t get the personalised video message it’s cuz it’s Msi 😭,-0.4767,negative,features_ux,True,negative,gemini
+yt_00d3895d64a6980c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,✨SPO“I”FY✨,0.3182,positive,other,False,neutral,gemini
+yt_0132e2bfc54dcfdf,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Wow they are really trying tog eat people to forget that ( sp0tify) they funded ICE agents,0.4404,positive,other,True,negative,gemini
+yt_09cd78c64756b37c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,No but did anyone see the shadow behind Apple Music 💀💀,-0.1531,negative,other,True,neutral,gemini
+yt_0cf6a119bfddd009,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"My listing age is 69 
+
+That's all I had to say",0.0,neutral,other,False,neutral,gemini
+yt_0f99b3a3a35c1c0d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I got a video message from creed,0.0,neutral,other,False,neutral,gemini
+yt_1323114ec62cf68d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,YouTube music users we deserve justice!!! Let us gather,0.6458,positive,other,True,negative,gemini
+yt_14fbef9f38c115c1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Yt music is WAY better than Apple music,0.4404,positive,product_quality,True,positive,gemini
+yt_19e98e12f2936ef4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Spotify also let you see your all-time wrapped this year. It’s hard to say something is bad when you haven’t even used it yourself this year,-0.5994,negative,features_ux,True,neutral,gemini
+yt_1c64026acd69484e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,ehehehhh noo i didnt get my top artisttt,-0.1511,negative,features_ux,True,negative,gemini
+yt_1f23d2e937ad018b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I have those headphones,0.0,neutral,other,False,neutral,gemini
+yt_2181c18c391a139e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Fr the Spotify wrapped was so detailed! My listening age is 22,i’m in the top 0.9 percent of Jakeneutron fans and my top song is Candle Queen by ghost and pals!",0.2225,positive,features_ux,True,positive,gemini
+yt_22ed4d8331680094,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Has anyone ever heard of trebel,0.0,neutral,other,True,neutral,gemini
+yt_2334e80a8da4dad7,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I loved my Spotify wrapped so much it was very accurate my top artist was Jermey Jordan and my top song was for her but I was sad when a massage from him did pop up,-0.1945,negative,features_ux,True,positive,gemini
+yt_2924ef3fc2c4627a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I actually liked my replay more 😂 but wrapped was cute this year and it did give me a Stray Kids message soooo 😂,0.8902,positive,features_ux,True,positive,gemini
+yt_29385abadb941d3a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"My Spotify personalized video was from my 3rd artist because my top 2 were Juice WRLD and Xxxtentacion 😢
+Legends never die
+Gone but never forgotten",0.3447,positive,features_ux,True,negative,gemini
+yt_2d5dc61ae3a033e4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"My spotify: WAKE UP BITCH, YOU PICKED ONE SONG AND NOW YOU CANT CHOOSE FOR 2 YEARS UNLESS YOU GET PRENIUM",-0.6739,negative,pricing,True,negative,gemini
+yt_302650ce6cc15d79,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Spotify wrapped is peak cause I got the video message from one of the members of Sabaton,0.0,neutral,features_ux,True,positive,gemini
+yt_3035d627194a7201,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Well I didn’t get a vid from my top artist😢
+
+it was bob marley",-0.0516,negative,features_ux,True,negative,gemini
+yt_306d54705a215f76,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,but I fw apple music she's got me,0.0,neutral,product_quality,True,positive,gemini
+yt_337cae64ee09650c,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Am I the only one who use Amazon Music????,0.3939,positive,other,True,neutral,gemini
+yt_39658d8de1fc6f42,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Bro it said I was 22 and I listened to more than 10,000 minutes",0.0,neutral,features_ux,True,neutral,gemini
+yt_40caf39384873f66,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Im a teen and Spotify wrapped gave me 62,0.0,neutral,features_ux,True,neutral,gemini
+yt_44711a229f65d232,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Bro i was told i was the 0.001% top fan of the raincoats😄😄,0.9201,positive,features_ux,True,positive,gemini
+yt_48343304307778ce,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,As an Apple Music user I mainly use it because sound quality is way better and there are no social features unlike spotify,0.1779,positive,product_quality,True,positive,gemini
+yt_491f6cada632f18f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Bro i can't get my spotify wrapped cause i'm on desktop :(,-0.4404,negative,features_ux,True,negative,gemini
+yt_4d1876f8336d41cf,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I love my apple music lol. Maybe primarily bc i dont pay for it bc my parents have been doing the family plan for years but still lol. Once they stop doing a family plan though im vacting to spotify. At least there i can listen to music with ads instead of only the radio,0.6755,positive,pricing,True,negative,gemini
+yt_4d605e66814b6081,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Then YT music: HELLLOO ITS THE FU*KING END IF THE DA FU*KING YEAR HERES YOUR MUSIC RECAP AND THATS ALL NO EXTRA SH!T,-0.4981,negative,features_ux,True,positive,gemini
+yt_538c1ba85995d5c3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,PLS TRY YT MUSIC 😭🙏🙏,-0.2656,negative,other,True,neutral,gemini
+yt_5591f4e0e326cf5a,Apple Music,youtube,youtube,apple music review,2026-12-05,False,Nah it’s really reality bad,-0.6344,negative,product_quality,True,negative,gemini
+yt_563ba75297278b0f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Not me having a video message from my 2nd top artist because the first one couldn’t make one 😭😭,-0.6597,negative,features_ux,True,positive,gemini
+yt_57a7d7778dbf7ac0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I got Oliviarodrigo,0.0,neutral,other,False,neutral,gemini
+yt_58f5474bc80e22e2,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,YOUTUBE MUSICC,0.0,neutral,other,False,neutral,gemini
+yt_59bddf5a85afe041,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I got 64 and i'm not even 15,0.0,neutral,features_ux,True,neutral,gemini
+yt_5b71850272c3ae7a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,The coolest bit that I am not seeing people talk about is you can see the messages from your other artists under the wrapped tab.,0.0,neutral,features_ux,True,positive,gemini
+yt_60d9f84155675671,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Im 67 too,0.0,neutral,features_ux,True,neutral,gemini
+yt_6106537e8c83aba7,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I never got my YouTube music wrapped,0.0,neutral,features_ux,True,negative,gemini
+yt_641b720d58c836a8,Apple Music,youtube,youtube,apple music review,2026-12-05,False,THANK GOD FOR NADESKA.....This Was An Amazing Episode!! Salute 🎯 🏆,0.8873,positive,content_catalogue,True,positive,gemini
+yt_654afd90175b083b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,OMG I got 67 as well as my listening age😭,-0.25,negative,features_ux,True,neutral,gemini
+yt_65a5401a1b20ff6f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Dont forget though that spotify, on free accounts, dont let you kake up your pwn queue after a while. Still prefer Spotify though",0.608,positive,features_ux,True,positive,gemini
+yt_6a4828e982012d07,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I was so excited when I got a voice message from illit even tho Idk Korean 😭,-0.0986,negative,features_ux,True,positive,gemini
+yt_6b760cd7efbfd3c1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Spo’ify 🧡,0.6369,positive,other,True,positive,gemini
+yt_6b974709cc2b7685,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,This is false. I have tried both apps and I prefer Apple Music,0.0,neutral,product_quality,True,positive,gemini
+yt_6bac9ffb918239d1,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Apple Music still prevails,0.0,neutral,product_quality,True,positive,gemini
+yt_6e28b8198ac47fe3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"OK, she’s not that mean she was really nice to me (apple)",0.4754,positive,other,False,neutral,gemini
+yt_7007647316d4c546,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Spotify wrapped (as fun as it is) is also just a form of marketing, people post videos glamorising it, it brings in new customers. Not to mention some of the reason why spotify is cheaper, is because they pay artists different rates or less on average to other apps. Your pick is up to you but it's also good to remember that companies just want profit :)",0.9403,positive,pricing,True,neutral,gemini
+yt_702f2dd408a11031,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Laughs in Amazon music premium,0.5994,positive,other,True,positive,gemini
+yt_7194d38d62c8a280,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,maybe I should get Spotify…,0.0,neutral,other,True,neutral,gemini
+yt_7362f853167fce37,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Question are you look at your Apple Music rapped thing,0.0,neutral,features_ux,True,neutral,gemini
+yt_759735e83ff75300,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,My Spotify listening age is 25 I'm younger then that lol,0.4215,positive,features_ux,True,neutral,gemini
+yt_7b3d7a44fac8316f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Me with Amazon Music… 😔,0.25,positive,other,True,negative,gemini
+yt_7f434a4ed97cf995,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"I opened my wrapped yesterday and I've forgotten about the messages from your top artist, I was so happy when I saw Kirk Hammet lol",0.8147,positive,features_ux,True,positive,gemini
+yt_801713ce0c8223ff,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"I wish I were kidding, my listening age last year was 67. Went all the way down to 26 this year.",0.4767,positive,features_ux,True,neutral,gemini
+yt_82d720b73df78663,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Atleast Apple Music doesn’t give you 30 minutes of straight add (yes im saying this as it has happen becuase I did and have many times gotten 10+ minutes of ads and then two songs before more ads),0.5574,positive,ads,True,positive,gemini
+yt_83e6f4c06119bdd4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Iguess and applecare is fucking insane😂😂😂😂😂😂😂😂😂😂😂😂,0.9831,positive,customer_service,True,negative,gemini
+yt_8a9ae247ea70eb0f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,*laughs maniacally in youtube music premium*,0.128,positive,other,True,positive,gemini
+yt_8ae358318b901c3f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,67,0.0,neutral,other,False,neutral,gemini
+yt_8c8ade299831c226,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I prefer Apple Music bc I don’t need all that. I listen to the same three songs every day anyways.,0.0,neutral,product_quality,True,positive,gemini
+yt_8e96bbd9c74e3550,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"VLC is better than any music app, just DOWNLOAD songs, and it’s FREE",0.7865,positive,pricing,True,positive,gemini
+yt_94bf9aa8485f5dae,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Pandora: Y'ALL DON'T FORGET MEH!,0.5048,positive,other,False,neutral,gemini
+yt_96f06b89c0d0f471,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,“SPOIFEYE” 😃,0.3612,positive,other,False,neutral,gemini
+yt_97d99aa677355905,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,im not even lying last year it told me my listening age was 67,0.4168,positive,features_ux,True,neutral,gemini
+yt_9f5c03782870ea10,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,My listening age was 67😭,-0.4767,negative,features_ux,True,neutral,gemini
+yt_a49f9bccc1cbd152,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"On Spotify, I was in top 0.4% of BTS listeners, top 1% for stray kids, and top 1% for enhypen",0.5267,positive,features_ux,True,neutral,gemini
+yt_a5a60a619f8bec3d,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I ALSO GOT TAYLOR SWIFT AS MY TOP ARTIST! Her video was so amazing and so cute!,0.9301,positive,features_ux,True,positive,gemini
+yt_abcaea48bda17ddd,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,How do you get your Spotify wrapped,0.0,neutral,features_ux,True,neutral,gemini
+yt_ae833873deda62c3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I use Amazon Music and it sooo good it’s basically Spotify,0.5574,positive,other,True,positive,gemini
+yt_b025735d0b06052b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I listen on pandora there ain’t nothing like this,-0.2755,negative,other,True,positive,gemini
+yt_b0e9715bbb3e7f69,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"As someone who wants Spotify but has to use Apple Music, ts is hella accurate 😭😭",-0.8656,negative,features_ux,True,positive,gemini
+yt_b9deb7aff03086ee,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Yt music: 👁️👄👁️,0.0,neutral,other,False,neutral,gemini
+yt_ba4bac6feae80993,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Spotify gives you like 2 ads after playing one song my record is 4 ads ( unless you pay for premium but I’m broke ),-0.4118,negative,ads,True,negative,gemini
+yt_bdec60f7fc6965d0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I haven't seen your stuff in a while. Just wanna say way to go.,0.0,neutral,other,True,positive,gemini
+yt_be885b0936465088,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"I’m 13, my damn listening age is 89, I’m unsafe",-0.4019,negative,features_ux,True,neutral,gemini
+yt_c4044981e623515b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I use Amazon Music you should do a version with that,0.1779,positive,other,True,neutral,gemini
+yt_c55f31b01fa71881,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Amazon Music: What about me?-,0.1779,positive,other,False,neutral,gemini
+yt_c6b0b609878a58d5,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,My spotify age is 66,0.0,neutral,features_ux,True,neutral,gemini
+yt_c7346d49a5d3ce80,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,despise apple music replay but love everything else about the apple music user experience,0.7269,positive,features_ux,True,positive,gemini
+yt_c771e2b28258e68e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I CAN NOT BE THE ONLY ONE WHO SAW THAT IN THE BACKROUD OF APPLE MUSIC IT WAS ONLY FOR LIKE A SECOND WHEN THEY SAID “ so it’s time for a Apple Music replay”,0.4995,positive,features_ux,True,neutral,gemini
+yt_c9686e7fdbe57127,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,What's that person in the background,0.0,neutral,other,True,neutral,gemini
+yt_cc388af66a9bcc6b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Nah bruh I hate Spotify I use apple,-0.6249,negative,other,True,positive,gemini
+yt_ccae29ca7e56ab3b,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,"Apple Music is so real tho- I have it and I couldn’t be happier. I don’t need all the gifts, just show me what I listened to most lmao",0.8221,positive,features_ux,True,positive,gemini
+yt_ccbb764f6a486c0f,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,at least apple music pays artists,0.0,neutral,content_catalogue,True,positive,gemini
+yt_cea6fae0e52da0b3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,My lissining age if 64 am 13,0.0,neutral,product_quality,True,neutral,gemini
+yt_cff647c57f2db496,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,i was so happy bc my top artist this year was tokio hotel so i got to listen to the message and it made me feel like they were talking to me on like facetime or smth🥹🥹,0.8895,positive,features_ux,True,positive,gemini
+yt_d3601c4478ea44b5,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,My Spotify twin was a 21 year old in Iraq😭✌️,-0.4767,negative,product_quality,True,neutral,gemini
+yt_d6ec91029ed7ab93,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,i got a video message from my 3rd artist bc my top 2 are dead💔,-0.34,negative,features_ux,True,neutral,gemini
+yt_dde7234cd65ef67e,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I switched because Spotify decided I wanted random ass songs in all my playlists with less than 100 songs. Very annoying. And then my mom already had the subscription for Apple Music.,-0.7574,negative,pricing,True,positive,gemini
+yt_e1f8136265600d14,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I use Amazon Music 🥲,0.1779,positive,other,True,neutral,gemini
+yt_e358ece91be53e16,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I got 39 bc i listen to PATD,0.0,neutral,product_quality,True,neutral,gemini
+yt_e5e2838e2a8cb273,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Amazon music is good too,0.5574,positive,product_quality,True,positive,gemini
+yt_e689fd0fd8c15dbd,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,but I use apple music it's not that bad,0.5824,positive,product_quality,True,positive,gemini
+yt_e7c28e976add6a77,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I actually got Spotify wrapped age as 67😂,0.4404,positive,product_quality,True,neutral,gemini
+yt_eb8de152c6140db0,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Who the hell is the person in the back bro,-0.6808,negative,other,False,neutral,gemini
+yt_ee37ccc7145e2ac3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,And then theres the premimum YT music ✨️,0.0,neutral,product_quality,True,neutral,gemini
+yt_fb0396da69009690,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,I got tortilla man scaring the shit out of me for special message it was for the sickest tour,0.5859,positive,features_ux,True,neutral,gemini
+yt_fc0374fabc434ea4,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,SPO UH FAY,0.0,neutral,other,False,neutral,gemini
+yt_fcee694eeec403b6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-05,False,Mine was maisy peters,0.0,neutral,product_quality,True,neutral,gemini
