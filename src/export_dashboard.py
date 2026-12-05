@@ -56,7 +56,7 @@ STATUS = ROOT / "data" / "live" / "status.json"
 REPO_URL = "https://github.com/prans-code/spotify-social-listening-demo"
 LIVE_DAYS = 30      # days of live posts shown on the page
 MODES = {
-    "live": {"dir": ROOT / "data" / "live", "page": ROOT / "docs" / "index.html",
+    "live": {"dir": ROOT / "data" / "live", "page": ROOT / "docs" / "technical.html",
              "where": "public Bluesky posts and YouTube comments"},
     "archive": {"dir": ROOT / "data" / "archive" / "reddit", "page": ROOT / "docs" / "archive.html",
                 "where": "public Reddit discussion"},
@@ -72,7 +72,9 @@ ASPECTS = {
     "pricing": "Pricing", "ads": "Ads", "product_quality": "Product quality",
     "features_ux": "Features and app", "content_catalogue": "Content and catalogue",
     "reliability_bugs": "Reliability and bugs", "customer_service": "Customer service",
-    "community_culture": "Community and culture", "other": "Other",
+    "community_culture": "Community and culture", "policy_regulation": "Policy and regulation",
+    "ethics_safety": "Ethics and safety", "people_leadership": "People and leadership",
+    "news_events": "News and events", "other": "Other",
 }
 FOCUS = {   # AI summary focus areas: name and the aspects they cover (None = all posts)
     "overall": ("Overall", None),
@@ -225,12 +227,20 @@ class Gemini:
                 break
             except (json.JSONDecodeError, TypeError):
                 continue
-            except Exception as e:  # retry on quota, rate and server errors
+            except Exception as e:  # AI text is optional: never let it stop the build
                 msg = str(e).lower()
+                if "per day" in msg or "perday" in msg:
+                    print("  Gemini daily limit reached: cached AI text only for the rest of this run")
+                    self.client = None
+                    break
                 if any(s in msg for s in ("429", "resource_exhausted", "quota", "rate", "503", "500", "unavailable")):
                     time.sleep(min(60, 5 * 2 ** attempt))
                     continue
-                raise
+                if attempt < 2:   # network blips (for example "server disconnected"): try once or twice more
+                    time.sleep(10)
+                    continue
+                print(f"  Gemini error ({type(e).__name__}): skipping this AI text")
+                break
         if data is None:
             print(f"  no AI text for {key.split('|')[1:3]}")
             return None
@@ -387,27 +397,26 @@ def page_info(mode: str, brands: list[str]) -> dict:
     if mode == "live":
         return {
             "mode": "live",
-            "title": "Social Listening Dashboard",
-            "lede": f"What people are saying about {names} on Bluesky and YouTube, updated every day. "
-                    "Sentiment and subjects are labelled by AI; every filter updates every view.",
+            "title": "Technical view: Public Sentiment Monitor",
+            "lede": f"Every labelled post about {names} from Bluesky and YouTube, with filters, a post explorer, "
+                    "topic clusters, period comparison and the AI versus VADER comparison. Every filter updates every view.",
             "source_note": "Public Bluesky posts and YouTube comments only: a random sample of up to 200 posts "
                            f"per brand per day, last {LIVE_DAYS} days.",
             "posts_noun": "sampled public posts",
             "links": [
-                {"text": "+ Suggest a company (GitHub sign-in)", "href": f"{REPO_URL}/issues/new?template=add-company.yml",
-                 "primary": True, "external": True},
+                {"text": "Back to the main page", "href": "index.html", "primary": True},
                 {"text": "About the method", "href": "method.html"},
                 {"text": "Reddit archive, 2025 to 2026", "href": "archive.html"},
             ],
         }
     return {
         "mode": "archive",
-        "title": "Reddit archive: Social Listening Dashboard",
+        "title": "Reddit archive: Public Sentiment Monitor",
         "lede": f"Archived public Reddit discussion about {names}, February 2025 to February 2026. "
                 "Reddit no longer allows this kind of collection, so this archive is not updated.",
         "source_note": "Public Reddit posts only.",
         "posts_noun": "archived public Reddit posts",
-        "links": [{"text": "Back to the live dashboard", "href": "index.html", "primary": True},
+        "links": [{"text": "Back to the main page", "href": "index.html", "primary": True},
                   {"text": "About the method", "href": "method.html"}],
     }
 
@@ -427,9 +436,19 @@ def main() -> None:
     rank = {b: i for i, b in enumerate(order)}
     # live: the order of config/brands.json; archive: largest brand first
     frames = dict(sorted(frames.items(), key=lambda kv: (rank.get(kv[0], 99), -len(kv[1])) if live else -len(kv[1])))
+    events, events_method = {}, None
+    ev_path = ROOT / "data" / "live" / "events.json"
+    if live and ev_path.exists():
+        ev = json.loads(ev_path.read_text(encoding="utf-8"))
+        events, events_method = ev.get("brands", {}), ev.get("method")
     brands = {}
     for brand, df in frames.items():
         brands[brand] = export_brand(ai, df, brand)
+        if brand in events:
+            first = df["created_date"].min().strftime("%Y-%m-%d")
+            e = events[brand]
+            brands[brand]["events"] = {"series": [r for r in e["series"] if r["date"] >= first],
+                                       "events": [x for x in e["events"] if x["date"] >= first]}
         b = brands[brand]
         print(f"{brand}: {len(df)} posts, {len(b['vocab'])} terms, {len(b['summaries'])} summaries, "
               f"{len(b['qa'])} answers")
@@ -445,6 +464,7 @@ def main() -> None:
         "dates_estimated": bool(pd.concat(frames.values())["date_is_estimated"].any()),
         "method": method_block(),
         "page": page_info(args.mode, list(brands)),
+        "events_method": events_method,
         "status": json.loads(STATUS.read_text(encoding="utf-8")) if live and STATUS.exists() else None,
         "brands": brands,
     }

@@ -336,6 +336,7 @@ footer p { margin: 6px 0; max-width: 90ch; }
 
       <div class="tabs" role="tablist" aria-label="Views" id="tabs">
         <button role="tab" id="t-overview" aria-controls="p-overview" data-tab="overview">Overview</button>
+        <button role="tab" id="t-events" aria-controls="p-events" data-tab="events">Events</button>
         <button role="tab" id="t-trends" aria-controls="p-trends" data-tab="trends">Trends</button>
         <button role="tab" id="t-drivers" aria-controls="p-drivers" data-tab="drivers">Drivers</button>
         <button role="tab" id="t-explorer" aria-controls="p-explorer" data-tab="explorer">Explorer</button>
@@ -378,6 +379,17 @@ footer p { margin: 6px 0; max-width: 90ch; }
             <div class="bars" id="platBars"></div>
           </div>
         </div>
+      </section>
+
+      <!-- Events -->
+      <section class="panel" role="tabpanel" id="p-events" aria-labelledby="t-events" hidden>
+        <div class="card">
+          <h3>When did talk jump, and why?</h3>
+          <p class="sub" id="evtSub"></p>
+          <div class="legend" aria-hidden="true"><span><i style="background:var(--neu)"></i>Bluesky posts per day</span><span><i style="background:var(--neg)"></i>Event day</span><span><i style="background:var(--pos)"></i>Negative share of opinions (right axis)</span></div>
+          <div class="chart-box"><canvas id="cEvt" role="img" aria-label="Bluesky posts per day with event days marked, and the negative share of opinions"></canvas></div>
+        </div>
+        <div id="evtList"></div>
       </section>
 
       <!-- Trends -->
@@ -637,7 +649,7 @@ function readHash() {
     else if (NUM_KEYS.includes(k)) { const n = parseFloat(v); if (!isNaN(n)) S[k] = n; }
     else S[k] = v;
   }
-  if (!['overview', 'trends', 'drivers', 'explorer', 'compare', 'method', 'ask'].includes(S.tab)) S.tab = 'overview';
+  if (!['overview', 'events', 'trends', 'drivers', 'explorer', 'compare', 'method', 'ask'].includes(S.tab) || (S.tab === 'events' && !LIVE)) S.tab = 'overview';
   S.k = Math.min(10, Math.max(2, Math.round(S.k)));
   if (S.lsrc !== 'vader') S.lsrc = 'ai';
   B = prep(S.brand);
@@ -807,7 +819,7 @@ function render() {
   $('kNeg').textContent = fmtPct(pct(c.negative, c.n)); $('kNegS').textContent = fmtInt(c.negative) + ' posts';
   $('kNet').textContent = c.n ? fmtPts(c.net) : '–';
   syncInputs();
-  ({ overview: rOverview, trends: rTrends, drivers: rDrivers, explorer: rExplorer, compare: rCompare, method: rMethod, ask: rAsk })[S.tab]();
+  ({ overview: rOverview, events: rEvents, trends: rTrends, drivers: rDrivers, explorer: rExplorer, compare: rCompare, method: rMethod, ask: rAsk })[S.tab]();
   writeHash();
 }
 const emptyMsg = '<p class="empty">No posts match the current filters.</p>';
@@ -868,8 +880,46 @@ function bucketRange(lo, hi, agg) {
 }
 const bucketLabel = (b, agg) => agg === 'M' ? fmtMonth(b) : (agg === 'W' ? 'w/c ' : '') + fmtDate(b);
 
+function rEvents() {
+  const E = B.b.events;
+  if (!E || !E.series || !E.series.length) { $('evtSub').textContent = 'No event data yet.'; $('evtList').innerHTML = ''; chart('cEvt', { type: 'bar', data: { labels: [], datasets: [] } }); return; }
+  const col = C(), M = D.events_method || {};
+  const ser = E.series, ev = new Map(E.events.map(e => [e.date, e]));
+  $('evtSub').textContent = `A day counts as an event when its number of Bluesky posts, or its share of negative or positive opinions, is far above the ${M.baseline_days || 14} days before it. ` +
+    'Volume uses every collected Bluesky post; sentiment uses the AI labels. The filters above do not apply here. Explanations are written by AI from that day\'s posts and news headlines: they point to likely causes, not proof.';
+  chart('cEvt', {
+    data: {
+      labels: ser.map(r => fmtDate(r.date)),
+      datasets: [
+        { type: 'bar', label: 'Bluesky posts', data: ser.map(r => r.volume), backgroundColor: ser.map(r => ev.has(r.date) ? col.negative : col.neutral), borderRadius: 2, yAxisID: 'y' },
+        { type: 'line', label: 'Negative share', data: ser.map(r => r.opinions >= 20 ? +(100 * r.negative / r.opinions).toFixed(1) : null), borderColor: col.positive, backgroundColor: col.positive, borderWidth: 2, pointRadius: 0, tension: 0.2, yAxisID: 'y2' },
+      ],
+    },
+    options: { interaction: { mode: 'index', intersect: false },
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 } }, y: { beginAtZero: true, ticks: { precision: 0 } },
+        y2: { position: 'right', beginAtZero: true, suggestedMax: 60, grid: { display: false }, ticks: { callback: v => v + '%' } } },
+      plugins: { tooltip: { callbacks: { label: x => x.dataset.yAxisID === 'y2' ? ` Negative: ${x.raw}% of ${fmtInt(ser[x.dataIndex].opinions)} opinions` : ` ${fmtInt(x.raw)} posts` + (ev.has(ser[x.dataIndex].date) ? ' (event)' : '') } } } },
+  });
+  const sig = s => s.type === 'volume' ? `${fmtInt(s.value)} posts (usual ${fmtInt(s.usual)})`
+    : `${Math.round(100 * s.value)}% ${s.type} (usual ${Math.round(100 * s.usual)}%)`;
+  const list = [...E.events].sort((a, b) => b.date.localeCompare(a.date));
+  $('evtList').innerHTML = list.length ? list.map(e => {
+    const x = e.explanation, nm = new Set(e.news_match || []);
+    const matched = (e.news || []).filter((_, i) => nm.has(i)), other = (e.news || []).filter((_, i) => !nm.has(i));
+    const link = a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a> <span class="sub">${esc(a.source)}</span></li>`;
+    return `<div class="card section"><p class="sub" style="margin:0">${fmtDate(e.date)} · ${e.signals.map(sig).join(' · ')}</p>` +
+      `<h3 style="margin:6px 0">${x ? esc(x.headline) : 'Not explained yet'}</h3>` +
+      (x ? `<p>${esc(x.summary)}</p><p class="sub">Likely trigger: <b>${esc(x.trigger)}</b> · AI confidence: ${esc(x.confidence)}</p>` : '') +
+      (matched.length ? `<p class="sub" style="margin-bottom:2px">Related news</p><ul>${matched.map(link).join('')}</ul>`
+        : (e.news_source && e.news_source !== 'news search failed' ? '<p class="sub">No related news headline found.</p>' : '')) +
+      (other.length ? `<details class="tv"><summary>Other headlines from those days (${other.length}, ${esc(e.news_source)})</summary><ul>${other.map(link).join('')}</ul></details>` : '') +
+      '</div>';
+  }).join('') : '<p class="empty">No unusual days found in this period.</p>';
+}
+
 function rTrends() {
-  $('trendHint').textContent = S.agg === 'M' ? 'Monthly is the most reliable view: post dates are estimated to about two weeks.'
+  $('trendHint').textContent = LIVE ? 'Post dates are exact. Daily figures come from up to 200 sampled posts a day; weekly views are steadier.'
+    : S.agg === 'M' ? 'Monthly is the most reliable view: post dates are estimated to about two weeks.'
     : 'Post dates are estimated to about two weeks, so daily and weekly patterns are approximate.';
   const col = C();
   if (!F.length) { chart('cVol', { type: 'bar', data: { labels: [], datasets: [] } }); chart('cNet', { type: 'line', data: { labels: [], datasets: [] } }); $('trendTable').innerHTML = emptyMsg; return; }
@@ -1144,6 +1194,7 @@ $('lede').textContent = PG.lede || '';
 $('footSource').textContent = PG.source_note || '';
 $('pageNav').innerHTML = (PG.links || []).map(l => `<a class="${l.primary ? 'btn primary' : 'btn'}" href="${esc(l.href)}"${l.external ? ' target="_blank" rel="noopener"' : ''}>${esc(l.text)}</a>`).join('');
 if (D.status) { const s = D.status, upd = s.updated_utc.replace('T', ' ').slice(0, 16); const pend = Object.values(s.brands).reduce((a, b) => a + b.pending, 0); $('liveStatus').textContent = `Updated ${fmtDate(upd.slice(0, 10))}, ${upd.slice(11)} UTC. Refreshed daily.` + (pend ? ` ${fmtInt(pend)} new post${pend === 1 ? ' is' : 's are'} waiting for an AI label and will appear after the next update.` : ''); }
+if (!LIVE) $('t-events').hidden = true;
 if (LIVE) { $('srcGroup').hidden = true; $('srcBars').closest('.card').hidden = true; }
 $('footData').textContent = `${fmtInt(total)} ${PG.posts_noun || 'public posts'} about ${BRANDS.join(', ')}. Sentiment and subject labels by ${D.ai_model}; VADER scores for comparison. Data built on ${fmtDate(D.generated)}.` +
   (D.dates_estimated ? ' Post dates are estimated from Reddit post IDs and are accurate to about two weeks.' : '');

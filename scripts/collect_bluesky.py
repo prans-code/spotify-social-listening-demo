@@ -66,7 +66,7 @@ def search(query: str, until: datetime, since: datetime, session: requests.Sessi
 def collect_query(query: str, days: float, max_pages: int, pause: float,
                   session: requests.Session) -> list[dict]:
     since = datetime.now(timezone.utc) - timedelta(days=days)
-    until = datetime.now(timezone.utc)
+    now = until = datetime.now(timezone.utc)
     rows: list[dict] = []
     for _ in range(max_pages):
         posts = search(query, until, since, session)
@@ -77,11 +77,14 @@ def collect_query(query: str, days: float, max_pages: int, pause: float,
             rec = p.get("record", {})
             created = parse_time(rec.get("createdAt"))
             indexed = parse_time(p.get("indexedAt"))
-            stamps = [t for t in (created, indexed) if t]
+            # Some posts carry a made-up date (imported old tweets say 2010, a few
+            # say next year). Only dates inside the searched window move it back;
+            # posts dated outside the collection period are not kept.
+            stamps = [t for t in (created, indexed) if t and since <= t <= until]
             if stamps:
                 oldest = min(oldest, min(stamps))
             text = (rec.get("text") or "").strip()
-            if not text or not created:
+            if not text or not created or not (since <= created <= now):
                 continue
             rows.append({
                 "id": "bsky_" + hashlib.sha256(p["uri"].encode()).hexdigest()[:16],
@@ -94,7 +97,10 @@ def collect_query(query: str, days: float, max_pages: int, pause: float,
         # Pages can hold slightly fewer than 100 posts even when more exist,
         # so stop only when the window stops moving back in time.
         if oldest >= until:
-            break
+            # A page with no usable date: step back an hour rather than stop.
+            oldest = until - timedelta(hours=1)
+            if oldest <= since:
+                break
         until = oldest
         time.sleep(pause)
     return rows
