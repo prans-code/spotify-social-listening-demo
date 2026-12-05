@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Caches and tooling
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.playwright-cli/
+
+# Raw scraper output (may contain usernames); only processed data is committed
+data/raw/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

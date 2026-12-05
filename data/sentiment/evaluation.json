@@ -1,0 +1,170 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "sample_size": 200,
+  "target_agreement": 0.85,
+  "vader_vs_gemini_agreement_all": 0.367,
+  "vader_vs_gemini_agreement_unweighted": 0.35,
+  "best_vader_agreement_at_any_threshold": 0.439,
+  "agreement_by_band": {
+    "0.00-0.25": 0.488,
+    "0.25-0.50": 0.169,
+    "0.50-0.75": 0.271,
+    "0.75-1.00": 0.418
+  },
+  "agreement_by_brand": {
+    "Netflix": 0.397,
+    "Nike": 0.424,
+    "Spotify": 0.34
+  },
+  "gemini_label_share": {
+    "negative": 0.273,
+    "neutral": 0.467,
+    "positive": 0.26
+  },
+  "vader_label_share": {
+    "negative": 0.174,
+    "neutral": 0.106,
+    "positive": 0.72
+  },
+  "confusion_share_rows_gemini_cols_vader": {
+    "positive": {
+      "positive": 0.226,
+      "neutral": 0.006,
+      "negative": 0.028
+    },
+    "neutral": {
+      "positive": 0.303,
+      "neutral": 0.08,
+      "negative": 0.085
+    },
+    "negative": {
+      "positive": 0.191,
+      "neutral": 0.02,
+      "negative": 0.061
+    }
+  },
+  "chosen_threshold": null,
+  "vader_coverage": 0.0,
+  "gemini_share": 1.0,
+  "vader_agreement_above_threshold": null,
+  "estimated_hybrid_agreement_with_gemini": 1.0,
+  "cost_usd_per_1000_posts_gemini_only": 0.1424,
+  "cost_usd_per_1000_posts_hybrid": 0.1424,
+  "price_basis": "gemini-3.5-flash-lite paid tier, $0.3/1M input, $2.5/1M output",
+  "threshold_grid": [
+    {
+      "threshold": 0.05,
+      "coverage": 0.891,
+      "vader_agreement_above": 0.321,
+      "sample_n_above": 170
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 0.88,
+      "vader_agreement_above": 0.329,
+      "sample_n_above": 165
+    },
+    {
+      "threshold": 0.15,
+      "coverage": 0.862,
+      "vader_agreement_above": 0.325,
+      "sample_n_above": 161
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 0.84,
+      "vader_agreement_above": 0.336,
+      "sample_n_above": 152
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.821,
+      "vader_agreement_above": 0.341,
+      "sample_n_above": 150
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.792,
+      "vader_agreement_above": 0.347,
+      "sample_n_above": 141
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.765,
+      "vader_agreement_above": 0.357,
+      "sample_n_above": 135
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.744,
+      "vader_agreement_above": 0.362,
+      "sample_n_above": 127
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.704,
+      "vader_agreement_above": 0.382,
+      "sample_n_above": 105
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.673,
+      "vader_agreement_above": 0.378,
+      "sample_n_above": 100
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.639,
+      "vader_agreement_above": 0.384,
+      "sample_n_above": 85
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.611,
+      "vader_agreement_above": 0.382,
+      "sample_n_above": 76
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.565,
+      "vader_agreement_above": 0.392,
+      "sample_n_above": 70
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.533,
+      "vader_agreement_above": 0.408,
+      "sample_n_above": 63
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.491,
+      "vader_agreement_above": 0.418,
+      "sample_n_above": 50
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.452,
+      "vader_agreement_above": 0.433,
+      "sample_n_above": 47
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.388,
+      "vader_agreement_above": 0.439,
+      "sample_n_above": 39
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.313,
+      "vader_agreement_above": 0.426,
+      "sample_n_above": 32
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.212,
+      "vader_agreement_above": 0.363,
+      "sample_n_above": 22
+    }
+  ]
+}

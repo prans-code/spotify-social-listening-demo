@@ -1,0 +1,7 @@
+# Data pipeline: scrapers, data preparation, hybrid sentiment and dashboard export
+-r requirements.txt
+requests==2.34.2
+vaderSentiment==3.3.2
+tqdm==4.70.1
+yt-dlp==2026.11.23
+youtube-comment-downloader==0.1.84
