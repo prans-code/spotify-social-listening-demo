@@ -48,9 +48,11 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from sentiment_hybrid import EVAL_PATH, MODEL, get_api_key  # noqa: E402
+from live_update import EMOTIONS, INTENTS, STANCES  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-TEMPLATE = ROOT / "src" / "dashboard_template.html"
+TEMPLATE = ROOT / "src" / "dashboard_template.html"          # Reddit archive page
+TECH_TEMPLATE = ROOT / "src" / "technical_template.html"     # live technical view
 AI_CACHE = ROOT / "data" / "sentiment" / "ai_cache.json"
 STATUS = ROOT / "data" / "live" / "status.json"
 REPO_URL = "https://github.com/prans-code/spotify-social-listening-demo"
@@ -375,12 +377,21 @@ def export_brand(ai: Gemini, df: pd.DataFrame, brand: str) -> dict:
     pi = {p: i for i, p in enumerate(platforms)}
     ai_ = {a: i for i, a in enumerate(ASPECTS)}
     li = {lab: i for i, lab in enumerate(LABELS)}
-    posts = [
-        [r.created_date.strftime("%Y-%m-%d"), ci[r.community], pi[r.platform], li.get(r.sentiment_label, 1),
-         li.get(r.vader_label, 1), round(float(r.vader_compound), 3), ai_.get(r.aspect, ai_["other"]),
-         trim(r.text), tok, int(r.is_opinion)]
-        for r, tok in zip(df.itertuples(), tokens)
-    ]
+    v2 = "emotion" in df.columns       # live posts carry the richer v2 labels
+    if v2:
+        ei, ni, si = ({v: i for i, v in enumerate(x)} for x in (EMOTIONS, INTENTS, STANCES))
+        emo = df["emotion"].fillna("none").map(lambda v: ei.get(v, ei["none"]))
+        itn = df["intent"].fillna("none").map(lambda v: ni.get(v, ni["none"]))
+        stn = df["stance"].fillna("not_applicable").map(lambda v: si.get(v, si["not_applicable"]))
+        sar = df["sarcasm"].astype(str).str.lower().eq("true").astype(int)
+    posts = []
+    for j, (r, tok) in enumerate(zip(df.itertuples(), tokens)):
+        row = [r.created_date.strftime("%Y-%m-%d"), ci[r.community], pi[r.platform], li.get(r.sentiment_label, 1),
+               li.get(r.vader_label, 1), round(float(r.vader_compound), 3), ai_.get(r.aspect, ai_["other"]),
+               trim(r.text), tok, int(r.is_opinion)]
+        if v2:
+            row += [int(emo.iat[j]), int(itn.iat[j]), int(stn.iat[j]), int(sar.iat[j])]
+        posts.append(row)
     return {
         "communities": communities,
         "platforms": platforms,
@@ -456,7 +467,8 @@ def main() -> None:
     data = {
         "generated": date.today().isoformat(),
         "post_columns": ["date", "community", "platform", "label", "vader_label", "vader_compound",
-                         "aspect", "text", "terms"],
+                         "aspect", "text", "terms", "is_opinion", "emotion", "intent", "stance", "sarcasm"],
+        "emotions": EMOTIONS, "intents": INTENTS, "stances": STANCES,
         "labels": LABELS,
         "aspects": ASPECTS,
         "text_chars": TEXT_CHARS,
@@ -468,11 +480,16 @@ def main() -> None:
         "status": json.loads(STATUS.read_text(encoding="utf-8")) if live and STATUS.exists() else None,
         "brands": brands,
     }
+    media = ROOT / "data" / "live" / "media.json"     # logos for the topic buttons (Wikimedia Commons)
+    if live and media.exists():
+        data["media"] = {k: {"logo": v.get("logo")} for k, v in json.loads(media.read_text(encoding="utf-8")).items()
+                         if k in brands and v.get("logo")}
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = m["page"]
-    html = TEMPLATE.read_text(encoding="utf-8")
+    template = TECH_TEMPLATE if live and TECH_TEMPLATE.exists() else TEMPLATE
+    html = template.read_text(encoding="utf-8")
     if not DATA_RE.search(html):
-        raise SystemExit(f'{TEMPLATE.relative_to(ROOT)} has no <script type="application/json" id="data"> block')
+        raise SystemExit(f'{template.relative_to(ROOT)} has no <script type="application/json" id="data"> block')
     html = DATA_RE.sub(lambda mm: mm.group(1) + payload + mm.group(3), html, count=1)
     page.write_text(html, encoding="utf-8", newline="\n")
     ai.save(prune=True)
