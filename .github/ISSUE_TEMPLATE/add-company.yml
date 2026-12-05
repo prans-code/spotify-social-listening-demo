@@ -1,0 +1,25 @@
+name: Add a company
+description: Track a new company or product on the dashboard. Only requests from the repository owner are processed.
+title: "Add a company: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        After you submit, the AI proposes search terms and tests them on the last day of Bluesky posts.
+        Its proposal appears below as a comment within a few minutes. Reply `/approve` to add the company,
+        and it appears on the dashboard about 10 minutes later.
+  - type: input
+    id: company
+    attributes:
+      label: Company or product name
+      placeholder: "for example: Duolingo"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Anything that helps the AI pick search terms, such as what the company does or names it is confused with.
+      placeholder: "for example: the language learning app"
+    validations:
+      required: false

@@ -1,7 +1,7 @@
 """Turn raw scraper output into the per-brand files the dashboard reads.
 
 Input:  data/raw/<Brand>.csv  (output of scripts/hard_scrape_reddit_json.py)
-Output: data/brands/<Brand>/posts.csv
+Output: data/archive/reddit/<Brand>/posts.csv  (the Reddit archive; live data comes from src/live_update.py)
 Next:   src/sentiment_hybrid.py apply (adds the final sentiment label), then
         src/export_dashboard.py
 
@@ -30,7 +30,7 @@ from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw"
-BRANDS_DIR = ROOT / "data" / "brands"
+BRANDS_DIR = ROOT / "data" / "archive" / "reddit"
 
 COLUMNS = [
     "id", "brand", "platform", "community", "query", "created_date",

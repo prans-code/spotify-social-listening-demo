@@ -9,6 +9,7 @@ yt_71e87e9e052621af,Spotify,youtube,youtube,spotify premium,2026-12-03,False,Omg
 yt_7345d8a957ecfea8,Spotify,youtube,youtube,spotify app review,2026-12-03,False,"O Apple Music também funciona bem no Windows e Android.
 https://www.youtube.com/watch?v=HVQ8KX_2ToI",-0.296,negative,features_ux,True,positive,gemini
 yt_7941df156c904876,Spotify,youtube,youtube,spotify app review,2026-12-03,False,Spotify Wrapped has a more Apple Music aesthetic than Apple Music itself. Let’s be for real…Apple Music Reply design is just bad and is not aesthetically pleasing at all 🥲,-0.7412,negative,features_ux,True,negative,gemini
+yt_83640c2a3f98e854,Spotify,youtube,youtube,spotify app review,2026-12-03,False,Am i the only one who can’t see my sound status in my wrapped? Why might that be?,0.0,neutral,reliability_bugs,True,negative,gemini
 yt_989d7ec6723bc916,Spotify,youtube,youtube,spotify premium,2026-12-03,False,No problem lisa we love u too blinks show ur power blink &lilies,0.7549,positive,other,False,neutral,gemini
 yt_9de9adf6c9ff664a,Spotify,youtube,youtube,spotify app review,2026-12-03,False,"you can’t be serious this thing is awful and very low res, can’t even share 😭💀",-0.7645,negative,other,False,neutral,gemini
 yt_aab4f4d40ee5a492,Spotify,youtube,youtube,spotify premium,2026-12-03,False,Love you lalisa,0.6369,positive,other,False,neutral,gemini
@@ -17,10 +18,16 @@ yt_c7a5e19fa97e9625,Spotify,youtube,youtube,spotify premium,2026-12-03,False,Her
 yt_f251730cf49cdc96,Spotify,youtube,youtube,spotify app review,2026-12-03,False,Hahahahah no they didn’t. That was the most pathetic replay I’ve ever seen. It has literally gotten worse somehow,-0.8516,negative,features_ux,True,negative,gemini
 bsky_0073173973d763d8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"According to Spotify Wrapped, I jumped between 250 genres this past year. I genuinely don’t believe there’s that many genres and it’s another example of bullshit taking over the world.",-0.5859,negative,features_ux,True,negative,gemini
 bsky_01e8fa5d5f3f7778,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Where's my spotify twin,0.0,neutral,features_ux,True,neutral,gemini
-bsky_02ee5ead6fb03963,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Wait,  Dr. Hook have 2.7 million monthly listeners on Spotify AND Shel Silverstein wrote lyrics for then? Where the fuck have i been?",-0.594,negative,content_catalogue,True,positive,gemini
+bsky_039ef60b0ba5fed2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Merry Christmas!
+
+open.spotify.com/album/4bGqKB...",0.5848,positive,content_catalogue,False,neutral,gemini
 bsky_03a76f56cf5cfe9e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"OK so after moving my playlists over, I am pretty happy with Qobuz
 It has tons of the songs I had on Spotify, and nicer sound quality!
 but I can't lie it's missing a few of my key songs :( I searched to make sure, but unfortunately I will be missing these songs...it is the best alternative though",0.8398,positive,product_quality,True,positive,gemini
+bsky_03c0ddddcb25ad3c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"#NowPlaying 🎶 ""Shanghai"" by Lilly Palmer 💿 🎉",0.4019,positive,other,False,neutral,gemini
+bsky_03d30e7bb95501c1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Sharing my 2026 Spotify Wrapped! Feel free to judge my music tastes I guess
+
+🔴NOW LIVE: www.twitch.tv/[user]",0.75,positive,features_ux,True,neutral,gemini
 bsky_04343d4ffb2ce1de,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Who Crashed Out Worse: Jensen Huang or the Essence Fest Owner on Roland Martin’s Show?
 
 The Lurie Daniel Favors Show - @[user] on @[user] 
@@ -31,6 +38,15 @@ youtube.com/live/79auNnc...",-0.2732,negative,other,False,neutral,gemini
 bsky_044bd08c6bbf3d35,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"In related news, my Spotify Wrapped age this year was 67.",0.0,neutral,features_ux,False,neutral,gemini
 bsky_04a5b7851b9631a5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Suzi's Spotify Wrapped is in 🎶 9.4M listeners, 47M streams, 2.4M hours, 184 countries. Grateful for how far she's come — even more excited for where she's going. 🙌 www.instagram.com/[user]/DggU7wiG7D0/ #GospelSky",0.6901,positive,other,False,neutral,gemini
 bsky_04aa85dc5771bc76,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"People sharing bandcamp friday posts and then not buying anything themselves because they ""can't afford it"" while simultaneously paying for their Spotify subscription 👍",0.4215,positive,pricing,True,negative,gemini
+bsky_04cd5119697a9a46,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I'm only 24 btw and am told I just shaved my beard💃,0.0,neutral,other,False,neutral,gemini
+bsky_056b54360c55756d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🆕 New artists added to Les Vieilles Charrues 2027
+
+🔥 Meryl, Marguerite, Sam Sauvage, 16 Horsepower, Eva (5 total)
+
+🎶 All my playlists & socials: festivalplaylist.com
+
+#FyreFestivals #Les_Vieilles_Charrues_2027 #IndieMusic #RockMusic #LiveMusic",-0.34,negative,other,False,neutral,gemini
+bsky_07198ae4fe4af12e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,unfortunately no spotify for me this year lol i did loop 八仙 songs on youtube music tho,-0.2023,negative,features_ux,True,negative,gemini
 bsky_084f7c384b772304,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My Spotify twin was a 50 year old in Australia,0.0,neutral,features_ux,False,neutral,gemini
 bsky_0994ad432b70436e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Would folks recommend Tidal over Apple Music?
 
@@ -41,67 +57,56 @@ It's so cool!",0.8671,positive,other,True,neutral,gemini
 bsky_0bddc9ae7c91b5fb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped 2026 not showing? How to find and fix it
 
 #Spotify #SpotifyWrapped #Music",0.0,neutral,reliability_bugs,True,negative,gemini
+bsky_0cd2e6c6ea3d559d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,i wonder how my spotify twin from brunei is doing rn,0.0,neutral,features_ux,True,neutral,gemini
 bsky_0d014193b30c717f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Ummmmm, let's not)
 
 Discussion: read.skyreader.app/bit.ly/4gaUhUQ",0.0,neutral,other,False,neutral,gemini
+bsky_0db7a21647d4f0ee,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Meet the new boss….same as the old boss…
+
+Won’t get fooled again!
+
+Do we need to buy the State Department a Spotify subscription?",-0.4389,negative,pricing,True,negative,gemini
 bsky_0e084fec2270e5fa,Spotify,bluesky,bluesky,spotify,2026-12-04,False,And on Spotify: open.spotify.com/episode/1Q7O...,0.0,neutral,other,False,neutral,gemini
-bsky_0e81d95660383414,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I deleted my Spotify account like a year and some change ago I think. Not that I used it much. I just listen to whatever I have saved in FLAC or MP3 format, which oddly enough is a lot of game soundtracks and new jack swing albums.",0.6486,positive,other,True,neutral,gemini
 bsky_0f78dd4fd43d0802,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I enjoy the creativity behind Spotify wrapped. The metrics they share are creative and make me smile.
 
 www.spotify.com/wrapped-shar...",0.9081,positive,features_ux,True,positive,gemini
-bsky_126e388fbe76b9d1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Y será que el gemelo de Spotify de verdad existe? O nada más agarraron datos random y me dijeron que esa persona existía?,0.0,neutral,features_ux,True,neutral,gemini
+bsky_0ffbeda188f805aa,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I hope their pillow is always cool,0.6369,positive,other,False,neutral,gemini
+bsky_120fa21e8f314420,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Anyway here's my knock-off Spotify wrapped. That fireworks album is really good,0.4927,positive,features_ux,True,positive,gemini
+bsky_123416cba4f35912,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify told me they couldn’t find a twin for me because my taste in music is so unique and incredible and special. Happy for you guys though.,0.7871,positive,features_ux,True,neutral,gemini
+bsky_12f2660abfc75f2e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,##music #nowlistening #therapy #nowstreaming #nowplaying #Spotify First up today is Therapy,0.0,neutral,other,False,neutral,gemini
+bsky_15da44e3f4cc7684,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Don’t know what to do w my Spotify age being 21 😄,0.6705,positive,features_ux,True,neutral,gemini
+bsky_16d49f2eb9e6cc38,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"That’s why I don’t use Spotify. Stop renting the table and expecting a full service experience for free.
+
+In others words, fuck Spotify. Support artists directly.",0.0772,positive,pricing,True,negative,gemini
 bsky_1879c2ac60ea058b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Using Spotify mainly for podcast listening does weird things to your wrapped…,-0.1779,negative,features_ux,True,neutral,gemini
 bsky_18c4176bf7e8ad0e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🎵 New festival playlist created for Les Nuits Botanique 2027! Check out the lineup and get your tickets!
 
 🎶 All my playlists & socials: festivalplaylist.com
 
 #FyreFestivals #Les_Nuits_Botanique_2027 #IndieMusic #RockMusic #NewPlaylist",0.6988,positive,other,False,neutral,gemini
+bsky_1bb262c4cef5dc70,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I hope everyone enjoys their spotify wrapped. I dropped Spotify at this year for Qobuz. My experience with Qobuz has been mostly good.I think their algorithm could be better and I can't deny the fact I've been introduced to new genres and music this year because of them (hello cold wave music.),0.8789,positive,features_ux,True,positive,gemini
+bsky_1bc8ed531b07c78d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Made my own wrapped since I don't use Spotify. 
+This was also from all the music I played since I got back into DJing again.",0.34,positive,other,False,neutral,gemini
 bsky_1c828a05d585f6cb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Ah, here... Spotify, this is getting a bit weird now...",-0.1779,negative,features_ux,True,neutral,gemini
 bsky_1cb3551a23a001a3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I’ve never used Spotify, I listen to music the way god intended: from all the mp3s I ripped from CDs in 2005 and hoarded on various machines since then and a lot of them have fucked up metadata and none of them play at a consistent volume. The way GOD INTENDED.",-0.3618,negative,other,True,neutral,gemini
 bsky_1d22b76de22daf6d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Heard it on Spotify, but it is on YouTube:
 
 youtu.be/qVdJjl72AA0?...",0.0,neutral,content_catalogue,False,neutral,gemini
-bsky_1d4e3e717ab126c5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Thanks to RouteNote Mind Your Own is coming to DSPs (aka Spotify, iTunes etc) SO BE READY TO BUNP MIDN YOUR OWN ON SPOTIFY DAWGZZ🔥🔥🦅",0.5119,positive,content_catalogue,True,positive,gemini
-bsky_1e2b358da637180b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,get off Spotify and pirate mp3s to an sd card in your phone like a human being with agency.,0.3612,positive,other,True,negative,gemini
+bsky_20c0058155d043ca,Spotify,bluesky,bluesky,spotify,2026-12-04,False,#Finally my #spotifywrapped @[user] Wrapped #spotifyalgorithm #2026 #MostPlayed 🎵💗 My top music taste was @[user] ; @[user] ; @[user] ; @[user] ; &  @[user] not surprising since I had to listen to a lot of these songs for my @[user] musical perfo,0.7083,positive,features_ux,True,neutral,gemini
 bsky_21204e22b5f0ef79,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Making out with my Spotify music twin,0.0,neutral,features_ux,False,neutral,gemini
-bsky_217b3a4b53ee1277,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped 2026 introduced an Audio Twin feature matching users by music taste. Because it keeps users anonymous, fans built sites to help twins connect.
-
-https://hmjournal.com/en/s/fVUEvC_y",0.4019,positive,features_ux,False,neutral,gemini
-bsky_2230fda25945418a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"New Traina Thoughts Podcast with Sal Licata
-
-- Thanksgiving NFL ratings
-- Sal's struggle to watch Netflix game
-- MLB lockout
-- Aaron Rodgers saga
-- Spotify Unwrapped FOMO
-- Top 10 sports pods
-- Arrest story feedback
-
-YouTube: shorturl.at/PW0qg
-Apple: shorturl.at/ZONtC",-0.4404,negative,other,False,neutral,gemini
-bsky_225fbff51960c24f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"It's tough promoting my own music, because I feel like there's no way to do it without feeling like I'm coming off as arrogant. But I am going to ask you to give it a listen anyway, because some people have in fact told me it's pretty good. Take their word for it, not mine. linktr.ee/platinumxdra...",0.7882,positive,other,False,neutral,gemini
+bsky_2242049ac50e541d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,im the #1 mokael Jackson listener on Spotify #PalmerLucky,0.0,neutral,features_ux,True,positive,gemini
+bsky_22bf533def5f1ddb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I don't use spotify and qobuz pays people well so I'm on that.,0.2732,positive,pricing,True,negative,gemini
 bsky_23e923459158fd4b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,substack.com/@[user]/no...,0.0,neutral,other,False,neutral,gemini
 bsky_23fc95049c68c2e0,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Just when I was feeling a little down, wondering if anyone out there is listening, Spotify sent me a link to look at 2026 Wrapped. Not only was ""Gotta Get Away"" streamed 1K times, but I had almost 40K streams overall, with 553 listeners in 48 countries. THANK YOU!!!",0.7562,positive,features_ux,True,positive,gemini
-bsky_24611febe050cab2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Quick Spotify recap: put out an album this year after spending 5 years on it, got Max Tundra to remix a song, that remix is added to their popular “Pollen” playlist; remix gets over 6k streams, no other song from the album gets enough streams to be monetized. Total revenue: $16.",0.1531,positive,pricing,True,negative,gemini
 bsky_249a444a5fb7891e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"VASSY's Spotify Wrapped is in 🎶 20.6M listeners, 88.5M streams, 184 countries — two #1s this year, 'Dirty Martini' out now. 🙌 www.instagram.com/[user]/DggVOP8h1-N/ #GospelSky",-0.4404,negative,features_ux,False,neutral,gemini
 bsky_2507e7310471ee7a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped says rap had zero songs in the top 10 this year, US or global. Same year R&B and hip-hop was still America's most-streamed genre, 180.3 billion streams in six months. The listeners didn't leave.",0.2378,positive,features_ux,True,negative,gemini
+bsky_25b24bddaf82c13a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I don't really use spotify, here's some cool 2026 albums I've been listenin to recently tho",0.3182,positive,other,False,neutral,gemini
 bsky_26d4fd0d42b52100,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"OUT TODAY! An incredible improvised first meeting of the Cansu Tanrıkulu/Nick Dunston Duo with the legendary drummer Joey Baron. Listen via the link below anywhere you listen except for Spotify. Enjoy!
 
 outofyourheadrecords.lnk.to/attheharbor",0.5837,positive,content_catalogue,True,negative,gemini
-bsky_275f700a68cd9bb3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I’m doing my Spotify wrapped list since we already know it’s shit I like and 98% of the songs and/or artists I sincerely doubt they will recognize. 
-
-What do you mean one of your top tracks was If You Were Here by Thompson Twins, Kelly??",0.168,positive,features_ux,True,negative,gemini
-bsky_293df4ae6c62cab3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Locked On Canadiens - Daily Podcast on the Montreal Canadiens got my top spot. More in my #SpotifyWrapped. 
-
-@[user] @[user] @[user] 
-
-www.spotify.com/wrapped-shar...",0.2023,positive,features_ux,False,neutral,gemini
 bsky_29a269e530906d67,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I don't have a Spotify Wrapped, but I do have an Apple Music Replay. 😂 And Melanie Martinez dominated. I was obsessed with HADES.",0.4215,positive,features_ux,True,neutral,gemini
-bsky_2bb10f75777daeb2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,This feels like Dead Internet Theory has breached containment into real life.,-0.4215,negative,other,False,neutral,gemini
-bsky_2bfb697db7225efe,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Listen & save on Spotify:
-open.spotify.com/track/0TYAyC...
-
-Adding this one to the community playlist via @[user] 🎵",0.4939,positive,content_catalogue,False,neutral,gemini
+bsky_2a3621674d4c66f2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"My Spotify twin is a 42yo in Helsinki, so I guess I’ve got that going for me.",0.0,neutral,features_ux,True,neutral,gemini
+bsky_2ad1c5291d04420f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Not my Spotify twin being in their 50s and the other side of the world 😂 #SpotifyWrapped,0.4404,positive,features_ux,True,neutral,gemini
 bsky_2c145b4e3696d8a8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"UNMISTAKABLE SIGNAL is a journey
 
 Trust the resonance. Follow the light. Remain open to what comes next.
@@ -115,37 +120,28 @@ eonARCADIA studios
 #GRIDdriven #EOSluminaRECORDS #eonARCADIAstudios
 
 open.spotify.com/album/6Lj2BG...",0.5106,positive,content_catalogue,False,neutral,gemini
-bsky_2ca452296021260f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,pick a number between 1-100 and I’ll give you one of my top Spotify wrapped songs of 2026 !! ✨💖 (copied from @[user]),0.8856,positive,features_ux,True,positive,gemini
+bsky_2d088ae4151d73f9,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"spotify being a turd of a company who have always been looking to pay artists less to the point where they introduced fake artists to playlists to avoid paying out, added reams of ai produced music, ran ICE ads in the US, paid shitbird Rogan millions of dollars, CEO investing in weapons...",-0.8225,negative,pricing,True,negative,gemini
 bsky_2d412a0f5719e3c8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify listening age gap relationship,0.0,neutral,features_ux,True,neutral,gemini
 bsky_2e1dd7d4512e1b96,Spotify,bluesky,bluesky,spotify,2026-12-04,False,“No one wants to see your Spotify Wrapped” tweets mom sharing pics of her baby.,0.4215,positive,features_ux,True,neutral,gemini
-bsky_2e44d1088bf2ed45,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped's main purpose seems to be a reminder that we really need to go back to basics with the definition of metalcore. 
-
-Imagine a sonic compass with the four points being Earth Crisis, Botch, Shai Hulud and Undying. If it doesn't fit somewhere on there, it's not metalcore. 
-
-#metalcore",-0.7359,negative,features_ux,True,neutral,gemini
-bsky_326328f323e144f0,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I just looked up her Spotify wrapped video and omg I’m dead! Her using the whole video to talk about how much she loved her bed is such a mood LMAO 🤣
-
-Like I feel that on a spiritual level! 😜😂",0.9248,positive,features_ux,True,positive,gemini
+bsky_2e1e1238cca984e7,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Me on my way to Karachi, Pakistan to meet my Spotify twin",0.0,neutral,features_ux,True,neutral,gemini
+bsky_2e911818d45f4627,Spotify,bluesky,bluesky,spotify,2026-12-04,False,my spotify 2026 playlist and its just all the songs i played on repeat while crying,-0.1779,negative,features_ux,True,neutral,gemini
+bsky_2f80007ff87e1d42,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"2026 SPOTIFY WRAPPED ANALYSIS
+(feel free to keep scrolling if that's not your thing)",0.5106,positive,features_ux,False,neutral,gemini
+bsky_30d675bc574c8c2a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify Wrapped: So last year it put my listening age at 63. That told me I was not exploring new music enough. So I am a point to find new people and some of them made it to my top 5 artists but it wasn't enough... I am still at a 63 listening age???,0.2359,positive,features_ux,True,negative,gemini
 bsky_329c469f792fb27c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"How many Football Manager saves are getting started in the nations and cities of a gamer’s Spotify audio twin?
 
 SK Slavia Praha, let’s roll.",0.0,neutral,features_ux,True,neutral,gemini
-bsky_3369a6540b3b7dd9,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"SPOTIFY
-I DON'T NEED A WRAPPED
-I'M AUTISTIC I REMEMBER VERY CLEARLY WHAT I LISTENED TO
-THANKS FOR COMING TO MY TED TALK",0.7089,positive,features_ux,True,negative,gemini
+bsky_330098870f138815,Spotify,bluesky,bluesky,spotify,2026-12-04,False,me confronting my Spotify twin in Lithuania,-0.1531,negative,features_ux,True,neutral,gemini
+bsky_33548b416fea616a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Oh look, my Spotify unwrapped arrived!
+#Spotify",0.0,neutral,features_ux,True,positive,gemini
+bsky_347397a8e99f8a41,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"We are once again humbled by our #SpotifyWrapped! Thank you for engaging with us with so many listens, shares, and comments! It's because of you our #harrypotter #podcast is still going strong!!!
+
+#hogwarts #hogwartsapod #wizardingworld #Spotify",0.8964,positive,features_ux,True,positive,gemini
+bsky_3575a8dfbff14dd8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I said uwrapped but I thing Spotify calls it wrapped lol. TIDAL calls it a Rewind and they also gives them to you monthly.,0.5719,positive,features_ux,True,neutral,gemini
 bsky_36f020e2f7e3f15b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Oh yeah 
 I got the Lana del Rey playlist on my Spotify now.
 Thank you",0.5719,positive,content_catalogue,True,positive,gemini
-bsky_37b234cf0954f5d2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Also streams at higher max quality.
-As a musician, I’m always going to recommend TIDAL over Spotify, even disregarding any political positions.",0.1531,positive,product_quality,True,positive,gemini
 bsky_386ae88362d51312,Spotify,bluesky,bluesky,spotify,2026-12-04,False,LOL me on the most recent pod. I like her highlights as much as the next guy but I’ve watched now about 2-3 90s against conference opp where I can’t say I was gripped as much as with other NCAA forwards (she went undrafted in our NCAA draft thingy. There likely will be a redraft so #ItsNotTooLate),0.4618,positive,other,False,neutral,gemini
-bsky_38a91e4d5b20c898,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Today we're featuring ""Drift"" by DJ Klix, a deep/hypnotic techno track.
-
-Released on Klix Rec on November 13, 2026, we love it: a well-deserved 4/5 from Vernon Editorial. Even at 6 minutes and 30 seconds, it's…
-
-🎧 Spotify · Deezer · Apple Music · Tidal · Beatport
-
-Vernon's picks · Dig more Techno",0.6369,positive,other,False,neutral,gemini
 bsky_3916833cf84cc534,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"We put together an RGU Library Wrapped over on our Instagram - www.instagram.com/[user]/DgfiRTujO2y
 
 For those who don't use it, here's some highlights!",0.0,neutral,other,False,neutral,gemini
@@ -158,33 +154,33 @@ Spotify: open.spotify.com/playlist/2jA...",0.4926,positive,other,False,neutral,g
 bsky_4042697924764878,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"You: ok. Time you then spend reading or listening to music or learning an instrument or-
 
 Them: actually I have assigned several agents to generating novels and songs for me, they're on Kindle and Spotify if you'd like to see. One agent makes a morning podcast for me, it saves so much time",0.3612,positive,features_ux,True,neutral,gemini
-bsky_416ce93613778ec1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I like Spotify Wrapped because it will tell me ""Based on your music twin in Belgium, we think you would really like ... Outkast"". Thanks guys. Are they new?",0.8016,positive,features_ux,True,positive,gemini
 bsky_42699d7d0e2d0fcd,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Apple Music's unwrapped or whatever sure is ugly this year, ain't it. BUT AT LEAST IT AIN'T SPOTIFY!!!! WOOOOOOOOO!!!! Seriously though, stop using that garbage",-0.5706,negative,product_quality,True,negative,gemini
-bsky_435bcdfa2071d941,Spotify,bluesky,bluesky,spotify,2026-12-04,False,hello spotify wrap,0.0,neutral,features_ux,True,neutral,gemini
-bsky_4450820dffd87541,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"So if I want to finally extract myself from Spotify, what do people recommend, Tidal or Qobuz? 
+bsky_433be0b8f9d4b148,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify wrapped. Bsky wrapped. What will we think of next? Christmas presents wrapped?,0.0,neutral,features_ux,True,neutral,gemini
+bsky_46c1c58fdeda277c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"More/Less #463 — 17/25
 
-I want to be able to:
+🟥🟩🟥🟩🟩 Google Searches
+🟩🟩🟩🟩🟥 Spotify Streams
+🟥🟥🟩🟥🟩 Movie Ratings
+🟩🟩🟩🟥🟥 Prices
+🟩🟩🟩🟩🟩 Trivia
 
-1/ easily move over my playlists, and 
-
-2/ be able to listen to a diverse catalog (e.g. Canadian folk, Mandopop, French/Italian, Classical too).",0.6969,positive,content_catalogue,True,neutral,gemini
-bsky_458064334dd2cd36,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Read music journalism from an outlet that won’t treat the single largest streaming service as the ultimate word in music culture, or regurgitate its data dumps for stories.",0.0,neutral,community_culture,True,negative,gemini
+Play Today's Game: less.gg/moreless",0.34,positive,other,False,neutral,gemini
+bsky_47929c0f5d65402d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"#NowPlaying 🎶 ""Spécial"" by Camille LV 💿 🎉",0.4019,positive,other,False,neutral,gemini
 bsky_481fa14c9f5fe814,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Emily Brooke's Spotify Wrapped is in 🎶 58.7K listeners, 234K streams, 148 countries — independent artist, and this is pre-album stats. 🙌 www.instagram.com/[user]/DgdOevSG2DF/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,other,False,neutral,gemini
 bsky_4858c9174c4f07c4,Spotify,bluesky,bluesky,spotify,2026-12-04,False,spotify said my no 1 artist was sensitive young men with shaggy mullets and dangly earrings in case anyone needed me to listen to them,-0.296,negative,features_ux,True,neutral,gemini
-bsky_4877e20d03fdce55,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I want a girl to yearn for me so hard she stalks my Spotify listening history,-0.1447,negative,features_ux,True,positive,gemini
 bsky_48da8b25cff6afc3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify: open.spotify.com/episode/1HJQ...,0.0,neutral,other,False,neutral,gemini
 bsky_4a2a6d6d593615f7,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"People online don’t understand why I find the new ‘your audio twin’ thing Spotify are including with their ‘wrapped’ this year super creepy. It’s like, data invasion with a bow put on it to make it seem cuter.",0.8658,positive,features_ux,True,negative,gemini
 bsky_4a8d8a99383a36fa,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I don't use Spotify, but here's my PocketCasts wrap up",0.0,neutral,other,True,neutral,gemini
-bsky_4ae10d585fad7866,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"letterboxd stats are more honest than spotify wrapped because it covers the whole year and there’s no algorithm, it’s just straight up the movies you watched",0.5095,positive,features_ux,True,negative,gemini
 bsky_4b315d4e1969011d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Me hanging out with my Spotify Twin: a middle aged dude from Brazil
 
 #SpotifyWrapped #cartoon #brazil #smilingfriends",0.0,neutral,features_ux,True,neutral,gemini
-bsky_4b6714b86c3b9bdf,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Carly Ann Taylor's Spotify Wrapped is in 🎶 1.2M listeners, 4.2M streams, 183 countries — worship-pop on Curb Records. 🙌 www.instagram.com/[user]/Dgdj7XuEomF/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,other,False,neutral,gemini
 bsky_4c5fffeb0080a73b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Listen to tracks from #WhiskeyChowder’s debut #album #Uncorked for free on #Spotify. Second track: #GoodCoffee.
 
 https://open.spotify.com/track/1cuv92qCdrlbd4BeGv53a2  
 ---
 #spotifymusic #spotifyplaylist #blues #americana #indieartist #indiemusician #indiemusic #music #3IM",0.5106,positive,other,False,neutral,gemini
+bsky_4c74c6303e37b61c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My Spotify wrapped,0.0,neutral,other,False,neutral,gemini
+bsky_4cc6b73ce9df01fd,Spotify,bluesky,bluesky,spotify,2026-12-04,False,The nerds' Spotify-unwrapped.,0.0,neutral,features_ux,True,neutral,gemini
 bsky_4ce0dc0f7fe8a86b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Sound Of Salem's Spotify Wrapped is in 🎶 3.5M listeners, 34.8M streams, 184 countries — ministry first, sharing Jesus over building a brand. 🙌 www.instagram.com/[user]/DgdNSr9gOfE/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.4215,positive,other,False,neutral,gemini
 bsky_4e8a447d09474cc5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Hit them where it hurts #unsubscribe from and #boycott
 
@@ -212,10 +208,18 @@ bsky_4e8a447d09474cc5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Hit them
 #CBS
 #nbc
 #hobbylobby",-0.5719,negative,pricing,True,negative,gemini
+bsky_4ee8ba3c3a8f598d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Hey while everyone’s wraps are coming out it should be noted that last year Spotify said I was 67,0.0,neutral,features_ux,True,neutral,gemini
+bsky_4efb9edf6b408373,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My audio twin would never support Spotify for their cunty no-longer-number-one podcast,-0.3089,negative,community_culture,True,negative,gemini
 bsky_54777ae5c2cdf65e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"no one cares about your age on spotify, just listen to this!
 
 www.youtube.com/watch?v=O8vh...",-0.6088,negative,other,False,neutral,gemini
-bsky_57d2ebbc3774af3c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Lilly Moss's Spotify Wrapped is in 🎶 534K listeners, 896K streams, 175 countries — country singer betting on better, thanking every listener who put it on repeat. 🙌 www.instagram.com/[user]/Dgdyu6PkUqt/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.4404,positive,other,False,neutral,gemini
+bsky_571e8ae9e6fbe238,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"You all have your fancy Spotify and Bluesky wraps
+
+I have Playback from @[user]
+Which makes me look utterly fucking insane. 🫠
+
+If you needed cred that I am indeed selective for the recommendations I post every Thursday...well here you go.
+I watched 5,538 podcast episodes last year.",-0.5059,negative,features_ux,True,positive,gemini
 bsky_580ae73ad448c4ab,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"¡Nuevo episodio! Dedicado a la película DRIVE de Nicolas Winding Refn (2011). Disponible ya en tu plataforma de podcasts favorita. #cinexpressthrowback 🎙️ 🎧 
 
 Spotify: open.spotify.com/episode/1cao...
@@ -223,75 +227,62 @@ Spotify: open.spotify.com/episode/1cao...
 Apple: podcasts.apple.com/us/podcast/c...",0.0,neutral,other,False,neutral,gemini
 bsky_58a2ba03ad04630e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Share some of your Spotify Wrapped me me! Love seeing what people are listening to. Personally, I pumped lots of instrumental music into my ear holes this past year. 🤘",0.7712,positive,features_ux,True,positive,gemini
 bsky_58d8ab6f6340152e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Sorry but Spotify are evil,-0.8047,negative,other,True,negative,gemini
+bsky_59e43897123f700f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Music PSA 2027,0.0,neutral,other,False,neutral,gemini
 bsky_5a2860bd1bdcf38b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Alexa Cappelli's Spotify Wrapped is in 🎶 1.7M listeners, 12.9M streams, 183 countries — lil me would be smirking at this stats graphic. 🙌 www.instagram.com/[user]/DgdP53XmkUF/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,other,False,neutral,gemini
 bsky_5afd85b8fe22a4ba,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Kings's Spotify Wrapped is in 🎶 782K listeners, 6.7M streams, 183 countries — Baby K would be screaming so loud right now, and she is. 🙌 www.instagram.com/[user]/Dgdz2xwGJy_/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",-0.3818,negative,other,False,neutral,gemini
-bsky_5ccf8ffd4a95c333,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Lauren Christy's Spotify Wrapped is in 🎶 138M listeners, 1B streams, 57M hours, 184 countries — songs she wrote, reaching the whole world. The pen is powerful. 🙌 www.instagram.com/[user]/DggZJFyRDyS/ #GospelSky",0.5574,positive,other,False,neutral,gemini
-bsky_5cd8d4a85d302b60,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"This is house music, but it goes hard 🔥
-￼https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo?si=mu3vfS_7RU2anm-Ou4y1Zg&utm_source=native-share-menu&context=spotify%3Aplaylist%3A37i9dQZF1DX4JAvHpjipBk",-0.5719,negative,other,False,neutral,gemini
-bsky_5d1db3f416420aaf,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"big mo's Spotify Wrapped is in 🎶 3.6M listeners, 25.9M streams, 182 countries — God bless my supporters. 🙌 www.instagram.com/[user]/DgdEpTbPOdJ/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.4404,positive,other,False,neutral,gemini
-bsky_5dc87d25852d9860,Spotify,bluesky,bluesky,spotify,2026-12-04,False,audiotwin.app is anonymous and gives you the ability to chat with not only your twin but people that have similar taste based off of your top artists and top songs,0.6187,positive,other,False,neutral,gemini
 bsky_5ebd57fbc67388bb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,2026 Spotify Wrapped! Are you ready for 2027? 👀,0.4199,positive,other,False,neutral,gemini
+bsky_5f6a123ad5852288,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My hall pass 🙂‍↕️,0.4033,positive,other,False,neutral,gemini
+bsky_610153e9a4f51b56,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Podcast Episode: Augustus’ Rome and the Cloaca Ma...
+
+https://open.spotify.com/show/1a0h7zE6aEJsIf1grLcDUO?si=af84a814df074f24
+
+https://thirtysecondsofhistory.com/podcast/augustus_-rome-and-the-cloaca-maxima_-sewer-power-and-the-butterfly-effect?utm_source=bluesky&utm_medium=post
+
+#podcast #history",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_625af5b137bf5fb8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Oh yeah, I never posted this, but here's my Spotify Wrapped thingy
 (And if you don't know, 4 out of 5 of my top songs are from the same album LMAO)",0.882,positive,other,False,neutral,gemini
-bsky_633943739e77b19b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"My Instrumental Album- Life On Earth really performed this year down to sync, Spotify Discovery, TikTok & YouTube.. my top video on YouTube- Life On Earth #composer #synthesisers #piano #instrumental #retrosynyhwave #akaimpc #synths 
-open.spotify.com/album/5Iw3Y7...",0.2023,positive,other,False,neutral,gemini
 bsky_638bb11605d5e317,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"hold up, im busy. #starset #music 
 
 open.spotify.com/album/2NoOSC...",0.0,neutral,other,False,neutral,gemini
-bsky_64a3745772e8f079,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"No, Spotify, a new single from this toad-voiced bigot is not a Friday drop ""for me"".
-
-Ridiculous she's still getting chances and label promo, but no mystery as to why.",-0.4104,negative,content_catalogue,True,negative,gemini
+bsky_642b3bbd705a07f6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,#blackmetal #newalbum,0.0,neutral,other,False,neutral,gemini
+bsky_649f2eca03f9ebb5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Damn thing laughed at me for being single. Shut the fuck up spotify,-0.4939,negative,features_ux,True,negative,gemini
 bsky_66c24a91594e7d20,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Lol 😂 ah there's really nothing like a Spotify Wrapped throwing shade shaming weird *𝘈𝘩𝘦𝘮* 𝕘𝕣𝕖𝕒𝕥 music taste... if the algorithm doesn't raise an eyebrow at your rotation, are you even trying? 🤣",0.7014,positive,other,True,positive,gemini
 bsky_66f38eb6c2a392c7,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Breakthrough is built market by market — KATSEYE passed 3 billion Spotify streams, up 156% in Mexico, 130% in the UK, 121% in Germany. Watch the Short: https://www.youtube.com/shorts/ayig8Ta98Es",0.0,neutral,other,False,neutral,gemini
-bsky_6a3323345c87b618,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"This year’s Spotify Wrapped was quite a musical journey. It made me feel all warm and fuzzy. Yeah, music is my thing. Always has been.",0.4767,positive,other,True,positive,gemini
-bsky_6bafe677d1e9ebde,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Something similar happens with 80th-inspired synth music (that is discontinuous with idk Prefab Sprout), or with Jazz, or with Neusoul. Spotify clusters artists by cohort so tightly that it makes it impossible to discover new names, even if there are clear quotations, inspirtations, continuity",0.296,positive,features_ux,True,negative,gemini
-bsky_6bca9aac68360429,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"First time Alk3 wasn’t my top band. It’s because Spotify will no longer let me do discography plays so I have been listening to more playlists.
+bsky_66f3e6fa74ddf182,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Listen here ⬇️ 
 
-As much as I love TFB, I barely remember listening to them this year. I was certain it would be Militarie Gun, who I listen to constantly.",0.6705,positive,features_ux,True,negative,gemini
+🟢 Spotify: tinyurl.com/2z8zmm59
+
+⚪️ Apple: tinyurl.com/mr3w6t2w
+
+🔴 YouTube: tinyurl.com/35htc7va",0.0,neutral,other,False,neutral,gemini
+bsky_6869e2527c87f66f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"All the 20 somethings at work looking at their Spotify year end things. Spotify telling them all they are in their 70s & 80s. They laughed. So I check mine. It says I'm 47. 
+
+Gotta admit that didn't bother me one bit.",0.7037,positive,features_ux,True,positive,gemini
+bsky_6941e0814a80a000,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I ain’t got Spotify like the cool kids but still thought it was a decent list. Durand Bernarr  ended up being my most listened to artist of the year and I was happy about that,0.8151,positive,content_catalogue,True,positive,gemini
 bsky_6c02a4cd1c751ff6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"#Horror #Spotify #Narration #RedTreeHouse
 
 open.spotify.com/episode/5aYs...",-0.5719,negative,other,False,neutral,gemini
-bsky_6e99c8d84ffa24f5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Thank you to all those that voted in the inaugural Fantasy Critic awards.  The winners have been announced. Tune into the latest episode of Hype Factor for the full breakdown:
-Apple: tinyurl.com/ywy9abat
-Spotify: tinyurl.com/3e78n7e7
-Youtube: tinyurl.com/ms8mysmx",0.7579,positive,other,False,neutral,gemini
 bsky_70c433812820a39f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I realized I didn't post my own Spotify wrapped, so here it is",0.0,neutral,other,False,neutral,gemini
-bsky_717b27b97e694dcf,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"“Folks have made a clear distinction not to ask too many questions about the person Michael Jackson while they’re enjoying his music,” said Mark Anthony Neal, a professor of African and African American studies at Duke University who teaches a class on the singer.
-www.thetimes.com/us/news-toda...",0.7184,positive,other,False,neutral,gemini
 bsky_74fcb2bfcbbaf950,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Happily not had to unfollow anyone for posting their Spotify wrapped yet… although that only applies to Bluesky… The meta apps are absolutely rife with the slop.,0.5574,positive,other,True,neutral,gemini
-bsky_75968a8dd6559dfe,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"SNÖWFLAkE MAkER -  Cold Fresh Air -  The Remixes
-ONLINE 
-SINGLE 2026
-
-Written and Recorded at L'atelier Studio, France 
-
-#snowflakemaker 
-out on DAXTV
-
-push.fm/fl/cfa
-
-#BandcampFriday",0.3182,positive,other,False,neutral,gemini
 bsky_77c7463b2b6f0022,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"After moving away from Spotify this year, I created the one thing I missed from it, a Wrapped. Here is my hand-coded, no AI, music app Amp Wrapped.",-0.34,negative,other,True,neutral,gemini
-bsky_7843a29b1ccf7b5a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"POV: Every rainy night reminds me of you. 🌧️❤️
-
-🎧 “All I Think of Is U” by Edren
-On Apple Music & Spotify.
-
-#lofistudy #lofimusic #lofibeats",-0.0772,negative,other,False,neutral,gemini
 bsky_79abab5850fb29b3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Kiddo is doing her Spotify wrapped and is very excited by her stats? Idk. I’m old and don’t know what any of this means.,0.3167,positive,features_ux,True,positive,gemini
-bsky_7ac68be3b68a33fb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My #1 song on Spotify this year (probably for the exact reason you mention),0.0,neutral,features_ux,True,neutral,gemini
+bsky_7a50bb215f781e02,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"My Spotify twin is a Sagittarius. I'm starting to think this my be less scientific than I, at first, believed.",0.0,neutral,features_ux,True,neutral,gemini
 bsky_7b72130517e07d9f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"THIS!! Lets be real here. Why are you on Spotify? Do better, make good choices",0.7494,positive,other,True,neutral,gemini
-bsky_7b73062a9e5d46da,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"open.spotify.com/track/2ZaTom...
+bsky_7b8808158ffb7986,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I forced myself to finish #AVENGERS: KANG DYNASTY's 169-pg script b/c of the new podcast (out now!). The Kangs' goal? Get the 10 Rings & Ms Marvel's bangles!
+So what do #TheAvengers do? Send Shang-Chi and Ms. M *to the Kangs* on a mission to stop them...byyy bringing them the weapons they need!??🤦‍♂️💩🪠",-0.8731,negative,content_catalogue,True,negative,gemini
+bsky_7c2144ef71b3cf0f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Song Of The Day: BOI WHAT - Dear Magic Conch Shell
 
-#music #Spotify #Spotifywrapped #nowlistening #FridayFeels #MomoBoyd #InfinitySong",0.0,neutral,other,False,neutral,gemini
-bsky_7c332dee72b3d5d4,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Why does everyone's Spotify Twin live in Canada?,0.0,neutral,features_ux,True,neutral,gemini
+open.spotify.com/track/26dIAp...
+
+#songoftheday #spotify",0.3818,positive,content_catalogue,False,neutral,gemini
 bsky_81c4eb0ab438ca2a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"We need to get Spotify to get rid of their AI Playlist and AI Persona - I like Spotify and am full cognizant they are atrocious regarding royalties, but this is even more of a slap in the face.I won't listen to it and they should get rid of it - very limited streaming now and Apple is not an option.",0.066,positive,features_ux,True,negative,gemini
-bsky_82e3755832b8afa5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Old man at McDonald's, Ronald McDonald House, journaling as therapy, Wayne's World, Haroumi Hosono, new Rockets Spotify listeners, Jane and Raye
+bsky_81e8c5fec68570a3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Checks out. #SpotifyWrapped 
+www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini
+bsky_82f911d6341acfd3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Big massive thanks to everyone for enjoying my music, look out 2027 I’ll be back with more 👌🎶🎸 
 
-buttondown.com/rickwebb/arc...",0.0,neutral,other,False,neutral,gemini
+#alexj #music #spotify #spotifywrapped #newmusic",0.9186,positive,other,False,neutral,gemini
+bsky_84299379e84bb84a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,And since i don't use Spotify my YouTube Music is even more accurate but even weirder and yet not surprising,-0.4536,negative,features_ux,True,neutral,gemini
 bsky_84d886622dc9e2ed,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Recurso 'Outro Eu' da retrospectiva do Spotify faz usuários quererem conhecer seus sósias musicais na vida real,0.0,neutral,other,False,neutral,gemini
-bsky_86e81e8e69d47e1a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I don't have Spotify (I've never quite figured out playlists. Not very nuerodivergent of me), but if I did, it'd be very concerned about the number of times I've played the dead south's version of rox in the box (it scratches the brain itch so good) and probably bluegrass in general.",0.4043,positive,features_ux,True,neutral,gemini
-bsky_87f168b70e2aa5fe,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify's new feature matches users with ""musical twins"" around the world based on listening habits, sparking a viral desire among fans to connect with their distant audio counterparts in real life.",0.4019,positive,other,False,neutral,gemini
 bsky_883aa328829d536b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Gestura is out on Google Play. 👌
 
 Prop your phone up, make a hand gesture, and your music responds: play, pause, next, previous, volume. Works with Spotify, YouTube Music and more.
@@ -299,74 +290,39 @@ Prop your phone up, make a hand gesture, and your music responds: play, pause, n
 Free 7-day trial, then a one-time purchase. iPhone soon.
 
 play.google.com/store/apps/d...",0.9495,positive,other,False,neutral,gemini
-bsky_894d1486ce3c02d2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"All over the place #SpotifyWrapped 
-www.spotify.com/wrapped-shar...",0.0,neutral,other,False,neutral,gemini
-bsky_89f50be89eabe6b5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Mystique's Spotify Wrapped is in 🎶 14K listeners, 20.7K streams, 118 countries — she only rereleased music this year. 🙌 www.instagram.com/[user]/DgdE2elm7_m/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,other,False,neutral,gemini
-bsky_8ae52bf07ad07181,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Your Spotify Wrapped for the 2026 WV Legislative Session is here.✨,0.3182,positive,other,False,neutral,gemini
-bsky_8d94514966523301,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Seriously Spotify your trippin!
-Music age is 76 when my top 4 is 
-Ice Nine Kills / Mick Gordan / baby metal and Bring me the Horizon
-
-76 year olds have good music tastes",-0.2003,negative,features_ux,True,negative,gemini
-bsky_8e11f5cfcadee33f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Could you add mine? 🙏https://open.spotify.com/track/5ddpGFM1mVfr41AmX5StDw?si=twFN8xotT4qhuS0FNU2n7Q&utm_source=copy-link&sci=spotify%3Acard-config%3A0J3QfekpfjGMV3AwzMBgC7,0.0,neutral,other,False,neutral,gemini
+bsky_8ea7ac8dc90f83d8,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My 8-year-old daughter has utterly beaten me at Spotify this year,-0.4754,negative,features_ux,True,neutral,gemini
 bsky_8f7461ee44bcbd17,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"last album of hers affected and impacted me deeply and intwined with my soul at the time… i hope this new one does the same, i love Elana open.spotify.com/album/4LEmLi...",0.7579,positive,other,False,neutral,gemini
-bsky_8f7e06177edf6943,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I don't support Spotify but I support this guy 100%. Find him at the other links. I've known him since MySpace Days! ❤️,0.4961,positive,other,True,negative,gemini
-bsky_914dcd4351bd012e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"#writingcommunity #audiobooks. 
-#AuthorsRepublic an an audiobook distribution platform is a great alternative to Audible or Spotify direct. They now demand self-disclosure of AI use, unlike Spotify, InAudio,(Formally Findaway Voices) and Audible.",0.5574,positive,content_catalogue,True,negative,gemini
 bsky_943947e8653c364d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Wow, lookit this nerd",0.3818,positive,other,False,neutral,gemini
 bsky_9500cd11df56a05e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"📰 Eagles: The Eagles ruled out TE Dallas Goedert (shoulder), S Marcus Epps (foot) and CB Jonathan Jones (ankle) for Sunday at Arizona in their final injury report — per NBC Sports Philadelphia #FantasyFootball
 🎙️ Hear Philly Stat Line on Spotify: open.spotify.com/show/3NOsLC4...",-0.4215,negative,other,False,neutral,gemini
+bsky_980215b08f4ac9ab,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I wasn't going to do mine, but I like your different sizes of avatars, so now I'm too curious. I'm sort of nervous about doing my Spotify wrapped for some inane reason.",0.4785,positive,features_ux,True,neutral,gemini
 bsky_9b4314fe7e6be202,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🎵 New festival playlist created for Klagenfurt Festival 2027! Check out the lineup and get your tickets!
 
 🎶 All my playlists & socials: festivalplaylist.com
 
 #FyreFestivals #Klagenfurt_Festival_2027 #RockMusic #PopMusic #NewPlaylist",0.8395,positive,other,False,neutral,gemini
-bsky_9c6f8fafa2e045e5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Hi spoti twin wherever you are i love you, you seem cool as hell and i want to be your friend so bad 😔🤘",0.1248,positive,community_culture,True,positive,gemini
 bsky_9c7c1adcd1036e4c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,One of my Y13s Spotify put him in the top 0.07 listeners globally to Luís Miguel.,0.2023,positive,features_ux,False,neutral,gemini
-bsky_9deda5e7b717ed88,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Last year Spotify put my listening age at 77. This year it has dropped to 22. #DorianGrayMaxxing,0.0,neutral,features_ux,True,neutral,gemini
-bsky_9e5fca5ba2351e51,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I have no FOMO for Spotify. At all.,-0.296,negative,other,True,positive,gemini
-bsky_9f569ed1864a1c3c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🎵 New festival playlist created for Insane Festival 2027! Check out the lineup and get your tickets!
-
-🎶 All my playlists & socials: festivalplaylist.com
-
-#FyreFestivals #Insane_Festival_2027 #EDM #ElectronicMusic #NewPlaylist",0.7418,positive,other,False,neutral,gemini
-bsky_9f69e9dc112b4c75,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I would love to listen to this, however I do not use spotify anymore. any kind of direct download would be appreciated!",0.8313,positive,features_ux,True,negative,gemini
 bsky_9fb217920e2b5326,Spotify,bluesky,bluesky,spotify,2026-12-04,False,open.spotify.com/album/4jpTue...,0.0,neutral,other,False,neutral,gemini
-bsky_9fc79c95d12960ed,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Can’t wait for the dateline: the Spotify killer,-0.6486,negative,other,False,neutral,gemini
-bsky_9ff818c3d6fbd566,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🎧 Watch on YouTube or listen to The Unsyted Radio on Spotify, Apple Podcasts, Amazon Music or Audible.
+bsky_a17b7bd31a1fbb5d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Listening to #spotify #johnnycash #music open.spotify.com/track/6jXPZi...,0.0,neutral,content_catalogue,False,neutral,gemini
+bsky_a24e1aae170e4782,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Maybe I’m just starved but I think the Spotify AI DJ is flirting with me 🤭,0.6369,positive,features_ux,True,positive,gemini
+bsky_a2ca291f0fdfd666,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Fuck Spotify btw (I don't pay for it, begrudgingly use a family plan). Just wanna share some of the cool music I've been listening to that I think everyone should check out! There's a ton more I listened to off spotify! I would like to share those too some time
 
-What’s your favourite fishing mini-game? Drop it in the comments. Bonus points for terrible fish puns.
-
-#UnsytedGaming #FolkloreFishing #AccessibleGaming",-0.0,neutral,other,False,neutral,gemini
-bsky_a1e26273fd86e518,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Let me know what you think of it then. I switched to Deezer earlier this year and I've enjoyed it, the only thing I noticed was that some stuff that was available on Spotify wasn't in it, so I wonder how Quobuz's catalog is.",0.5106,positive,content_catalogue,True,neutral,gemini
+#music #music2026",0.6788,positive,other,True,negative,gemini
 bsky_a30b07bc0b3bca36,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Sophia Maria's Spotify Wrapped is in 🎶 131K listeners, 398K streams, 132 countries. 🙌 www.instagram.com/[user]/Dgg7M_GP0fg/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,features_ux,False,neutral,gemini
+bsky_a465583712824dcf,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Very interesting #spotifywrapped,0.4576,positive,features_ux,True,positive,gemini
+bsky_a5114a8b7835b4d5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"This is my Spotify twin, Gary. He lives in his mom’s basement in Iowa and posts racist memes on Facebook. He smokes clove cigarettes and drinks knock off Mt Dew from an anime cup. On the plus side, he has really good taste in music.",-0.204,negative,features_ux,True,positive,gemini
+bsky_a5be13e6c63cff9e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,looking through alternate music app options but a lot of them seem to either not actually have smaller artists i listen to or not host podcasts as well. youtube music is as as bad as spotify and kills my phone battery :(((,-0.8338,negative,reliability_bugs,True,negative,gemini
+bsky_a5ed1a85bc83e6a9,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"while i don't care much for spotify wrapped, it did bring back a memory of mine from college: my first spotify wrapped i did back in 2022 was how i found out ""hopebeat"" and ""vapor trap"" were actual names for music genres. 😂",-0.2565,negative,features_ux,True,positive,gemini
 bsky_a6ed3bb9fc8f6571,Spotify,bluesky,bluesky,spotify,2026-12-04,False,www.spotify.com/wrapped-shar... might be my most emo year yet,0.0,neutral,features_ux,True,neutral,gemini
-bsky_a7721fe1c2b0c99d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Pod 366 is back! We preview 2 features in theaters this week: Alex Prager's sci fi ""DreamQuil"" & Dario Russo's comedy ""The Fox,"" + the 20th anniversary release of ""Pan's Labyrinth"" & John Waters' always-anticipated best of 2026 list.
-
-366weirdmovies.com/pod-366-ep-1...",0.7901,positive,other,False,neutral,gemini
 bsky_a7950eff16fcfcbe,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🎵 New festival playlist created for Open Air Am See Festival 2027! Check out the lineup and get your tickets!
 
 🎶 All my playlists & socials: festivalplaylist.com
 
 #FyreFestivals #Open_Air_Am_See_Festival_2027 #PopMusic #LiveMusic #NewPlaylist",0.8395,positive,other,False,neutral,gemini
-bsky_a98d5fc833d8c2f5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"👑JONATHAN ANTOINE👑
-""CHRISTMASLAND PlatinumEdition""🎄
-ffm.to/christmasland-platinum
-
-#PEACEONEARTH /
-LITTLEDRUMMERBOY 
-open.spotify.com/track/6OJpOW...
-
-#Spotify #NowPlaying  #MerryChristmas #Album
-#December2026 #TVSky #Inspiration #Podcast #MusicSky #Musician
-#BlueSkyMusicChallenge
-ALLPLATFORMS",0.5267,positive,other,False,neutral,gemini
-bsky_aaf578530eb4ece2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Celebrating Danielle Stephens' Spotify Wrapped 🙏 5K listeners, 9.4K streams, 84 countries — top track 'God Is Real,' listeners up 3,977% this year. 🙌 www.instagram.com/[user]/DgfWZ4p... #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.765,positive,features_ux,False,neutral,gemini
-bsky_ab6f09770ca9c160,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Today is #bandcampfriday, where artists get to keep their sales. One single album sale is equivalent to about 2000 streams on Spotify.
-
-Buy music today from one of your favorite indie musicians!
-
-osirisdreams.bandcamp.com",0.5093,positive,pricing,True,neutral,gemini
+bsky_a8e1145aa3b1093c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I've never used Spotify - never will (I worked in Music venues and always found the idea suspect).,-0.296,negative,other,True,negative,gemini
+bsky_ac96e9ea5c6c6c5f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Veel gedraaid dit jaar volgens spotify en dat snap ik wel, zo mooi..
+♥️
+youtu.be/LYhY15aZnVc?...",0.6369,positive,content_catalogue,True,positive,gemini
 bsky_ae254c86f7e5d1e7,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I ditched Spotify ages ago, but I left behind some playlists, here's my Chanukah set:
 open.spotify.com/playlist/1Ud...",0.0,neutral,features_ux,True,negative,gemini
 bsky_ae8e739e241a153e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify warped,0.0,neutral,features_ux,True,neutral,gemini
@@ -377,19 +333,31 @@ share.google/1ucHThQ8Gb3W...",0.0,neutral,other,False,neutral,gemini
 bsky_b0437171dbdf9997,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Ça va certainement jouer quelques fois dans l'atelier cet album-là... 🥰
 
 Tu me manques Mark... mais merci. 🤍",0.8074,positive,content_catalogue,False,positive,gemini
-bsky_b1cacb77427a83c2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"After Louise (IG: [user]) was a Spotify discovery a few weeks ago. Sometimes a song plays after you're finished with the thing you were listening to. I kept listening. Indie pop.👇🏾👇🏾👇🏾
-
-afterlouise.bandcamp.com/album/nothin...",0.25,positive,features_ux,True,positive,gemini
+bsky_b0f109e1789588ed,Spotify,bluesky,bluesky,spotify,2026-12-04,False,wrappedtwinfinder.de#f=ugQk7nuC,0.0,neutral,features_ux,False,neutral,gemini
 bsky_b33cc599a2ccad3f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,We want you to know it's Bandcamp Day! @&#$ Spotify yearly wrap! Pitch Black Manor tunes make excellent Xmas presents! Link in the comments!,0.7326,positive,features_ux,True,negative,gemini
 bsky_b3a9bcf44d3b97e6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,spotify called my music chemistry complicated lmao.,0.5994,positive,features_ux,True,positive,gemini
+bsky_b4fe09b2191bd588,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"One song. Infinite possibilities. 🌌
+
+Sideways in Time is out now, everywhere. A journey beyond the ordinary, where music, imagination, and reality collide.
+
+🎧 Listen on Spotify: open.spotify.com/track/1Bc4q5...
+
+#SidewaysInTime #SHONSTA #ShonstaStudios",-0.0772,negative,content_catalogue,False,neutral,gemini
 bsky_b57632e3db94fc50,Spotify,bluesky,bluesky,spotify,2026-12-04,False,@[user] I’m top 2% listener on spotify and got excited to show my kid the video you sent me,0.4939,positive,features_ux,True,positive,gemini
+bsky_b64002ccabda889d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"This year, my Spotify listening DID get more eclectic. I've been listening more to folk genres, especially after listening to Anaïs Mitchell, and soundtracks made a comeback with me in general. Taylor just managed to hold on to her top spot by dint of the sheer volume of songs!",0.2714,positive,content_catalogue,True,positive,gemini
+bsky_b6df7d35eb633e37,Spotify,bluesky,bluesky,spotify,2026-12-04,False,There's like a hundred reasons to can Spotify at this point 😭😭,-0.5719,negative,other,True,negative,gemini
 bsky_b787841732bd9b5c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"i’m just a deep spotify hater. i’m not here to pass judgement, just hopefully remind people that there are other options they can potentially look into",-0.0258,neutral,other,True,negative,gemini
 bsky_ba3d241a6d379731,Spotify,bluesky,bluesky,spotify,2026-12-04,False,If you watch this whole thing you guna move to weho. TYG is on Spotify/apple. Go follow us. #singer #popmusic #gay #lgbtq #queerart,0.0,neutral,other,False,neutral,gemini
 bsky_bb52211e86557888,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"esqueci de postar minha retrospectiva do Spotify aq
 
 imagina esse top 5 numa mesa de bar",0.2023,positive,features_ux,True,neutral,gemini
-bsky_bbe90851300c701e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Really pleased to see how many of my friends are off spotify this year.,0.7425,positive,community_culture,True,positive,gemini
+bsky_bb8fde9d526eddf5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I almost exclusively use Spotify to listen to My Favorite Murder and Kiki Rockwell, so this makes sense. Also Spotify told me I should be listening in a spooky attic and I agree.",-0.0516,negative,features_ux,True,positive,gemini
+bsky_bbee0b8f4a7d0aca,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Not to mention local files actually just working properly (so you can actually get music that’s not on streaming!) and not the convoluted mess it is on Spotify,0.3404,positive,features_ux,True,negative,gemini
 bsky_be3312f17f2d7f9b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify Wrapped after parenthood 👀,0.0,neutral,features_ux,True,neutral,gemini
+bsky_bf0111bd909d1384,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I hate how much data Spotify collects on us AND STILL I’m sharing my Wrapped. 
+
+I’d also like to repeat my longstanding request that artists do a concert for their top 0.1% fans 😉",0.34,positive,other,True,negative,gemini
+bsky_bfd0920c2288b892,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Når vi først er inne på litt spotify hat her inne. Har framleis spotify abonnement og bruker det på laptopen frå jobben. Når eg er ute på reiser med dårlig dekning *så greier ikkje spotify å starte*. I små øyeblikk der den får lastet ned framsiden greier eg å komme meg inn på musikk som eg har,0.0,neutral,reliability_bugs,True,negative,gemini
 bsky_c211b6e43c674638,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"C'est parfois celle qui valorise ce que vos utilisateurs ont déjà fait.
 
 Vos données d'usage sont un actif. Spotify en a fait un événement.
@@ -400,34 +368,29 @@ bsky_c27cefbd40214c7d,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Bela Sno
 bsky_c2bae15cc11bf3f1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"The thing is Spotify used to be better at it. Pandora also was doing the same thing, I think these like based recommendation systems tend to collapse in on themselves",0.296,positive,features_ux,True,negative,gemini
 bsky_c2d31cd68421d1f2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,omg it's so good it absolutely dominated my spotify wrapped last year,0.5777,positive,features_ux,True,positive,gemini
 bsky_c58fd7c2ae9e6842,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Η Άννα Βίσση αναδείχθηκε η κορυφαία Ελληνίδα καλλιτέχνιδα στο Spotify για το 2026,0.0,neutral,content_catalogue,False,neutral,gemini
-bsky_c6d26c19a907cb54,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I don't use spotify but I know that this is my most played track of the year youtu.be/0-jGafnDLng,0.5483,positive,other,True,neutral,gemini
-bsky_c84700ab7a2da3b3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"The December Sweatdown 2K26 is here! The best of 2026!
-
-50 songs that I heard in 2026 that I consider the best of the year. Almost 5,000 words written on the songs chosen. 
-
-aaron.wrotkowski.ca/music/12/04/...",0.8745,positive,content_catalogue,False,neutral,gemini
 bsky_ca0c2105926df5c1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Solomon Ray's Spotify Wrapped is in 🎶 1.3M listeners, 21.1M streams, 184 countries — Billboard Year-End #7 Hot Gospel Songs Artist. 🙌 www.instagram.com/[user]/DgeC6UJDQut/ #GospelSky",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_ca75c3384420439a,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify doesn't just suck. Spotify is contributing to a genocide, destroying the value of art, and financing fascism. Sorry but scorning people for yelling at Spotify is of very bad taste. Even if you don't do anything else, just contributing to destroying Spotify is enough.",-0.9029,negative,other,True,negative,gemini
 bsky_cad70fdb3964e401,Spotify,bluesky,bluesky,spotify,2026-12-04,False,your Spotify twin uses + - - -,0.0,neutral,features_ux,False,neutral,gemini
-bsky_cd29ab376723a619,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Alana Solomon's Spotify Wrapped is in 🎶 3.6K listeners, 11.4K streams, 78 countries — country singer-songwriter, thanking every fan who kept her music rising. 🙌 www.instagram.com/[user]/DgdYc2Tm_UH/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.3182,positive,content_catalogue,False,neutral,gemini
-bsky_ce96208aff882d87,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Tidal is better than Spotify and still calls you out aggressively at the end of the year,0.1531,positive,other,True,negative,gemini
-bsky_d33ea326694f9ac1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I made a Chanukah playlist. (If anyone has a recommendation of something that isn't Spotify that can host playlists, please pass along!)
-
-open.spotify.com/playlist/1Xt...",0.3802,positive,features_ux,True,negative,gemini
-bsky_d4384d4a09e3e342,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Apparently, my Spotify twin is a 66 year old person in Tunisia",0.0,neutral,features_ux,False,neutral,gemini
-bsky_da83f202e8cb4d61,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped is becoming more than an annual music recap. The Audio Twin trend shows how shared music tastes can spark curiosity and connection, while raising questions about privacy. We also explored this year's Wrapped coverage at Fíor.
-
-getfior.com/articles/ana...",0.5106,positive,features_ux,True,neutral,gemini
+bsky_cea7ff4475c81119,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify calling me old as fuck for enjoying some jazz lol,0.4019,positive,features_ux,True,neutral,gemini
+bsky_d138691d90a5ba9b,Spotify,bluesky,bluesky,spotify,2026-12-04,False,cant wait for my coworkers to ask about my spotify wrapped and i gotta hit them w my freak bullshit,-0.7717,negative,features_ux,True,neutral,gemini
+bsky_d5d37196461a0dc6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Just got my Spotify wrapped I absolutely rinsed this album lol Apparently I am on my modern R&B arc.,0.4215,positive,features_ux,True,positive,gemini
+bsky_d76d41a82210c4bb,Spotify,bluesky,bluesky,spotify,2026-12-04,False,spotify audio twin? nah i wanna know who my bsky post-mate is,-0.1027,negative,features_ux,True,neutral,gemini
 bsky_db02957bff275bac,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"🔹de l'acquisition gratuite : des millions d'utilisateurs font la pub de Spotify sur leurs réseaux,
 🔹de la rétention : on vous rappelle tout ce que vous avez construit sur la plateforme,
 🔹du switching cost rendu visible : partir, c'est renoncer à son Wrapped de l'an prochain.",-0.128,negative,features_ux,True,negative,gemini
-bsky_e55643ffb918e95f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"to hell with spotify, but y’all are top 5 in my weekly rotation",-0.1531,negative,other,True,negative,gemini
-bsky_e6c410c8848536c4,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Daily Asset: “Asake Dominates Spotify Wrapped 2026”
-News update · Nigeria · 1 report
-Read: Daily Asset
-#NigeriaNow",0.6369,positive,content_catalogue,False,neutral,gemini
+bsky_e21ddf43d1767567,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"my spotify wrapped:
+top song: diddl is back
+top album: diddl is back
+top artist: diddl
+top genre: diddl is back
+I was in the % of Diddl listeners
+I listened to ""diddl is back"" 3 times, that's more than most people
+2026 was the year of ""diddl"" for me",0.6369,positive,features_ux,True,positive,gemini
+bsky_e24f852c01953ab5,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify Wrapped: it's obvious that 
+a) the home speaker is connected to your account
+b) your 8-year old discovered Eurovision",0.0,neutral,features_ux,True,neutral,gemini
+bsky_e5ab4b5102ffd91f,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"It said that I’m 88 but also my top artist was Lady Gaga, make of these Spotify data what you will",0.296,positive,features_ux,True,neutral,gemini
 bsky_e7b62ef0a916a124,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Not going to lie, I would have, and still would, 100% listen to music by an empty pool in 1990s California. Well played Spotify, well played.",0.7351,positive,features_ux,True,positive,gemini
-bsky_e99519f3c17a5de1,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Spotify Wrapped has informed me of the activation of my immortal super-intelligent snail and it's location.,0.25,positive,features_ux,True,neutral,gemini
 bsky_ea2633d42f5167d2,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Ally Minju's Spotify Wrapped is in 🎶 104K listeners, 844K streams, 174 countries — 'Unequally Yoked' album coming. 🙌 www.instagram.com/[user]/DgdVCttktP3/ #GospelSky",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_ea2fa245df2e4fb3,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"my spotify wrapped was so utterly chopped that i made a whole new playlist, i will not be humiliated like this. also im pivoting to apple music soon, just need to wait a bit longer",-0.0191,neutral,features_ux,True,negative,gemini
 bsky_ec0741ce5b415f4c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Men of a Certain ❌ EP 454. @[user] & I talk:
@@ -439,45 +402,29 @@ bsky_ed73b2a1950bfc43,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Saw my Sp
 bsky_ee6c650cc9cf48f0,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Spotify wrapped, Bluesky wrapped, YouTube wrapped. Authors don't want any of that!
 
 Just wrap up a big wad of cash and send it to us. Or at the very least, buy one of our reasonably priced books.",-0.1316,negative,features_ux,True,negative,gemini
-bsky_ee72b659a48709b6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I think I’d like to find my twin,0.3612,positive,features_ux,True,neutral,gemini
 bsky_ef3cb3263cd79756,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Eclectic,0.0,neutral,other,False,neutral,gemini
-bsky_f0e9384df54e132c,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"My Spotify 2026 Wrapped Thread!!!
-
-How did such a shit year start with such an absolute banger???
-
-Still my fave bbno$ song. So glad I got to see it live, even if I almost fainted in the club~✨️",0.679,positive,features_ux,True,negative,gemini
-bsky_f14742aee9a27876,Spotify,bluesky,bluesky,spotify,2026-12-04,False,my favorite music genre is woman,0.4588,positive,other,False,neutral,gemini
+bsky_f386c732bd989877,Spotify,bluesky,bluesky,spotify,2026-12-04,False,open.spotify.com/album/0ehFwj...,0.0,neutral,other,False,neutral,gemini
 bsky_f3be38877eabfc1e,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Switched last year, and now I yell at everyone too. It's cheaper and you get six user accounts for one subscription. Artists get more money. The audio quality is higher.
 
 WHY IS ANYONE USING SPOTIFY",0.0,neutral,pricing,True,negative,gemini
-bsky_f40be3266e5ee5be,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Absolutely 
-
-And
- Boycott use of Spotify",-0.3774,negative,other,True,negative,gemini
+bsky_f45d5198a31edb27,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Life hack - leave your woman-impressing playlists on repeat while you are away, then you can listen to the music you actually like when you come back and it won't show up on your Spotify wrapped",0.3182,positive,features_ux,True,neutral,gemini
+bsky_f54df2713d33e761,Spotify,bluesky,bluesky,spotify,2026-12-04,False,spotify wrapped !! >_< im surprised w2e wasn't #1 :O,0.5143,positive,features_ux,True,positive,gemini
 bsky_f5a3c151b34976c0,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"My Spotify twin is a 70 year old man in Kiev.
 
 I'm a 58 year old man in Texas.
 
 What does it mean",0.0,neutral,features_ux,True,neutral,gemini
 bsky_f635c64743862bb6,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"I got rid of my Spotify a while back, and so, I do not have a Spotify wrap, or a twin, is that the latest thing? I just have my records that I listen to, and some radio, which I should listen to more really. OK thank you.",0.7612,positive,features_ux,True,neutral,gemini
+bsky_f93d5dd25e48b0f4,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Just two queens queening,0.0,neutral,other,False,neutral,gemini
 bsky_f972e578668486be,Spotify,bluesky,bluesky,spotify,2026-12-04,False,My NEW #Spanish single OJALÁ (REVISITED) is out now at #AppleMusic https://apple.co/4cII87e and #Spotify https://open.spotify.com/album/5cRvcjoXUNiKhMAzt4K4QY Fall in love all over again with the new AfroBeat mix! #afrobeat #deep #latin #music #amapiano #tiktok #shazam #ibiza #tidal #hugel #edm,0.6696,positive,other,False,neutral,gemini
 bsky_fab00fd81c526420,Spotify,bluesky,bluesky,spotify,2026-12-04,False,I wonder if my Spotify twin in Brussels is thinking of me right now.,0.0,neutral,features_ux,True,neutral,gemini
-bsky_fb6ef9e662471fb9,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"#RewindFriday album recommendation post. 
+bsky_fc80f9e05f29be37,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"We'd love to be in your show! Shocking how quickly the year has gone! Not long anymore until… Santa’s Coming Tonight!! 
+Don’t miss it! :) 
 
-A Day at the Races - Queen. 
-Released in December 1976. 
-
-Apple Music: music.apple.com/gb/album/a-d...
-
-Spotify: open.spotify.com/album/6o6Pjy... 
-
-#Music #Albums",0.0,neutral,other,False,neutral,gemini
-bsky_fe442679abc216b7,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Why yes I am an elder millennial. What gave me away?,0.4019,positive,other,False,neutral,gemini
+You can hear it on Spotify  open.spotify.com/album/6r5y0N...
+Or watch the story unfold in the music video on www.youtube.com/watch?v=x8rH...",0.7243,positive,other,False,neutral,gemini
 bsky_fef49d284a375345,Spotify,bluesky,bluesky,spotify,2026-12-04,False,Getting roasted by my Spotify wrapped list was not something I was expecting on my bingo card for the end of this year...,0.0,neutral,features_ux,True,neutral,gemini
-bsky_ff4ebc902949ad12,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"my high schoolers every year are kind of baffled by the fact that i don’t use spotify, and i’m just like i’m an adult who hates ads and chooses to pay for other things. 
-
-plus they just want to make fun of my potential wrapped because they think they’ve got me pegged, bless their hearts.",0.872,positive,ads,True,negative,gemini
-yt_01023587cde5a69c,Spotify,youtube,youtube,spotify premium,2026-12-04,False,l  love   you  lisa,0.802,positive,other,False,neutral,gemini
+bsky_ffa70d2505c42328,Spotify,bluesky,bluesky,spotify,2026-12-04,False,"Got a song waiting for an audience? Independent artists can submit it to My Lonely Soul Music's Spotify playlists. It's FREE, NO sign-up. https://www.mylonelysoulmusic.com/spotify-playlists/#submit-track #IndependentArtists #SpotifyPlaylist #MusicSubmission",-0.1027,negative,other,False,neutral,gemini
 yt_0c6d87486f467086,Spotify,youtube,youtube,spotify premium,2026-12-04,False,Always love you lisaa ❤❤❤,0.9571,positive,other,False,neutral,gemini
 yt_3a37ed5db5c4f1f1,Spotify,youtube,youtube,spotify app review,2026-12-04,False,lol. Let’s be fr. Spotify is just way better at this.,0.6908,positive,product_quality,True,positive,gemini
 yt_589e37bb6ee604cf,Spotify,youtube,youtube,spotify app review,2026-12-04,False,says no one,-0.296,negative,other,False,neutral,gemini
@@ -489,9 +436,6 @@ bsky_01a4f3595140cc76,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"New epis
 
 Listen on Spotify, Apple Podcasts or YouTube, or at tokenreporter.ai",-0.4939,negative,other,False,neutral,gemini
 bsky_02ec44521478dec8,Spotify,bluesky,bluesky,spotify,2026-12-05,False,I had to teach her about Spotify and she once asked me how music artists make money in the modern day,0.0,neutral,other,True,neutral,gemini
-bsky_05adad4ccb1fe9d1,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Commodore made the best-selling computer of all time. Its comeback is a $400 flip phone with no web browser.
-
-It runs Jolla's Sailfish OS, so WhatsApp, Spotify and Signal work fine — Android apps without being Android.",-0.1027,negative,other,False,neutral,gemini
 bsky_0740f4c57bfbbbd0,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"According to Spotify wrapped:
 
 youtu.be/pUbl3xyid0s
@@ -518,6 +462,7 @@ bsky_13d29dd56912cc05,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"🎨 An 
 Good Morning Social Media! Today’s featured #Spotify #Album is: #FLASHGORDON Sndtk by #Queen;
 
 You can Listen as well, for FREE on the Pop Culture BLOG at his website: www.JamieRoxx.us Enjoy :)",0.9415,positive,other,False,neutral,gemini
+bsky_148a4dc0169e351c,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I flew around the entire world, to meet my Spotify wrapped twin only to find it's my own house",0.0,neutral,features_ux,True,positive,gemini
 bsky_1530a3583ebda799,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Soft rain and lofi beats — this is the mix I return to when I want a gentle night in. #rainlofi #chillplaylist #gentlenight
 
 open.spotify.com/playlist/3Cs...",0.4939,positive,other,False,neutral,gemini
@@ -570,6 +515,7 @@ bsky_32198c795e5452fd,Spotify,bluesky,bluesky,spotify,2026-12-05,False,petit rap
 bsky_32c964ce5ea88f84,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Here’s my first song of 2026. #SpotifyWrapped 
 www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini
 bsky_33279eb53f68c406,Spotify,bluesky,bluesky,spotify,2026-12-05,False,open.spotify.com/album/2yRAjZ...,0.0,neutral,other,False,neutral,gemini
+bsky_3400a4024026e0a7,Spotify,bluesky,bluesky,spotify,2026-12-05,False,My top band on Spotify wrapped . . . again.,0.2023,positive,features_ux,True,neutral,gemini
 bsky_341bcf8547048182,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"HEY YOU, The new album drops in 6 days! Go listen to Circus=Life on Spotify December 10!
 
 #music #art #teasermusic #sneakpeek #albummusic",0.0,neutral,other,False,neutral,gemini
@@ -596,9 +542,9 @@ bsky_3dbe29c732c1d897,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"'Synchro
 
 🎵 All music, recording, production, mixing, and mastering by Meniscus Penumbra 🎵
 🎨 Album art by Meniscus Penumbra 🎨",0.0,neutral,other,False,neutral,gemini
-bsky_3e2d8da45e48d281,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"More than half the people who listened to the Fron on Spotify in our November update were new listeners. That’s 27,051 out of 52,080 over 28 days, with monthly listeners up 14%. 🎶
+bsky_40370aa253980709,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"As everyone posts their Spotify Wrapped this year, have areas of this...
 
-Thanks for spending some of your day with our music. Find us on Spotify via the link in our bio.",0.4404,positive,other,False,neutral,gemini
+bdsmovement.net/boycott-spot...",0.0,neutral,other,True,negative,gemini
 bsky_4124e789a8b72bc5,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"New 🔗 Podcasts on #Spotify: open.spotify.com/episode/4lUV...
 
 #GTA6 #GTA6Secrets #GTA6Podcast #Podcast #Podcasts #RockstarGames #ClashOfClans #AIpodcast #launchbacklash #GrandTheftAuto6 #GTA6Roast",0.0,neutral,other,False,neutral,gemini
@@ -614,9 +560,6 @@ bsky_4a2e5c14c1b2de81,Spotify,bluesky,bluesky,spotify,2026-12-05,False,It’s on
 bsky_4dba60a188c5f4b7,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Spotify #wrapped2026 😜,0.0,neutral,features_ux,False,neutral,gemini
 bsky_4f3f439a21d33885,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I haven't seen a single Spotify wrapped this year. 
 Everyone is either using something else or appropriately embarrassed about still using Spotify.",-0.3612,negative,community_culture,True,negative,gemini
-bsky_5137eda2731e47c9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"""BLACKOUT"" by Turnstile is a helluva lights-on song.
-
-And I say that as if my entire Spotify Wrapped wasn't, ""Douglas listens to Turnstile.""",0.0,neutral,features_ux,True,neutral,gemini
 bsky_52d4a983aa56e507,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"hated spotify long before hearing about this, havent used it in years and have slowly built up a collection of music through bandcamp that i have downloaded on my phone and computer as well as burned onto cd's, seriously fuck spotify",-0.8074,negative,community_culture,True,negative,gemini
 bsky_5375affd47b041ad,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Also likely doesn’t want to platform the coming downfall and/or boost any reform he doesn’t want to pass. His deal with Spotify probably has him in at least the top 1% so taxes,0.6249,positive,pricing,True,neutral,gemini
 bsky_553092b8f69cbe0d,Spotify,bluesky,bluesky,spotify,2026-12-05,False,I quit back in 2016. Fuck Spotify!,-0.5848,negative,community_culture,True,negative,gemini
@@ -646,7 +589,6 @@ Spotify: open.spotify.com/track/1EfCUN…",0.34,positive,other,False,neutral,gem
 bsky_5ecf90b6595cd8bf,Spotify,bluesky,bluesky,spotify,2026-12-05,False,the hateful spotify bc there is an annual plan that has not run out yet. :/,-0.6808,negative,pricing,True,negative,gemini
 bsky_5f8223f5a86d1d1f,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Thank you Spotify Wrapped for helping me relive that weekend last winter when I got really obsessed with ""Wichita Lineman.""",0.4033,positive,features_ux,True,positive,gemini
 bsky_600366689a43b7d8,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"am I jealous? hahahaha I don't know, ask your fucking Spotify soulmate",0.2911,positive,features_ux,True,neutral,gemini
-bsky_6068af8e0127759b,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I agree with your assessment. i have been on tidal for a year and a half or so. most of all, I just appreciate that it remains focused on music. there are lots of other reasons I made the jump off of spotify. but, from a daily use perspective, I appreciate the lack of clutter most.",0.6124,positive,features_ux,True,positive,gemini
 bsky_60d0b6c792067c9a,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Also no Spotify this year, so here are my most played on Plexamp",0.1263,positive,product_quality,True,neutral,gemini
 bsky_6226627d0208d026,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"🎵 New festival playlist created for Radar Festival Sheffield 2027! Check out the lineup and get your tickets!
 
@@ -687,7 +629,6 @@ bsky_74aa3cdb87860dd5,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"On the c
 
 Above the road stands a bowman with one arrow aimed down at him, and a second arrow in his quiver, because the old woodcutters drew every border with its watcher and left unsaid which arrow is meant for whom. #poliphilosredandblue",0.0,neutral,other,False,neutral,gemini
 bsky_75fe4ae48735314b,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Are they actually though? Tbh I have heard about more band concerts in town and new releases *through* Spotify than I ever had before since I never really followed artists in places they were. So anecdotally, I've spent more money on merch and tickets thanks to Spotify than I did before. 😅",0.6597,positive,features_ux,True,positive,gemini
-bsky_778331d25238410f,Spotify,bluesky,bluesky,spotify,2026-12-05,False,guys it says my spotify twin is a lesbian 😳😮,0.0,neutral,features_ux,True,neutral,gemini
 bsky_79a8926512afc15c,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Now playing on Wowza Radio-Small Business Talk Radio: trending songs 2025 playlist  music 2025 new songs  spotify viral songs ~ spotify music 2025 by ! Tune in now: https://radio.wowzahosting.com/public/wowzaradio,0.2714,positive,content_catalogue,False,neutral,gemini
 bsky_7a2aab8e4a26dbf1,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Josh Turek listens to Public Enemy. 😆
 
@@ -709,8 +650,11 @@ open.spotify.com/album/4MyZgP...",0.0,neutral,content_catalogue,False,neutral,ge
 bsky_825e32d69e4217b9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Spotify Wrapped 2026
 5sos 
 #SpotifyWrapped",0.0,neutral,features_ux,False,neutral,gemini
+bsky_83471406e0e3576f,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Celebrated singer, songwriter and actress Opal Staples talks about her career and a life in entertainment.  AVAILABLE on Spotify,  Apple Podcasts,  iHeartRadio and your favorite podcast platforms!
+#entertainment #singer #actor #band #thenewupodcast 
+
+open.spotify.com/episode/7sh7...",0.9117,positive,content_catalogue,False,neutral,gemini
 bsky_8513bfdd22d492fa,Spotify,bluesky,bluesky,spotify,2026-12-05,False,I switched to Apple Music last year from Spotify. It’ fine. But I still  miss browsing through my shelves to pick out a record. I found this recently. It’s the most shelf like experience I have found and it runs via your Apple Music account. Only thing I’ve used for listening for weeks now.,0.4884,positive,features_ux,True,negative,gemini
-bsky_8553aa13e3212017,Spotify,bluesky,bluesky,spotify,2026-12-05,False,my audio twin is my wife i don't need spotify to be told that,0.0,neutral,features_ux,True,negative,gemini
 bsky_86a6145be3112a87,Spotify,bluesky,bluesky,spotify,2026-12-05,False,open.spotify.com/album/6obaJ3...,0.0,neutral,other,False,neutral,gemini
 bsky_87dfd52c34423a0e,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"When midnight arrives I turn to this chill lofi mix. It is the sound I trust when I want to fall asleep. #midnightlofi #chillbeats #latehour
 
@@ -720,18 +664,24 @@ bsky_8a0326ca9d9c84fd,Spotify,bluesky,bluesky,spotify,2026-12-05,False,open.spot
 bsky_8c8c99694e8acda0,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"re watch it here or wait 2 days for Apple/Spotify:
 
 youtube.com/live/ofd9LpL...",0.0,neutral,other,False,neutral,gemini
+bsky_8d4918b59f01eb10,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"CODE KUNST and Jungkook's ""Love is Blind"" debuts at #8 on Spotify's Daily Top Songs Global with 3,772,974 streams! 🌎
+
+It is the highest new entry on the chart and marks the biggest debut for an Asian soloist on the chart this year!
+
+CONGRATULATIONS JUNGKOOK
+#Jungkook #정국 #Jungkook_LoveIsBlind",0.8597,positive,content_catalogue,False,neutral,gemini
 bsky_8e1308737c6aed25,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I play this peaceful lofi and think of stars over a quiet shore. That is how I like to end the night. #starrynight #lofichill #eveningmusic
 
 open.spotify.com/playlist/2Cn...",0.8248,positive,other,False,neutral,gemini
+bsky_8e6f818e8cf5bdb9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"www.spotify.com/wrapped-shar...
+I have an audio twin in India that’s crazy",-0.34,negative,features_ux,True,positive,gemini
 bsky_8fad22359b44b423,Spotify,bluesky,bluesky,spotify,2026-12-05,False,#JUNNY reaches 45.7 million Spotify streams after touring 31 cities www.allkpop.com/article/2026...,0.0516,positive,other,False,neutral,gemini
 bsky_90ff429d8c5ab7e9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,NewJeans' 'OMG' Becomes the Group's First Song to Pass 1 Billion Spotify Streams #SouthKorea #Entertainment,0.4215,positive,other,False,neutral,gemini
 bsky_9209e51abfff11e6,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Proof of life,0.0,neutral,other,False,neutral,gemini
 bsky_9220b2927c68f403,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Late at night I put on this deep, quiet playlist. It stays even and low, and I rest to it until I sleep. #deepsleep #restfulnight #nightplaylist
 
 open.spotify.com/playlist/7kq...",-0.2732,negative,other,False,neutral,gemini
-bsky_93065a8542bc5f30,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"open.spotify.com/album/6bZID6...
-
-#NowPlaying",0.0,neutral,other,False,neutral,gemini
+bsky_92b2eec1ec5c3156,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Jungkook's ""Seven (feat. Latto) RE-ENTERS at #158 on the Spotify Daily Top Songs Global Chart with 1,284,839 streams! 🌎 (Chart Dated: December 3, 2026)",0.2714,positive,content_catalogue,False,neutral,gemini
 bsky_95111f5a3e5624f9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Thank you everyone for sharing your Spotify unwrapped the company that directly funds the genocide in Gaza congrats on being in the top 0.1% of whatever it was,0.8591,positive,community_culture,True,negative,gemini
 bsky_952f9d232555b66e,Spotify,bluesky,bluesky,spotify,2026-12-05,False,Last year my Spotify age was 21. This year it's 90. I am ageless and timeless.,0.0,neutral,features_ux,True,neutral,gemini
 bsky_95c0c6ce3ebd9069,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"www.spotify.com/wrapped-shar...
@@ -768,8 +718,12 @@ bsky_a2028c2212453020,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"🆕 New
 
 #FyreFestivals #Open_Air_Am_See_Festival_2027 #PopMusic #LiveMusic #Düren",0.2023,positive,other,False,neutral,gemini
 bsky_a3f64758553b2430,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I hope I never meet my Spotify twin, because the ancient prophecy demands we duel to the death. There can be only one.",-0.25,negative,features_ux,True,neutral,gemini
-bsky_a609146ab057d6e8,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"then I highly recommend you listen to ""Alter-Ego""
-open.spotify.com/album/5iUZGS...",0.4201,positive,other,False,neutral,gemini
+bsky_a4762d647ccb3087,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"CODE KUNST and Jungkook's ""Love is Blind"" debuts at #114 on Spotify's Daily Top Songs USA with 388,625 streams! 🇺🇸
+
+It is the highest new entry on the chart!
+
+CONGRATULATIONS JUNGKOOK
+#Jungkook #정국 #Jungkook_LoveIsBlind",0.8597,positive,content_catalogue,False,neutral,gemini
 bsky_a75034de8dec2cdf,Spotify,bluesky,bluesky,spotify,2026-12-05,False,so annoyed redense wasn’t on my spotify wrapped. he will be next year. i’ll make sure of it…,-0.1513,negative,features_ux,True,negative,gemini
 bsky_a7e0fddc015700ea,Spotify,bluesky,bluesky,spotify,2026-12-05,False,why would spotify tell me that someoen has the exact same music taste as me and then give no way to interact with them,-0.296,negative,features_ux,True,negative,gemini
 bsky_a84650f30e950eb4,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"REGGAE ROOTS & FUTURE 🌴
@@ -816,15 +770,9 @@ getlinqo.xyz/?src=bluesky-p09v",0.6486,positive,pricing,False,neutral,gemini
 bsky_b67d18190f362e1d,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"After the day fades I play this night lofi and leave the streets behind. My favorite way to close the evening. #nightlofi #citylights #eveningmusic
 
 open.spotify.com/playlist/0JE...",0.6369,positive,content_catalogue,False,neutral,gemini
-bsky_b6c3f36a9561ce92,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I can't do a Spotify-wrapped because fuck Spotify also I listen to music through a variety of channels and what I own physically. 
-
-Also I talk non-stop about what I listen to, just wait a few minutes.",-0.5423,negative,other,True,negative,gemini
 bsky_b7ede018b91d9241,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Mimoza's Spotify Wrapped is in 🎶 295K listeners, 1M streams, 179 countries — Kosovan-born pop songwriter, the pen behind Ava Max's 'Kings & Queens.' 🙌 www.instagram.com/[user]/Dgfgav2NX_h/ #GospelSky #MusicSky #MusicChallenge #LookAndSee #100punkreleases #IsmuasMonthOfMusic",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_ba20251240192cbc,Spotify,bluesky,bluesky,spotify,2026-12-05,False,i dont need a spotify wrapped i have my big fucking playlist on youtube of every song i listened to for the first time in 2026. they dont have to BE from 2026 but its nice to have a running tally on what i found this year,0.5719,positive,features_ux,True,negative,gemini
 bsky_baff5cbf71c19987,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I could go and look it up, but I'll ask anyways. :D  How is their podcast game?  Honestly 99% of my spotify is podcasts.",0.8897,positive,content_catalogue,True,neutral,gemini
-bsky_bc02c1dc3728ebf6,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Soft piano is what I want before sleep, and this playlist has it. I turn the lights down and listen. #softpiano #bedtimeplaylist #quietnight
-
-open.spotify.com/playlist/4RZ...",0.0772,positive,content_catalogue,False,neutral,gemini
 bsky_bdeff08ec3806d6c,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"#NewMusicFriday #ListenTo #PlayazOnlyLiveOnce by #2Chainz on #Spotify #NewMusicNow #NewRelease #NewMusic2026 
 open.spotify.com/album/686Ifx...",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_be294e0a5cf21ea9,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Wasteland is on Spotify. One word for it — drop yours and I'll reply to every one.
@@ -864,9 +812,6 @@ As people have shared their Spotify wrapped,there's been a trend of you replying
 
 I've been enjoying using that to discover new artists & Genesis Owusu is 1/2
 youtu.be/ymgJGyzp0gk?...",0.7269,positive,content_catalogue,True,positive,gemini
-bsky_cdb744048d11922d,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"i think it's a moral obligation to shame and mock the creator of spotify or whatever the fuck
-how fucking greedy and spiteful of a bitch do you have to fucking be to make basic fucking features locked behind a fucking paywall
-genuinely slimy repulsive behavior",-0.9581,negative,pricing,True,negative,gemini
 bsky_cf0e2f778569d222,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"new locked on hawks...
 
 - on to the nba cup semifinals
@@ -883,6 +828,9 @@ bsky_cfa2badfe2d0814e,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"I leave 
 
 open.spotify.com/playlist/3kP...",0.2732,positive,other,False,neutral,gemini
 bsky_d29a292f92dffec2,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Finally saw my work Spotify wrapped. That top genre was all me, and I love that it picked Rhayader by Camel",0.7184,positive,features_ux,True,positive,gemini
+bsky_d43cbb244d65fc8e,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Hammering the Waves is now available on Spotify in most areas.
+
+Let me know if you add it to any playlists.",0.0,neutral,content_catalogue,False,neutral,gemini
 bsky_d44d2476d7133cc2,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"'WRAPPED: How to ditch Spotify & switch to something slightly less evil' is a mini zine by U.S. zinester / artist Elliott Giannini.
 
 It's full of advice and simple instructions on how to change music provider / find better alternatives. 
@@ -935,10 +883,12 @@ bsky_eddd2f81aeea2edb,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Check ou
 Spotify: spotifycreators-web.app.link/e/sHvASpmqC8b
 
 YouTube:  youtu.be/r3ehCwnXlLU",0.4019,positive,other,False,neutral,gemini
+bsky_ef1e8e8ac8c8dc25,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"Ayone else have a botched Spotify wrapped this year? Said my favorite album is from Japandroids and I listened for 27 minutes. 1. I listened to ""Gospel"" by Fireworks in full after their concert. 36 minute album. 2. I was literally unfamiliar with Japandroids before my wrapped told me about them lol",0.7003,positive,reliability_bugs,True,negative,gemini
 bsky_f2b81b5fd68de891,Spotify,bluesky,bluesky,spotify,2026-12-05,False,i would have preferred this kind of spotify wrapped,0.0,neutral,features_ux,True,neutral,gemini
 bsky_f302f2df49e4bd57,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"🎶 SWISS - SOLIKASSE mit JOSHI (Official Video 4k)
 
 https://youtu.be/PKOkqNabBrs",0.0,neutral,other,False,neutral,gemini
+bsky_f34321002d61b7d7,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"BTS' ""NORMAL"" rises to #147 (+23) on the Spotify Daily Top Songs Global Chart with 1,334,022 streams (+108,544)! 🌎 (Chart Dated: December 3, 2026)",0.2714,positive,content_catalogue,False,neutral,gemini
 bsky_f4926059908cab64,Spotify,bluesky,bluesky,spotify,2026-12-05,False,i would love to move away from spotify but how do the alternatives hold up if you listen to japanese music? 😵‍💫 if anybody has any suggestions i would love to hear,0.6908,positive,content_catalogue,True,neutral,gemini
 bsky_f579d1c4ad8bb858,Spotify,bluesky,bluesky,spotify,2026-12-05,False,"DASMINE JOHNSON | ORIGINAL MUSIC
 An album is a way to share feelings and stories. Listen to Vol. 2 tonight.

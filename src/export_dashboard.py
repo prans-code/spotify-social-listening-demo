@@ -1,8 +1,15 @@
-"""Build the data for the static dashboard and embed it in docs/index.html.
+"""Build a static dashboard page from src/dashboard_template.html.
 
-Reads data/brands/<Brand>/posts.csv and writes one JSON block into
-docs/index.html, between the <script type="application/json" id="data"> tags,
-so the page works opened from disk (file://) and on GitHub Pages.
+Two pages share one template:
+  --mode live     data/live/<Brand>/posts.csv (Bluesky and YouTube, refreshed
+                  daily)              -> docs/index.html
+  --mode archive  data/archive/reddit/<Brand>/posts.csv (Reddit, Feb 2025 to
+                  Feb 2026)           -> docs/archive.html
+
+The data is embedded as one JSON block in the page, so it works opened from
+disk (file://) and on GitHub Pages. Live posts still waiting for an AI label
+are left out; posts the AI marked as not an opinion are included but hidden
+by default on the page.
 
 What goes into the page, per brand:
   - every post: estimated date, subreddit, platform, AI label, VADER label and
@@ -19,8 +26,9 @@ data/sentiment/ai_cache.json; re-runs only call the API for missing entries.
 The key is never printed or saved.
 
 Usage:
-    python -I src/export_dashboard.py            # use the cache, generate what is missing
-    python -I src/export_dashboard.py --no-ai    # do not call Gemini; use cached AI text only
+    python -I src/export_dashboard.py                    # live page
+    python -I src/export_dashboard.py --mode archive     # Reddit archive page
+    python -I src/export_dashboard.py --no-ai            # do not call Gemini; cached AI text only
 """
 from __future__ import annotations
 
@@ -42,9 +50,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from sentiment_hybrid import EVAL_PATH, MODEL, get_api_key  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-BRANDS_DIR = ROOT / "data" / "brands"
+TEMPLATE = ROOT / "src" / "dashboard_template.html"
 AI_CACHE = ROOT / "data" / "sentiment" / "ai_cache.json"
-PAGE = ROOT / "docs" / "index.html"
+STATUS = ROOT / "data" / "live" / "status.json"
+REPO_URL = "https://github.com/prans-code/spotify-social-listening-demo"
+LIVE_DAYS = 30      # days of live posts shown on the page
+MODES = {
+    "live": {"dir": ROOT / "data" / "live", "page": ROOT / "docs" / "index.html",
+             "where": "public Bluesky posts and YouTube comments"},
+    "archive": {"dir": ROOT / "data" / "archive" / "reddit", "page": ROOT / "docs" / "archive.html",
+                "where": "public Reddit discussion"},
+}
 DATA_RE = re.compile(r'(<script type="application/json" id="data">)(.*?)(</script>)', re.S)
 
 TEXT_CHARS = 600
@@ -83,9 +99,15 @@ EXTRA_STOP = {
 
 
 # ---------------------------------------------------------------- data
-def load_brand(path: Path) -> pd.DataFrame:
+def load_brand(path: Path, live: bool) -> pd.DataFrame:
     df = pd.read_csv(path, dtype={"id": str})
     df["created_date"] = pd.to_datetime(df["created_date"])
+    if live:
+        df = df[df["sentiment_label"] != "pending"].copy()
+        df = df[df["created_date"] > df["created_date"].max() - pd.Timedelta(days=LIVE_DAYS)].copy()
+        df["is_opinion"] = df["is_opinion"].astype(str).str.lower().eq("true")
+    else:
+        df["is_opinion"] = True
     if "sentiment_label" not in df:
         df["sentiment_label"] = df["vader_label"]
     df["aspect"] = df["aspect"].fillna("other") if "aspect" in df else "other"
@@ -107,7 +129,8 @@ def trim(text: str, n: int = TEXT_CHARS) -> str:
 
 
 def vectoriser(brand: str) -> TfidfVectorizer:
-    stop = sorted(ENGLISH_STOP_WORDS | EXTRA_STOP | {brand.lower(), brand.lower() + "s"})
+    words = re.findall(r"[a-z0-9]+", brand.lower())    # "Apple Music" -> apple, music
+    stop = sorted(ENGLISH_STOP_WORDS | EXTRA_STOP | set(words) | {w + "s" for w in words})
     return TfidfVectorizer(stop_words=stop, ngram_range=(1, 2), min_df=3, max_df=0.4,
                            max_features=4000, token_pattern=r"(?u)\b[a-z][a-z0-9]{2,}\b")
 
@@ -161,8 +184,11 @@ def clusterings(X, vocab: list[str]) -> dict[str, list[dict]]:
 
 # ---------------------------------------------------------------- AI text
 class Gemini:
-    def __init__(self, enabled: bool) -> None:
+    def __init__(self, enabled: bool, prefix: str = "", where: str = "public Reddit discussion") -> None:
         self.cache = json.loads(AI_CACHE.read_text(encoding="utf-8")) if AI_CACHE.exists() else {}
+        self.prefix = prefix      # "live|" keeps live entries apart so stale ones can be pruned
+        self.where = where
+        self.used: set[str] = set()
         self.client = None
         self.last = 0.0
         self.calls = 0
@@ -177,6 +203,8 @@ class Gemini:
                 print("GEMINI_API_KEY is not set: using cached AI text only")
 
     def get(self, key: str, prompt: str, schema: dict):
+        key = self.prefix + key
+        self.used.add(key)
         if key in self.cache:
             return self.cache[key]
         if self.client is None:
@@ -208,9 +236,14 @@ class Gemini:
             return None
         self.calls += 1
         self.cache[key] = data
+        self.save()
+        return data
+
+    def save(self, prune: bool = False) -> None:
+        if prune and self.prefix:
+            self.cache = {k: v for k, v in self.cache.items() if not k.startswith(self.prefix) or k in self.used}
         AI_CACHE.parent.mkdir(parents=True, exist_ok=True)
         AI_CACHE.write_text(json.dumps(self.cache, indent=1, ensure_ascii=False), encoding="utf-8")
-        return data
 
 
 def fingerprint(ids) -> str:
@@ -263,7 +296,7 @@ def focus_summaries(ai: Gemini, df: pd.DataFrame, brand: str) -> dict:
         sample = d.sample(n=min(150, len(d)), random_state=42)
         focus = "all topics" if aspects is None else name.lower()
         prompt = (
-            f"You summarise public Reddit discussion about {brand} for a brand team. Focus: {focus}. "
+            f"You summarise {ai.where} about {brand} for a brand team. Focus: {focus}. "
             f"{STYLE} Each post starts with its sentiment label. Return: headline (one sentence, max 20 words); "
             "points (4 short observations, max 25 words each); praise (3 short phrases); "
             "complaints (3 short phrases).\n\nPosts:\n" + posts_block(sample)
@@ -278,7 +311,7 @@ def answers(ai: Gemini, df: pd.DataFrame, brand: str) -> list[dict]:
     sample = df.sample(n=min(200, len(df)), random_state=7)
     qs = [q.format(brand=brand) for q in QUESTIONS]
     prompt = (
-        f"You answer questions about public Reddit discussion of {brand} for a brand team. {STYLE} "
+        f"You answer questions about {ai.where} on {brand} for a brand team. {STYLE} "
         "Answer each question in at most 80 words. If the posts do not answer a question, say so. "
         "For each answer give 2 or 3 short quotes (max 15 words each, copied from the posts) as evidence. "
         "Return one object per question, in the same order.\n\nQuestions:\n"
@@ -299,7 +332,7 @@ def topic_text(ai: Gemini, df: pd.DataFrame, brand: str, topics: dict[str, list[
             ex = "\n".join(f"- {str(df.iloc[j]['text'])[:300]}" for j in t["order"][:8])
             blocks.append(f"Topic {i + 1} (top words: {', '.join(t['terms'])}; {len(t['order'])} posts):\n{ex}")
         prompt = (
-            f"These are topic clusters from public Reddit posts about {brand}, found by k-means on word counts. "
+            f"These are topic clusters from {ai.where} about {brand}, found by k-means on word counts. "
             f"{STYLE} For each topic, in the same order, return a label (2 to 4 words, sentence case) and a "
             "summary (one sentence, max 30 words) of what the posts discuss.\n\n" + "\n\n".join(blocks)
         )
@@ -323,6 +356,7 @@ def method_block() -> dict | None:
 
 def export_brand(ai: Gemini, df: pd.DataFrame, brand: str) -> dict:
     vocab, tokens, X = token_index(df, vectoriser(brand))
+    opinions = df[df["is_opinion"]]
     topics = clusterings(X, vocab)
     topic_text(ai, df, brand, topics)
     communities = sorted(df["community"].unique())
@@ -334,7 +368,7 @@ def export_brand(ai: Gemini, df: pd.DataFrame, brand: str) -> dict:
     posts = [
         [r.created_date.strftime("%Y-%m-%d"), ci[r.community], pi[r.platform], li.get(r.sentiment_label, 1),
          li.get(r.vader_label, 1), round(float(r.vader_compound), 3), ai_.get(r.aspect, ai_["other"]),
-         trim(r.text), tok]
+         trim(r.text), tok, int(r.is_opinion)]
         for r, tok in zip(df.itertuples(), tokens)
     ]
     return {
@@ -343,19 +377,56 @@ def export_brand(ai: Gemini, df: pd.DataFrame, brand: str) -> dict:
         "vocab": vocab,
         "posts": posts,
         "topics": topics,
-        "summaries": focus_summaries(ai, df, brand),
-        "qa": answers(ai, df, brand),
+        "summaries": focus_summaries(ai, opinions, brand),
+        "qa": answers(ai, opinions, brand),
+    }
+
+
+def page_info(mode: str, brands: list[str]) -> dict:
+    names = ", ".join(brands[:-1]) + " and " + brands[-1] if len(brands) > 1 else brands[0]
+    if mode == "live":
+        return {
+            "mode": "live",
+            "title": "Social Listening Dashboard",
+            "lede": f"What people are saying about {names} on Bluesky and YouTube, updated every day. "
+                    "Sentiment and subjects are labelled by AI; every filter updates every view.",
+            "source_note": "Public Bluesky posts and YouTube comments only: a random sample of up to 200 posts "
+                           f"per brand per day, last {LIVE_DAYS} days.",
+            "posts_noun": "sampled public posts",
+            "links": [
+                {"text": "+ Add a company", "href": f"{REPO_URL}/issues/new?template=add-company.yml",
+                 "primary": True, "external": True},
+                {"text": "About the method", "href": "method.html"},
+                {"text": "Reddit archive, 2025 to 2026", "href": "archive.html"},
+            ],
+        }
+    return {
+        "mode": "archive",
+        "title": "Reddit archive: Social Listening Dashboard",
+        "lede": f"Archived public Reddit discussion about {names}, February 2025 to February 2026. "
+                "Reddit no longer allows this kind of collection, so this archive is not updated.",
+        "source_note": "Public Reddit posts only.",
+        "posts_noun": "archived public Reddit posts",
+        "links": [{"text": "Back to the live dashboard", "href": "index.html", "primary": True},
+                  {"text": "About the method", "href": "method.html"}],
     }
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--mode", choices=list(MODES), default="live")
     ap.add_argument("--no-ai", action="store_true", help="Do not call Gemini; use cached AI text only")
     args = ap.parse_args()
 
-    ai = Gemini(enabled=not args.no_ai)
-    frames = {p.parent.name: load_brand(p) for p in sorted(BRANDS_DIR.glob("*/posts.csv"))}
-    frames = dict(sorted(frames.items(), key=lambda kv: -len(kv[1])))   # largest brand first
+    m = MODES[args.mode]
+    live = args.mode == "live"
+    ai = Gemini(enabled=not args.no_ai, prefix="live|" if live else "", where=m["where"])
+    frames = {p.parent.name: load_brand(p, live) for p in sorted(m["dir"].glob("*/posts.csv"))}
+    frames = {b: d for b, d in frames.items() if len(d)}
+    order = [b["name"] for b in json.loads((ROOT / "config" / "brands.json").read_text(encoding="utf-8"))["brands"]]
+    rank = {b: i for i, b in enumerate(order)}
+    # live: the order of config/brands.json; archive: largest brand first
+    frames = dict(sorted(frames.items(), key=lambda kv: (rank.get(kv[0], 99), -len(kv[1])) if live else -len(kv[1])))
     brands = {}
     for brand, df in frames.items():
         brands[brand] = export_brand(ai, df, brand)
@@ -373,17 +444,21 @@ def main() -> None:
         "ai_model": MODEL,
         "dates_estimated": bool(pd.concat(frames.values())["date_is_estimated"].any()),
         "method": method_block(),
+        "page": page_info(args.mode, list(brands)),
+        "status": json.loads(STATUS.read_text(encoding="utf-8")) if live and STATUS.exists() else None,
         "brands": brands,
     }
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = PAGE.read_text(encoding="utf-8")
+    page = m["page"]
+    html = TEMPLATE.read_text(encoding="utf-8")
     if not DATA_RE.search(html):
-        raise SystemExit(f'{PAGE.relative_to(ROOT)} has no <script type="application/json" id="data"> block')
-    html = DATA_RE.sub(lambda m: m.group(1) + payload + m.group(3), html, count=1)
-    PAGE.write_text(html, encoding="utf-8", newline="\n")
+        raise SystemExit(f'{TEMPLATE.relative_to(ROOT)} has no <script type="application/json" id="data"> block')
+    html = DATA_RE.sub(lambda mm: mm.group(1) + payload + mm.group(3), html, count=1)
+    page.write_text(html, encoding="utf-8", newline="\n")
+    ai.save(prune=True)
     print(f"Gemini calls this run: {ai.calls}")
-    print(f"Embedded data in {PAGE.relative_to(ROOT)}: {len(payload.encode()) / 1024:.0f} KB "
-          f"(page {PAGE.stat().st_size / 1024:.0f} KB)")
+    print(f"Embedded data in {page.relative_to(ROOT)}: {len(payload.encode()) / 1024:.0f} KB "
+          f"(page {page.stat().st_size / 1024:.0f} KB)")
 
 
 if __name__ == "__main__":

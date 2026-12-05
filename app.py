@@ -32,7 +32,7 @@ st.markdown(
 # ---------------------------
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
-BRANDS_DIR = DATA_DIR / "brands"
+BRANDS_DIR = DATA_DIR / "live"            # Bluesky and YouTube, refreshed daily by GitHub Actions
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 
@@ -365,10 +365,15 @@ with st.sidebar:
     if mode == "Example brands":
         brands = list_brands()
         if not brands:
-            st.error("No data found in data/brands/. Upload a CSV instead.")
+            st.error("No data found in data/live/. Upload a CSV instead.")
             st.stop()
         brand_name = st.selectbox("Brand", brands)
         df_raw = read_csv_any(BRANDS_DIR / brand_name / "posts.csv")
+        # Same defaults as the static dashboard: labelled opinion posts only
+        if "sentiment_label" in df_raw.columns:
+            df_raw = df_raw[df_raw["sentiment_label"].astype(str) != "pending"]
+        if "is_opinion" in df_raw.columns:
+            df_raw = df_raw[df_raw["is_opinion"].astype(str).str.lower() == "true"]
 
     if mode == "Upload CSV":
         up = st.file_uploader("Upload posts CSV", type=["csv"])
