@@ -394,7 +394,7 @@ def page_info(mode: str, brands: list[str]) -> dict:
                            f"per brand per day, last {LIVE_DAYS} days.",
             "posts_noun": "sampled public posts",
             "links": [
-                {"text": "+ Add a company", "href": f"{REPO_URL}/issues/new?template=add-company.yml",
+                {"text": "+ Suggest a company (GitHub sign-in)", "href": f"{REPO_URL}/issues/new?template=add-company.yml",
                  "primary": True, "external": True},
                 {"text": "About the method", "href": "method.html"},
                 {"text": "Reddit archive, 2025 to 2026", "href": "archive.html"},

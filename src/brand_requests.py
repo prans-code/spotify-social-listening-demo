@@ -29,7 +29,7 @@ NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 &+.'-]{0,39}$")
 
 PROMPT = """You set up social listening for a brand-monitoring dashboard.
 Company or product: {name}
-Notes from the owner: {notes}
+Notes from the person asking: {notes}
 
 Return:
 - display_name: the usual short name of the company or product.
@@ -117,7 +117,7 @@ def cmd_propose(a: argparse.Namespace) -> None:
 Examples (before the AI's opinion filter):
 
 {examples}
-**To add it:** comment `/approve`.
+**For the dashboard owner:** comment `/approve` to add it. Approvals from anyone else are ignored.
 **To change it:** copy the JSON block above into a new comment, edit it, and include `/approve` in that comment.
 **To cancel:** close this issue.
 """

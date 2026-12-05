@@ -1,13 +1,14 @@
 name: Add a company
-description: Track a new company or product on the dashboard. Only requests from the repository owner are processed.
+description: Suggest a company or product to track on the dashboard. The owner reviews every suggestion.
 title: "Add a company: "
 body:
   - type: markdown
     attributes:
       value: |
         After you submit, the AI proposes search terms and tests them on the last day of Bluesky posts.
-        Its proposal appears below as a comment within a few minutes. Reply `/approve` to add the company,
-        and it appears on the dashboard about 10 minutes later.
+        Its proposal appears below as a comment within a few minutes. The dashboard owner then reviews it;
+        once approved, the company appears on the dashboard about 10 minutes later.
+        Up to 5 suggestions a day are processed, to stay within free usage limits.
   - type: input
     id: company
     attributes:
