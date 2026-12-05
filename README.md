@@ -16,7 +16,7 @@ The brands are examples chosen because they attract a lot of public discussion. 
 - **Samples** up to 200 posts per brand per day at random, while counting every post collected.
 - **Labels** each sampled post with Gemini: is it an opinion at all, what is its sentiment, and what is it about.
 - **Publishes** a static dashboard on GitHub Pages: overview, trends, drivers, a post explorer, period comparison, AI summaries and answers.
-- **Adds companies on request:** the "Add a company" button opens a GitHub form; the AI proposes search terms, the owner approves them with `/approve`, and the company appears on the dashboard within about 10 minutes.
+- **Adds companies on request:** the "Suggest a company" button opens a GitHub form that anyone signed in to GitHub can fill in. The AI proposes search terms (up to 5 requests a day, to protect the free AI quota), the owner approves them with `/approve`, and the company appears on the dashboard within about 10 minutes. Only the owner's `/approve` changes anything.
 
 Three pages:
 
