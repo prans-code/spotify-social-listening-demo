@@ -1,0 +1,38 @@
+{
+  "_note": "Brands tracked by the daily collector. New brands are added through the 'Add a company' form; the AI proposes these fields and the owner approves them.",
+  "brands": [
+    {
+      "name": "Spotify",
+      "bluesky_queries": [
+        "spotify"
+      ],
+      "youtube_queries": [
+        "spotify app review",
+        "spotify premium"
+      ],
+      "exclude_terms": []
+    },
+    {
+      "name": "Netflix",
+      "bluesky_queries": [
+        "netflix"
+      ],
+      "youtube_queries": [
+        "netflix subscription",
+        "netflix app"
+      ],
+      "exclude_terms": []
+    },
+    {
+      "name": "Apple Music",
+      "bluesky_queries": [
+        "apple music"
+      ],
+      "youtube_queries": [
+        "apple music review",
+        "apple music vs spotify"
+      ],
+      "exclude_terms": []
+    }
+  ]
+}
