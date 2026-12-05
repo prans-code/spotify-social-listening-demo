@@ -187,14 +187,27 @@ details.more { margin-top: 8px; font-size: .85rem; } details.more summary { curs
 .brief .emerg b { display: inline-block; background: var(--lime); color: var(--on-lime); padding: 0 6px; border-radius: 4px; margin-bottom: 4px; }
 
 /* calendar */
-.cal { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 6px; }
-.cal .wk { display: grid; grid-template-rows: repeat(7, 1fr); gap: 4px; }
-.cal .cell { width: 22px; height: 22px; border-radius: 5px; background: var(--mid); position: relative; }
-.cal .cell.ev { box-shadow: 0 0 0 2px var(--lime), 0 0 0 3.5px var(--ink); }
-.cal .cell.out { background: transparent; }
-.cal .days { display: grid; grid-template-rows: repeat(7, 1fr); gap: 4px; font-size: .68rem; color: var(--ink-3); margin-right: 4px; }
-.cal .days span { height: 22px; line-height: 22px; }
+.months { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 420px)); gap: 22px 36px; }
+.month h3 { font-family: Fraunces, Georgia, serif; font-size: 1.15rem; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: baseline; }
+.month h3 small { font: 600 .75rem Inter, system-ui, sans-serif; color: var(--ink-2); }
+.mgrid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.mgrid .wd { font-size: .68rem; font-weight: 700; color: var(--ink-3); text-align: center; padding-bottom: 2px; text-transform: uppercase; letter-spacing: .06em; }
+.day { position: relative; aspect-ratio: 1; border-radius: 8px; background: var(--mid); padding: 4px 5px; display: flex; flex-direction: column; justify-content: space-between; font-variant-numeric: tabular-nums; text-decoration: none; color: var(--ink); min-width: 0; }
+.day .n { font-size: .72rem; font-weight: 600; line-height: 1; opacity: .75; }
+.day .v { font-size: .78rem; font-weight: 800; line-height: 1; align-self: flex-end; }
+.day.dark { color: #fff; } .day.dark .n { opacity: .9; }
+.day.blank { background: transparent; }
+.day.off { background: transparent; border: 1px dashed var(--line); color: var(--ink-3); }
+.day.wait { background: repeating-linear-gradient(135deg, var(--mid) 0 5px, transparent 5px 9px); }
+.day.ev { box-shadow: 0 0 0 2px var(--lime), 0 0 0 3.5px var(--ink); }
+.day.ev::after { content: ""; position: absolute; top: 4px; right: 4px; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 1.5px var(--ink); }
+a.day:hover { transform: translateY(-1px); }
+@media (max-width: 420px) { .day .v { font-size: .66rem; } .day { padding: 3px 4px; border-radius: 6px; } }
+.calsum { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 16px; font-size: .88rem; color: var(--ink-2); }
+.calsum b { color: var(--ink); }
 .ramp { display: flex; align-items: center; gap: 6px; font-size: .75rem; color: var(--ink-2); margin-top: 8px; }
+.ramp .rk { margin-left: 12px; display: flex; align-items: center; gap: 6px; }
+.ramp { flex-wrap: wrap; }
 .ramp i { width: 18px; height: 12px; border-radius: 3px; display: inline-block; }
 
 /* footer */
@@ -282,8 +295,11 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
 
   <section class="block reveal" aria-labelledby="hCal">
     <div class="sechead"><div><div class="kicker">Day by day</div><h2 id="hCal">The mood calendar</h2></div></div>
-    <div class="card"><div class="cal" id="cal"></div>
-      <div class="ramp" aria-hidden="true">More negative <i style="background:var(--neg)"></i><i style="background:color-mix(in srgb,var(--neg) 45%,var(--mid))"></i><i style="background:var(--mid)"></i><i style="background:color-mix(in srgb,var(--pos) 45%,var(--mid))"></i><i style="background:var(--pos)"></i> More positive <span style="margin-left:12px;display:flex;align-items:center;gap:6px"><i style="background:var(--mid);box-shadow:0 0 0 2px var(--lime),0 0 0 3.5px var(--ink)"></i> Event day</span></div></div>
+    <div class="card"><div id="calSum" class="calsum"></div><div class="months" id="cal"></div>
+      <div class="ramp" aria-hidden="true">More negative <i style="background:var(--neg)"></i><i style="background:color-mix(in srgb,var(--neg) 45%,var(--mid))"></i><i style="background:var(--mid)"></i><i style="background:color-mix(in srgb,var(--pos) 45%,var(--mid))"></i><i style="background:var(--pos)"></i> More positive
+        <span class="rk"><i style="background:var(--mid);box-shadow:0 0 0 2px var(--lime),0 0 0 3.5px var(--ink)"></i> Event day</span>
+        <span class="rk"><i style="background:repeating-linear-gradient(135deg,var(--mid) 0 3px,transparent 3px 6px);outline:1px solid var(--line)"></i> Not labelled yet</span></div>
+      <p class="small muted" style="margin:8px 0 0">The number in each day is its net mood: the share of positive opinions minus the share of negative ones. Tap an event day to read what happened.</p></div>
   </section>
 
   <section class="block reveal" aria-labelledby="hQuotes">
@@ -455,19 +471,36 @@ function calColour(net) {
   return `color-mix(in srgb, ${side} ${Math.round(15 + 85 * k)}%, var(--mid))`;
 }
 function calendar(rows, events) {
-  if (!rows.length) { $('cal').innerHTML = '<p class="empty">No days in this period.</p>'; return; }
+  if (!rows.length) { $('cal').innerHTML = '<p class="empty">No days in this period.</p>'; $('calSum').innerHTML = ''; return; }
   const ev = new Set(events.map(e => e.date)), by = new Map(rows.map(r => [r.d, r]));
-  const start = new Date(rows[0].d + 'T00:00:00Z'); start.setUTCDate(start.getUTCDate() - ((start.getUTCDay() + 6) % 7));
-  let html = '<div class="days" aria-hidden="true">' + ['Mon', '', 'Wed', '', 'Fri', '', 'Sun'].map(s => `<span>${s}</span>`).join('') + '</div>';
-  for (let w = new Date(start); w.toISOString().slice(0, 10) <= rows[rows.length - 1].d; w.setUTCDate(w.getUTCDate() + 7)) {
-    html += '<div class="wk">';
-    for (let k = 0; k < 7; k++) {
-      const t = new Date(w); t.setUTCDate(t.getUTCDate() + k); const s = t.toISOString().slice(0, 10), r = by.get(s);
-      if (!r) { html += '<div class="cell out"></div>'; continue; }
-      const net = netOf(r);
-      html += `<div class="cell${ev.has(s) ? ' ev' : ''}" style="background:${calColour(net)}" data-tip="<b>${ddy(s)}</b><br>${net === null ? 'Too few opinions' : 'Net mood ' + (net > 0 ? '+' : '') + net.toFixed(0)}${ev.has(s) ? '<br>Event day' : ''}"></div>`;
+  const scored = rows.map(r => [r, netOf(r)]).filter(([, n]) => n !== null);
+  const best = [...scored].sort((a, b) => b[1] - a[1])[0], worst = [...scored].sort((a, b) => a[1] - b[1])[0];
+  const sgn = n => (n > 0 ? '+' : '') + n.toFixed(0);
+  $('calSum').innerHTML = scored.length ? [
+    `<span>Best day: <b>${ddy(best[0].d)}</b> (${sgn(best[1])})</span>`,
+    `<span>Worst day: <b>${ddy(worst[0].d)}</b> (${sgn(worst[1])})</span>`,
+    `<span><b>${scored.length}</b> of ${rows.length} days scored</span>`].join('') : '';
+  const first = rows[0].d, last = rows[rows.length - 1].d;
+  let html = '';
+  for (let m = first.slice(0, 7) + '-01'; m <= last; m = addDays(m.slice(0, 8) + '28', 4).slice(0, 8) + '01') {
+    const [y, mo] = m.split('-').map(Number), lead = (new Date(m + 'T00:00:00Z').getUTCDay() + 6) % 7;
+    const len = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+    let cells = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(w => `<div class="wd" aria-hidden="true">${w[0]}<span class="sr">${w}</span></div>`).join('');
+    cells += '<div class="day blank"></div>'.repeat(lead);
+    let evN = 0;
+    for (let d = 1; d <= len; d++) {
+      const s = `${m.slice(0, 8)}${String(d).padStart(2, '0')}`, r = by.get(s);
+      if (!r) { cells += `<div class="day off"><span class="n">${d}</span></div>`; continue; }
+      const net = netOf(r), e = ev.has(s), wait = r.v > 0 && r.s === 0;
+      if (e) evN++;
+      const dark = net !== null && Math.abs(net) >= 30;
+      const tip = `<b>${ddy(s)}</b><br>${wait ? 'Posts not labelled yet' : net === null ? `Too few opinions to score (${r.o})` : `Net mood ${sgn(net)}<br>${r.sent[0]} positive · ${r.sent[1]} neutral · ${r.sent[2]} negative`}<br>${fmt(r.v)} posts collected${e ? '<br><b>Event day</b>: tap to read' : ''}`;
+      const cls = `day${wait ? ' wait' : ''}${e ? ' ev' : ''}${dark ? ' dark' : ''}`;
+      const style = wait ? '' : ` style="background:${calColour(net)}"`;
+      const inner = `<span class="n">${d}</span><span class="v">${net === null || wait ? '' : sgn(net)}</span>`;
+      cells += e ? `<a class="${cls}"${style} href="#ev-${s}" data-tip="${esc(tip)}" aria-label="${ddy(s)}, event day">${inner}</a>` : `<div class="${cls}"${style} data-tip="${esc(tip)}">${inner}</div>`;
     }
-    html += '</div>';
+    html += `<div class="month"><h3>${FULLM[mo - 1]} ${y}${evN ? `<small>${evN} event day${evN > 1 ? 's' : ''}</small>` : ''}</h3><div class="mgrid">${cells}</div></div>`;
   }
   $('cal').innerHTML = html;
 }
