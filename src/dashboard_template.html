@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Listening Dashboard</title>
+<meta name="description" content="Daily-updated sentiment, topics and trends in public social media discussion about example brands, with filters, a post explorer, period comparison and AI summaries.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Crect x='7' y='16' width='4' height='9' rx='1' fill='white'/%3E%3Crect x='14' y='10' width='4' height='15' rx='1' fill='white'/%3E%3Crect x='21' y='6' width='4' height='19' rx='1' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f6f4; --surface: #fcfcfb; --surface-2: #f0efec; --border: #e2e1dc;
+  --text: #0b0b0b; --text-2: #52514e; --text-3: #6f6e69;
+  --accent: #2a78d6; --accent-soft: #e3eefb;
+  --pos: #2a78d6; --neu: #a3a29c; --neg: #e34948;
+  --pa: #6250d6; --pb: #eb6834;
+  --grid: #e8e7e3;
+  --shadow: 0 1px 2px rgba(0,0,0,.04), 0 2px 8px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111110; --surface: #1a1a19; --surface-2: #242422; --border: #2f2f2c;
+    --text: #f0efec; --text-2: #c3c2b7; --text-3: #9a998f;
+    --accent: #3987e5; --accent-soft: #1d2a3b;
+    --pos: #3987e5; --neu: #6b6a64; --neg: #e66767;
+    --pa: #9085e9; --pb: #d95926;
+    --grid: #2a2a27; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111110; --surface: #1a1a19; --surface-2: #242422; --border: #2f2f2c;
+  --text: #f0efec; --text-2: #c3c2b7; --text-3: #9a998f;
+  --accent: #3987e5; --accent-soft: #1d2a3b;
+  --pos: #3987e5; --neu: #6b6a64; --neg: #e66767;
+  --pa: #9085e9; --pb: #d95926;
+  --grid: #2a2a27; --shadow: none;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font: 15px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 20px 16px 48px; }
+header.top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 2px; letter-spacing: -0.01em; }
+.lede { color: var(--text-2); margin: 0; max-width: 70ch; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+  border-radius: 10px; min-height: 38px; padding: 0 12px; cursor: pointer; font-weight: 500;
+}
+.btn:hover { color: var(--text); border-color: var(--text-3); }
+.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn.small { min-height: 30px; padding: 0 10px; font-size: .85rem; }
+.btn[disabled] { opacity: .45; cursor: default; }
+#filtersToggle { display: none; }
+.layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 20px; align-items: start; }
+aside.filters {
+  position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow);
+}
+.filters h2 { font-size: .95rem; margin: 0; }
+.fgroup { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+.fgroup > legend, .flabel { font-size: .8rem; font-weight: 600; color: var(--text-2); padding: 0; margin-bottom: 6px; display: block; }
+.fhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.checks { display: grid; gap: 2px; }
+.checks label { display: flex; align-items: center; gap: 8px; font-size: .88rem; cursor: pointer; min-height: 28px; }
+.checks label .c { margin-left: auto; color: var(--text-3); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.checks input { width: 16px; height: 16px; accent-color: var(--accent); margin: 0; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+.linkbtn { background: none; border: 0; color: var(--accent); cursor: pointer; font-size: .78rem; padding: 2px 0; }
+input[type=text], input[type=search], input[type=date], select {
+  width: 100%; padding: 6px 9px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); min-height: 36px; font-size: .9rem;
+}
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.row2 label { font-size: .75rem; color: var(--text-3); display: block; }
+.row2 > div { min-width: 0; }
+aside .row2.dates { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.range { display: grid; gap: 2px; }
+.range label { display: flex; justify-content: space-between; font-size: .78rem; color: var(--text-3); }
+.range input[type=range] { width: 100%; accent-color: var(--accent); margin: 0; }
+.hint { font-size: .75rem; color: var(--text-3); margin: 4px 0 0; }
+.seg { display: inline-flex; flex-wrap: wrap; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; color: var(--text-2); padding: 4px 12px; border-radius: 7px; cursor: pointer; min-height: 32px; font-weight: 500; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.status { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; font-size: .88rem; color: var(--text-2); }
+.chip { display: inline-flex; align-items: center; gap: 4px; background: var(--accent-soft); color: var(--text); border-radius: 999px; padding: 2px 4px 2px 10px; font-size: .8rem; max-width: 100%; }
+.chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip button { border: 0; background: transparent; cursor: pointer; width: 24px; height: 24px; border-radius: 50%; color: var(--text-2); }
+.chip button:hover { background: var(--surface); }
+.grid { display: grid; gap: 14px; }
+.kpis { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-bottom: 14px; }
+.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); min-width: 0; }
+.card h3 { font-size: 1rem; margin: 0 0 2px; }
+.card .sub { font-size: .83rem; color: var(--text-3); margin: 0 0 12px; }
+.kpi .label { font-size: .78rem; color: var(--text-2); font-weight: 500; }
+.kpi .value { font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.kpi .small { font-size: .78rem; color: var(--text-3); }
+.tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
+.tabs button {
+  border: 0; background: none; padding: 9px 12px; cursor: pointer; color: var(--text-2); font-weight: 500;
+  border-bottom: 2px solid transparent; margin-bottom: -1px; border-radius: 6px 6px 0 0;
+}
+.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.tabs button:hover { color: var(--text); background: var(--surface-2); }
+.panel[hidden] { display: none; }
+.section { margin-top: 14px; }
+.chart-box { position: relative; height: 280px; }
+.chart-box.short { height: 220px; }
+.nochart { color: var(--text-3); font-size: .85rem; padding: 20px 0; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .8rem; color: var(--text-2); margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.toolbar label { font-size: .85rem; color: var(--text-2); }
+.toolbar select, .toolbar input { width: auto; }
+.toolbar .grow { flex: 1 1 200px; }
+.toolbar .grow input { width: 100%; }
+details.tv { margin-top: 10px; font-size: .85rem; }
+details.tv summary { cursor: pointer; color: var(--text-2); }
+.tbl-wrap { max-width: 100%; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: .86rem; }
+th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 600; color: var(--text-2); font-size: .78rem; }
+.empty { color: var(--text-3); font-size: .9rem; padding: 8px 0; }
+.ai-badge { display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--pa); border: 1px solid currentColor; border-radius: 6px; padding: 0 6px; margin-left: 6px; vertical-align: 2px; }
+.summary .headline { font-size: 1.02rem; font-weight: 500; margin: 0 0 8px; }
+.summary ul { margin: 0; padding-left: 18px; }
+.summary li { margin: 4px 0; color: var(--text-2); }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.pill { font-size: .8rem; border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; color: var(--text-2); background: var(--surface-2); }
+.highlight { border-left: 4px solid var(--neg); }
+/* HTML bars */
+.bars { display: grid; gap: 4px; }
+.brow { display: grid; grid-template-columns: minmax(90px, 34%) minmax(0, 1fr) auto; gap: 10px; align-items: center; width: 100%;
+  background: none; border: 0; padding: 4px 6px; border-radius: 8px; text-align: left; cursor: pointer; }
+.brow:hover { background: var(--surface-2); }
+.brow .nm { font-size: .86rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.brow .num { font-size: .8rem; color: var(--text-3); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
+.stack { display: flex; height: 12px; gap: 2px; }
+.stack b { display: block; height: 100%; min-width: 0; }
+.stack b:first-child { border-radius: 4px 0 0 4px; }
+.stack b:last-child { border-radius: 0 4px 4px 0; }
+.stack b:only-child { border-radius: 4px; }
+.kbar { height: 12px; border-radius: 0 4px 4px 0; background: var(--neg); }
+.kbar.pos { background: var(--pos); }
+.topics { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.topic { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--surface); min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.topic.dim { opacity: .55; }
+.topic.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.topic h4 { margin: 0; font-size: .95rem; }
+.topic .terms { font-size: .8rem; color: var(--text-3); overflow-wrap: anywhere; }
+.topic p { margin: 0; font-size: .86rem; color: var(--text-2); }
+.topic blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--border); color: var(--text-2); font-size: .83rem; overflow-wrap: anywhere; }
+.topic .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .8rem; color: var(--text-3); }
+/* explorer */
+.ptable td { vertical-align: top; }
+.ptable td.txt { text-align: left; width: 55%; }
+.ptable details summary { cursor: pointer; list-style: none; overflow-wrap: anywhere; }
+.ptable details summary::-webkit-details-marker { display: none; }
+.ptable details[open] summary { font-weight: 500; }
+.ptable .full { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text-2); margin-top: 6px; }
+.lab { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.sortbtn { border: 0; background: none; font-weight: 600; color: var(--text-2); cursor: pointer; padding: 0; font-size: .78rem; }
+.pager { display: flex; gap: 8px; align-items: center; justify-content: flex-end; margin-top: 10px; font-size: .85rem; color: var(--text-2); flex-wrap: wrap; }
+/* compare */
+.periods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.periods fieldset { border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px 12px; margin: 0; min-width: 0; }
+.periods legend { font-weight: 600; font-size: .85rem; padding: 0 4px; display: flex; align-items: center; gap: 6px; }
+.up { color: var(--pos); font-weight: 600; }
+.down { color: var(--neg); font-weight: 600; }
+.shift li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--border); font-size: .88rem; }
+.shift { list-style: none; margin: 0; padding: 0; }
+.shift .t { overflow-wrap: anywhere; }
+/* confusion */
+.cm { max-width: 520px; }
+.cm td { text-align: center; padding: 10px 6px; font-weight: 600; }
+.cm td small { display: block; font-weight: 400; color: var(--text-3); }
+.cm th { text-align: center; }
+.cm th[scope=row] { text-align: left; }
+/* Q&A */
+.qa details { border: 1px solid var(--border); border-radius: 12px; padding: 0 14px; margin-bottom: 8px; background: var(--surface); }
+.qa summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+.qa .ans { padding: 0 0 12px; color: var(--text-2); }
+.qa blockquote { margin: 6px 0; padding-left: 10px; border-left: 2px solid var(--border); font-size: .86rem; color: var(--text-3); }
+footer { margin-top: 28px; color: var(--text-3); font-size: .85rem; }
+footer p { margin: 6px 0; max-width: 90ch; }
+#toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 8px 14px; border-radius: 10px; font-size: .88rem; opacity: 0; transition: opacity .2s; pointer-events: none; max-width: calc(100% - 32px); }
+#toast.show { opacity: 1; }
+@media (max-width: 1100px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 960px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  #filtersToggle { display: inline-block; }
+  aside.filters { position: static; max-height: none; display: none; }
+  aside.filters.open { display: block; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  h1 { font-size: 1.3rem; }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi .value { font-size: 1.4rem; }
+  .kpis .kpi:last-child { grid-column: span 2; }
+  .periods { grid-template-columns: minmax(0, 1fr); }
+  .chart-box { height: 240px; }
+  .card { padding: 14px; }
+  /* explorer table becomes cards */
+  .ptable thead { display: none; }
+  .ptable, .ptable tbody, .ptable tr, .ptable td { display: block; width: 100%; }
+  .ptable tr { border-bottom: 1px solid var(--border); padding: 8px 0; }
+  .ptable td { border: 0; padding: 2px 0; text-align: left; }
+  .ptable td.txt { width: 100%; }
+  .ptable td[data-h]::before { content: attr(data-h) ": "; color: var(--text-3); font-size: .78rem; }
+}
+.pagenav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pagenav a { text-decoration: none; display: inline-flex; align-items: center; }
+.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.toggle { display: flex; gap: 8px; align-items: center; font-size: .9rem; cursor: pointer; }
+#liveStatus { margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1 id="pageTitle">Social Listening Dashboard</h1>
+      <p class="lede" id="lede"></p>
+      <p class="hint" id="liveStatus"></p>
+      <nav class="pagenav" id="pageNav" aria-label="Pages"></nav>
+    </div>
+    <div class="actions">
+      <button class="btn" id="filtersToggle" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
+      <button class="btn" id="shareBtn" type="button">Copy link to this view</button>
+      <button class="btn" id="themeBtn" type="button" aria-label="Switch colour theme">Dark theme</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="fhead"><h2>Filters</h2><button class="linkbtn" id="resetAll" type="button">Reset all</button></div>
+
+      <div class="fgroup">
+        <span class="flabel" id="brandLbl">Brand</span>
+        <div class="seg" role="group" aria-labelledby="brandLbl" id="brandSeg"></div>
+      </div>
+
+      <fieldset class="fgroup">
+        <legend>Date range</legend>
+        <div class="row2 dates">
+          <div><label for="fFrom">From</label><input type="date" id="fFrom"></div>
+          <div><label for="fTo">To</label><input type="date" id="fTo"></div>
+        </div>
+        <p class="hint" id="dateHint"></p>
+      </fieldset>
+
+      <div class="fgroup">
+        <span class="flabel" id="lsrcLbl">Sentiment labels from</span>
+        <div class="seg" role="group" aria-labelledby="lsrcLbl" id="lsrcSeg"><button type="button" data-lsrc="ai">AI (Gemini)</button><button type="button" data-lsrc="vader">VADER</button></div>
+        <p class="hint">VADER is the older rule-based method. See <a href="method.html">About the method</a>.</p>
+      </div>
+      <div class="fgroup" id="noiseGroup" hidden>
+        <label class="toggle"><input type="checkbox" id="fNoise"> <span>Include posts that are not opinions</span></label>
+        <p class="hint" id="noiseHint"></p>
+      </div>
+
+      <fieldset class="fgroup"><legend>Platform</legend><div class="checks" id="fPlat"></div></fieldset>
+      <fieldset class="fgroup" id="srcGroup">
+        <legend class="fhead" style="width:100%"><span>Source (subreddit)</span></legend>
+        <div class="checks" id="fSrc"></div>
+        <button class="linkbtn" type="button" data-all="src">Select all</button>
+      </fieldset>
+      <fieldset class="fgroup"><legend id="labLegend">Sentiment (AI label)</legend><div class="checks" id="fLab"></div></fieldset>
+      <fieldset class="fgroup">
+        <legend>Subject (AI label)</legend>
+        <div class="checks" id="fAsp"></div>
+        <button class="linkbtn" type="button" data-all="asp">Select all</button>
+      </fieldset>
+
+      <fieldset class="fgroup">
+        <legend>VADER confidence</legend>
+        <div class="range">
+          <label for="fCmin"><span>Minimum</span><output id="oCmin"></output></label>
+          <input type="range" id="fCmin" min="0" max="1" step="0.05">
+          <label for="fCmax"><span>Maximum</span><output id="oCmax"></output></label>
+          <input type="range" id="fCmax" min="0" max="1" step="0.05">
+        </div>
+        <p class="hint">Size of the VADER score (0 = no lean, 1 = strongest).</p>
+      </fieldset>
+
+      <fieldset class="fgroup">
+        <legend>Sentiment score (VADER)</legend>
+        <div class="range">
+          <label for="fSmin"><span>Minimum</span><output id="oSmin"></output></label>
+          <input type="range" id="fSmin" min="-1" max="1" step="0.05">
+          <label for="fSmax"><span>Maximum</span><output id="oSmax"></output></label>
+          <input type="range" id="fSmax" min="-1" max="1" step="0.05">
+        </div>
+        <p class="hint">VADER compound score, from -1 (negative) to +1 (positive).</p>
+      </fieldset>
+
+      <div class="fgroup">
+        <label class="flabel" for="fQ">Search posts</label>
+        <input type="search" id="fQ" placeholder="for example: price increase" autocomplete="off">
+      </div>
+      <div class="fgroup">
+        <label class="flabel" for="fKw">Must-have keywords</label>
+        <input type="text" id="fKw" placeholder="comma separated, any one matches" autocomplete="off">
+        <p class="hint">Tip: select a keyword in the Drivers tab to add it here.</p>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="status" id="status" aria-live="polite"></div>
+
+      <section class="grid kpis" aria-label="Key figures">
+        <div class="card kpi"><div class="label">Posts</div><div class="value" id="kN">–</div><div class="small" id="kNs"></div></div>
+        <div class="card kpi"><div class="label">Positive</div><div class="value" id="kPos">–</div><div class="small" id="kPosS"></div></div>
+        <div class="card kpi"><div class="label">Neutral</div><div class="value" id="kNeu">–</div><div class="small" id="kNeuS"></div></div>
+        <div class="card kpi"><div class="label">Negative</div><div class="value" id="kNeg">–</div><div class="small" id="kNegS"></div></div>
+        <div class="card kpi"><div class="label">Net sentiment</div><div class="value" id="kNet">–</div><div class="small">positive minus negative, in points</div></div>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="Views" id="tabs">
+        <button role="tab" id="t-overview" aria-controls="p-overview" data-tab="overview">Overview</button>
+        <button role="tab" id="t-trends" aria-controls="p-trends" data-tab="trends">Trends</button>
+        <button role="tab" id="t-drivers" aria-controls="p-drivers" data-tab="drivers">Drivers</button>
+        <button role="tab" id="t-explorer" aria-controls="p-explorer" data-tab="explorer">Explorer</button>
+        <button role="tab" id="t-compare" aria-controls="p-compare" data-tab="compare">Compare periods</button>
+        <button role="tab" id="t-method" aria-controls="p-method" data-tab="method">VADER vs AI</button>
+        <button role="tab" id="t-ask" aria-controls="p-ask" data-tab="ask">AI answers</button>
+      </div>
+
+      <!-- Overview -->
+      <section class="panel" role="tabpanel" id="p-overview" aria-labelledby="t-overview">
+        <div class="card highlight" id="hiCard"><h3>Highlights</h3><p class="sub" style="margin:0" id="hiText"></p></div>
+        <div class="grid two section">
+          <div class="card summary">
+            <div class="fhead"><h3>AI summary <span class="ai-badge">AI-generated</span></h3></div>
+            <div class="toolbar" style="margin-top:8px">
+              <label for="focusSel">Focus</label>
+              <select id="focusSel"></select>
+            </div>
+            <p class="sub" id="sumNote"></p>
+            <div id="sumBody"></div>
+          </div>
+          <div class="card">
+            <h3>Sentiment mix</h3>
+            <p class="sub">Share of the filtered posts by AI sentiment label.</p>
+            <div class="chart-box short"><canvas id="cMix" role="img" aria-label="Sentiment mix doughnut chart"></canvas></div>
+            <div class="legend" id="mixLegend"></div>
+          </div>
+        </div>
+        <div class="grid two section">
+          <div class="card">
+            <h3>Sources by sentiment</h3>
+            <p class="sub" id="srcSub">Subreddits, sorted by number of negative posts. Select one to filter to it.</p>
+            <div class="legend" aria-hidden="true"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
+            <div class="bars" id="srcBars"></div>
+          </div>
+          <div class="card">
+            <h3>Platform mix</h3>
+            <p class="sub">Posts by platform and sentiment. Select one to filter to it.</p>
+            <div class="legend" aria-hidden="true"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
+            <div class="bars" id="platBars"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trends -->
+      <section class="panel" role="tabpanel" id="p-trends" aria-labelledby="t-trends" hidden>
+        <div class="toolbar">
+          <span class="flabel" id="aggLbl" style="margin:0">Aggregation</span>
+          <div class="seg" role="group" aria-labelledby="aggLbl" id="aggSeg">
+            <button type="button" data-agg="D">Daily</button><button type="button" data-agg="W">Weekly</button><button type="button" data-agg="M">Monthly</button>
+          </div>
+        </div>
+        <p class="hint" style="margin:-4px 0 12px" id="trendHint"></p>
+        <div class="card">
+          <h3>Volume over time, by sentiment</h3>
+          <p class="sub">Number of posts per period. Volume reflects how posts were collected (newest results per search), not total discussion.</p>
+          <div class="legend" aria-hidden="true"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
+          <div class="chart-box"><canvas id="cVol" role="img" aria-label="Posts per period by sentiment, stacked bar chart"></canvas></div>
+        </div>
+        <div class="card section">
+          <h3>Net sentiment over time</h3>
+          <p class="sub">Positive share minus negative share, in points. Periods with fewer than 5 posts are left out.</p>
+          <div class="chart-box"><canvas id="cNet" role="img" aria-label="Net sentiment per period, line chart"></canvas></div>
+          <details class="tv"><summary>Show as table</summary><div class="tbl-wrap" id="trendTable"></div></details>
+        </div>
+      </section>
+
+      <!-- Drivers -->
+      <section class="panel" role="tabpanel" id="p-drivers" aria-labelledby="t-drivers" hidden>
+        <div class="grid two">
+          <div class="card">
+            <h3>Negative drivers</h3>
+            <p class="sub">Terms that stand out in the filtered negative posts (mean TF-IDF). Select a term to add it to the keyword filter.</p>
+            <div class="bars" id="kwNeg"></div>
+          </div>
+          <div class="card">
+            <h3>Positive drivers</h3>
+            <p class="sub">Terms that stand out in the filtered positive posts (mean TF-IDF). Select a term to add it to the keyword filter.</p>
+            <div class="bars" id="kwPos"></div>
+          </div>
+        </div>
+        <div class="card section">
+          <h3>Subjects <span class="ai-badge">AI labels</span></h3>
+          <p class="sub">Main subject of each post, labelled by the language model, with net sentiment. Select one to filter to it.</p>
+          <div class="legend" aria-hidden="true"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
+          <div class="bars" id="aspBars"></div>
+        </div>
+        <div class="card section">
+          <h3>Topic clusters</h3>
+          <p class="sub">Posts grouped by shared words (TF-IDF and k-means, fitted on all of the brand's posts). Counts, sentiment and examples follow the filters. Topic names and summaries are AI-generated from each topic's most typical posts.</p>
+          <div class="toolbar">
+            <label for="kRange">Number of topics: <strong id="kOut"></strong></label>
+            <input type="range" id="kRange" min="2" max="10" step="1" style="flex:1 1 160px;max-width:260px;accent-color:var(--accent)">
+          </div>
+          <div class="topics" id="topics"></div>
+        </div>
+      </section>
+
+      <!-- Explorer -->
+      <section class="panel" role="tabpanel" id="p-explorer" aria-labelledby="t-explorer" hidden>
+        <div class="card">
+          <div class="toolbar">
+            <div class="grow"><label class="sr" for="xQ">Search posts</label><input type="search" id="xQ" placeholder="Search posts" autocomplete="off"></div>
+            <label for="sortSel">Sort by</label>
+            <select id="sortSel">
+              <option value="new">Newest</option>
+              <option value="old">Oldest</option>
+              <option value="neg">Most negative score</option>
+              <option value="pos">Most positive score</option>
+              <option value="conf">Most confident</option>
+            </select>
+            <button class="btn primary" id="csvBtn" type="button">Download CSV</button>
+          </div>
+          <p class="sub" id="xNote"></p>
+          <div class="tbl-wrap">
+            <table class="ptable">
+              <thead><tr>
+                <th scope="col"><button class="sortbtn" data-sort="date" type="button">Date</button></th>
+                <th scope="col" style="text-align:left">Source</th>
+                <th scope="col" style="text-align:left">AI label</th>
+                <th scope="col" style="text-align:left">VADER</th>
+                <th scope="col"><button class="sortbtn" data-sort="score" type="button">Score</button></th>
+                <th scope="col" style="text-align:left">Subject</th>
+                <th scope="col" style="text-align:left">Post (select to expand)</th>
+              </tr></thead>
+              <tbody id="xBody"></tbody>
+            </table>
+          </div>
+          <div class="pager">
+            <button class="btn small" id="pgPrev" type="button">Previous</button>
+            <span id="pgInfo"></span>
+            <button class="btn small" id="pgNext" type="button">Next</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compare -->
+      <section class="panel" role="tabpanel" id="p-compare" aria-labelledby="t-compare" hidden>
+        <div class="card">
+          <h3>Compare two periods</h3>
+          <p class="sub">All sidebar filters apply except the date range. Dates are estimated to about two weeks, so compare spans of a month or more.</p>
+          <div class="periods">
+            <fieldset><legend><i class="dot" style="background:var(--pa)"></i>Period A</legend>
+              <div class="row2"><div><label for="a1">From</label><input type="date" id="a1"></div><div><label for="a2">To</label><input type="date" id="a2"></div></div>
+            </fieldset>
+            <fieldset><legend><i class="dot" style="background:var(--pb)"></i>Period B</legend>
+              <div class="row2"><div><label for="b1">From</label><input type="date" id="b1"></div><div><label for="b2">To</label><input type="date" id="b2"></div></div>
+            </fieldset>
+          </div>
+          <div class="tbl-wrap" id="cmpTable"></div>
+        </div>
+        <div class="grid two section">
+          <div class="card">
+            <h3>Sentiment mix, A and B</h3>
+            <p class="sub">Share of each period's posts.</p>
+            <div class="legend" aria-hidden="true"><span><i style="background:var(--pa)"></i>Period A</span><span><i style="background:var(--pb)"></i>Period B</span></div>
+            <div class="chart-box short"><canvas id="cCmp" role="img" aria-label="Sentiment share in period A and period B, grouped bar chart"></canvas></div>
+          </div>
+          <div class="card">
+            <h3>Keyword shifts</h3>
+            <p class="sub">Change in the share of posts that mention a term, B minus A, in points. Terms in at least 6 posts.</p>
+            <div class="grid two" style="gap:16px">
+              <div><strong style="font-size:.85rem">Rising in B</strong><ul class="shift" id="shUp"></ul></div>
+              <div><strong style="font-size:.85rem">Falling in B</strong><ul class="shift" id="shDown"></ul></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Method -->
+      <section class="panel" role="tabpanel" id="p-method" aria-labelledby="t-method" hidden>
+        <div class="grid two">
+          <div class="card">
+            <h3>Agreement on the filtered posts</h3>
+            <p class="sub">VADER is a fast rule-based scorer; the AI label comes from Gemini and is the label used everywhere else on this page.</p>
+            <div class="grid two" style="gap:10px">
+              <div class="kpi"><div class="label">Same label</div><div class="value" id="mAgree">–</div></div>
+              <div class="kpi"><div class="label">Cohen's kappa</div><div class="value" id="mKappa">–</div><div class="small">agreement beyond chance (1 = perfect, 0 = chance)</div></div>
+            </div>
+            <h3 class="section" style="font-size:.9rem">Confusion matrix (counts, row share)</h3>
+            <div class="tbl-wrap" id="cmTable"></div>
+          </div>
+          <div class="card">
+            <h3>Label shares</h3>
+            <p class="sub">Share of the filtered posts given each label by each method.</p>
+            <div class="legend" aria-hidden="true"><span><i style="background:var(--pa)"></i>AI (Gemini)</span><span><i style="background:var(--pb)"></i>VADER</span></div>
+            <div class="chart-box short"><canvas id="cShares" role="img" aria-label="Label shares by method, grouped bar chart"></canvas></div>
+            <h3 class="section" style="font-size:.9rem">Agreement by VADER confidence</h3>
+            <p class="sub">If VADER were reliable when confident, agreement would rise with confidence.</p>
+            <div class="bars" id="bandBars"></div>
+          </div>
+        </div>
+        <div class="card section"><h3>How the labels were chosen</h3><div id="methodText" class="sub" style="margin:0;font-size:.9rem;color:var(--text-2)"></div></div>
+      </section>
+
+      <!-- Ask -->
+      <section class="panel" role="tabpanel" id="p-ask" aria-labelledby="t-ask" hidden>
+        <div class="card">
+          <h3>Ask the data <span class="ai-badge">AI-generated</span></h3>
+          <p class="sub" id="askNote"></p>
+          <div class="qa" id="qa"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p id="footData"></p>
+    <p><span id="footSource"></span> Usernames are never stored and handles inside post text are masked. Post text is cut to the first <span id="footChars"></span> characters. The brands are examples; this project has no connection with them.</p>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="data">{}</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const LABELS = D.labels;                        // positive, neutral, negative
+const LNAME = { positive: 'Positive', neutral: 'Neutral', negative: 'Negative' };
+const ASPK = Object.keys(D.aspects);
+const BRANDS = Object.keys(D.brands);
+const PG = D.page || {};
+const LIVE = PG.mode === 'live';
+const PNAME = { reddit: 'Reddit', bluesky: 'Bluesky', youtube: 'YouTube' };
+const pname = v => PNAME[v] || v;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtInt = n => n.toLocaleString('en-GB');
+const pct = (a, b) => b ? 100 * a / b : 0;
+const fmtPct = v => v.toFixed(1) + '%';
+const fmtPts = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1);
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const fmtDate = d => { const [y, m, dd] = d.split('-'); return `${+dd} ${MONTHS[+m - 1]} ${y}`; };
+const fmtMonth = m => { const [y, mm] = m.split('-'); return `${MONTHS[+mm - 1]} ${y}`; };
+const toUTC = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const iso = t => new Date(t).toISOString().slice(0, 10);
+const addDays = (s, n) => iso(toUTC(s) + n * 864e5);
+const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+// ---------------------------------------------------------------- data prep
+const prepared = {};
+function prep(name) {
+  if (prepared[name]) return prepared[name];
+  const b = D.brands[name];
+  const vocabIndex = new Map(b.vocab.map((t, i) => [t, i]));
+  const posts = b.posts.map((r, i) => {
+    const ids = [], cnt = [];
+    if (r[8]) for (const tok of r[8].split(' ')) {
+      const [a, c] = tok.split('.');
+      ids.push(parseInt(a, 36)); cnt.push(c ? parseInt(c, 36) : 1);
+    }
+    return {
+      i, date: r[0], src: b.communities[r[1]], plat: b.platforms[r[2]],
+      lab: LABELS[r[3]], ailab: LABELS[r[3]], vlab: LABELS[r[4]], score: r[5], conf: Math.abs(r[5]), op: r.length > 9 ? r[9] : 1,
+      asp: ASPK[r[6]], text: r[7], lower: r[7].toLowerCase(), ids, cnt, idset: new Set(ids),
+    };
+  });
+  const dates = posts.map(p => p.date).sort();
+  const out = { name, b, posts, vocabIndex, min: dates[0], max: dates[dates.length - 1] };
+  prepared[name] = out;
+  return out;
+}
+
+// ---------------------------------------------------------------- state
+let B = null;
+const S = {};
+function defaults(brandName) {
+  const p = prep(brandName);
+  const bEnd = p.max, bStart = addDays(addDays(p.max, -91), 1);
+  return {
+    brand: brandName, from: p.min, to: p.max,
+    plat: null, src: null, lab: null, asp: null,           // null = all
+    cmin: 0, cmax: 1, smin: -1, smax: 1, q: '', kw: '',
+    tab: 'overview', lsrc: 'ai', noise: 0, agg: LIVE ? 'D' : 'M', k: 5, topic: -1, sort: 'new', page: 0, focus: 'overall',
+    a1: addDays(bStart, -91), a2: addDays(bStart, -1), b1: bStart, b2: bEnd,
+  };
+}
+const LIST_KEYS = ['plat', 'src', 'lab', 'asp'];
+const NUM_KEYS = ['cmin', 'cmax', 'smin', 'smax', 'k', 'topic', 'page', 'noise'];
+
+function writeHash() {
+  const d = defaults(S.brand), p = new URLSearchParams();
+  for (const k of Object.keys(d)) {
+    let v = S[k], dv = d[k];
+    if (LIST_KEYS.includes(k)) { if (v === null) continue; p.set(k, v.join('~')); continue; }
+    if (k === 'brand' || v !== dv) p.set(k, v);
+  }
+  const h = '#' + p.toString();
+  if (location.hash !== h) history.replaceState(null, '', h);
+}
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  const brand = BRANDS.includes(p.get('brand')) ? p.get('brand') : BRANDS[0];
+  Object.assign(S, defaults(brand)); // tab and the rest come from the hash
+  for (const [k, v] of p) {
+    if (!(k in S) || k === 'brand') continue;
+    if (LIST_KEYS.includes(k)) S[k] = v ? v.split('~') : [];
+    else if (NUM_KEYS.includes(k)) { const n = parseFloat(v); if (!isNaN(n)) S[k] = n; }
+    else S[k] = v;
+  }
+  if (!['overview', 'trends', 'drivers', 'explorer', 'compare', 'method', 'ask'].includes(S.tab)) S.tab = 'overview';
+  S.k = Math.min(10, Math.max(2, Math.round(S.k)));
+  if (S.lsrc !== 'vader') S.lsrc = 'ai';
+  B = prep(S.brand);
+  applyLabelSource();
+}
+
+function applyLabelSource() { for (const p of B.posts) p.lab = S.lsrc === 'vader' ? p.vlab : p.ailab; }
+
+// ---------------------------------------------------------------- filtering
+function kwList() { return S.kw.split(',').map(s => s.trim().toLowerCase()).filter(Boolean); }
+function topicSet() {
+  if (S.topic < 0) return null;
+  const t = B.b.topics[S.k] && B.b.topics[S.k][S.topic];
+  return t ? new Set(t.order) : null;
+}
+function filtered({ skipDate = false } = {}) {
+  const kws = kwList().map(k => [k, B.vocabIndex.get(k)]);
+  const q = S.q.trim().toLowerCase();
+  const ts = topicSet();
+  const lo = Math.min(S.cmin, S.cmax), hi = Math.max(S.cmin, S.cmax);
+  const slo = Math.min(S.smin, S.smax), shi = Math.max(S.smin, S.smax);
+  const inL = (list, v) => list === null || list.includes(v);
+  return B.posts.filter(p =>
+    (skipDate || (p.date >= S.from && p.date <= S.to)) &&
+    (S.noise || p.op) && inL(S.plat, p.plat) && inL(S.src, p.src) && inL(S.lab, p.lab) && inL(S.asp, p.asp) &&
+    p.conf >= lo - 1e-9 && p.conf <= hi + 1e-9 && p.score >= slo - 1e-9 && p.score <= shi + 1e-9 &&
+    (!q || p.lower.includes(q)) &&
+    (!kws.length || kws.some(([k, id]) => p.lower.includes(k) || (id !== undefined && p.idset.has(id)))) &&
+    (!ts || ts.has(p.i)));
+}
+function counts(arr, key = 'lab') {
+  const c = { n: arr.length, positive: 0, neutral: 0, negative: 0 };
+  for (const p of arr) c[p[key]]++;
+  c.net = pct(c.positive - c.negative, c.n);
+  return c;
+}
+function groupBy(arr, fn) {
+  const m = new Map();
+  for (const p of arr) { const k = fn(p); if (!m.has(k)) m.set(k, []); m.get(k).push(p); }
+  return m;
+}
+
+// TF-IDF (smooth idf, l2-normalised rows, mean over documents), as in scikit-learn
+function tfidf(docs, n = 15) {
+  const N = docs.length;
+  if (!N) return [];
+  const V = B.b.vocab.length, df = new Uint32Array(V), sum = new Float64Array(V);
+  for (const d of docs) for (const id of d.ids) df[id]++;
+  const idf = i => Math.log((1 + N) / (1 + df[i])) + 1;
+  for (const d of docs) {
+    let norm = 0;
+    const w = d.ids.map((id, j) => { const x = d.cnt[j] * idf(id); norm += x * x; return x; });
+    norm = Math.sqrt(norm) || 1;
+    d.ids.forEach((id, j) => { sum[id] += w[j] / norm; });
+  }
+  const idx = [];
+  for (let i = 0; i < V; i++) if (df[i] >= 2) idx.push(i);
+  idx.sort((a, b) => sum[b] - sum[a]);
+  return idx.slice(0, n).map(i => ({ term: B.b.vocab[i], score: sum[i] / N, n: df[i] }));
+}
+
+// ---------------------------------------------------------------- charts
+const charts = {};
+function chart(id, cfg) {
+  const el = $(id);
+  if (charts[id]) { charts[id].destroy(); delete charts[id]; }
+  const box = el.parentElement;
+  let note = box.querySelector('.nochart');
+  if (typeof Chart === 'undefined') {
+    el.hidden = true;
+    if (!note) { note = document.createElement('p'); note.className = 'nochart'; note.textContent = 'Charts need an internet connection to load the chart library. The tables and figures still work.'; box.appendChild(note); }
+    return;
+  }
+  const grid = cssVar('--grid'), t2 = cssVar('--text-2');
+  Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
+  Chart.defaults.color = t2;
+  cfg.options = Object.assign({ responsive: true, maintainAspectRatio: false, animation: false }, cfg.options || {});
+  for (const ax of Object.values(cfg.options.scales || {})) {
+    ax.grid = Object.assign({ color: grid, drawTicks: false }, ax.grid || {});
+    ax.border = { display: false };
+    ax.ticks = Object.assign({ color: t2, padding: 6 }, ax.ticks || {});
+  }
+  cfg.options.plugins = Object.assign({ legend: { display: false } }, cfg.options.plugins || {});
+  charts[id] = new Chart(el, cfg);
+}
+const C = () => ({ positive: cssVar('--pos'), neutral: cssVar('--neu'), negative: cssVar('--neg'), a: cssVar('--pa'), b: cssVar('--pb'), surface: cssVar('--surface') });
+
+function stackRow(name, c, max, attrs = '', extra = '') {
+  const w = l => (max ? 100 * c[l] / max : 0);
+  const segs = LABELS.filter(l => c[l] > 0).map(l => `<b style="width:${w(l)}%;background:var(--${l.slice(0, 3)})" title="${LNAME[l]}: ${fmtInt(c[l])}"></b>`).join('');
+  const sr = `${fmtInt(c.n)} posts: ${fmtInt(c.positive)} positive, ${fmtInt(c.neutral)} neutral, ${fmtInt(c.negative)} negative`;
+  return `<button type="button" class="brow" ${attrs}><span class="nm" title="${esc(name)}">${esc(name)}</span><span class="stack" aria-hidden="true">${segs}</span><span class="num">${fmtInt(c.n)}${extra}</span><span class="sr">${sr}</span></button>`;
+}
+
+// ---------------------------------------------------------------- render: shell
+function renderFilters() {
+  $('brandSeg').innerHTML = BRANDS.map(b => `<button type="button" data-brand="${esc(b)}" aria-pressed="${b === S.brand}">${esc(b)}</button>`).join('');
+  for (const id of ['fFrom', 'fTo']) { $(id).min = B.min; $(id).max = B.max; }
+  $('fFrom').value = S.from; $('fTo').value = S.to;
+  $('dateHint').textContent = `Data from ${fmtDate(B.min)} to ${fmtDate(B.max)}.` + (D.dates_estimated ? ' Dates are estimated.' : '');
+  const nNoise = B.posts.filter(p => !p.op).length;
+  $('noiseGroup').hidden = !nNoise;
+  $('noiseHint').textContent = `${fmtInt(nNoise)} posts the AI marked as not an opinion (adverts, song shares, bots, unrelated uses of the name) are hidden unless this is ticked.`;
+  const all = B.posts;
+  const checks = (el, key, values, nameFn, dotFn) => {
+    const c = counts([]); const cnt = new Map();
+    for (const p of all) cnt.set(p[key === 'plat' ? 'plat' : key === 'src' ? 'src' : key === 'lab' ? 'lab' : 'asp'], (cnt.get(p[key === 'plat' ? 'plat' : key === 'src' ? 'src' : key === 'lab' ? 'lab' : 'asp']) || 0) + 1);
+    $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-list="${key}" value="${esc(v)}" ${S[key] === null || S[key].includes(v) ? 'checked' : ''}>${dotFn ? dotFn(v) : ''}<span>${esc(nameFn(v))}</span><span class="c">${fmtInt(cnt.get(v) || 0)}</span></label>`).join('');
+  };
+  checks('fPlat', 'plat', B.b.platforms, pname);
+  checks('fSrc', 'src', [...B.b.communities].sort((a, b) => all.filter(p => p.src === b).length - all.filter(p => p.src === a).length), v => 'r/' + v);
+  checks('fLab', 'lab', LABELS, v => LNAME[v], v => `<i class="dot" style="background:var(--${v.slice(0, 3)})"></i>`);
+  checks('fAsp', 'asp', ASPK.filter(a => all.some(p => p.asp === a)), v => D.aspects[v]);
+  syncInputs();
+}
+function syncInputs() {
+  $('fFrom').value = S.from; $('fTo').value = S.to;
+  for (const [id, k, f] of [['fCmin', 'cmin', 2], ['fCmax', 'cmax', 2], ['fSmin', 'smin', 2], ['fSmax', 'smax', 2]]) {
+    $(id).value = S[k]; $('o' + id.slice(1)).textContent = (+S[k]).toFixed(f);
+  }
+  if (document.activeElement !== $('fQ')) $('fQ').value = S.q;
+  if (document.activeElement !== $('xQ')) $('xQ').value = S.q;
+  if (document.activeElement !== $('fKw')) $('fKw').value = S.kw;
+  document.querySelectorAll('input[data-list]').forEach(cb => { const l = S[cb.dataset.list]; cb.checked = l === null || l.includes(cb.value); });
+  $('kRange').value = S.k; $('kOut').textContent = S.k;
+  document.querySelectorAll('#lsrcSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lsrc === S.lsrc));
+  $('fNoise').checked = !!S.noise;
+  $('labLegend').textContent = S.lsrc === 'vader' ? 'Sentiment (VADER label)' : 'Sentiment (AI label)';
+  $('sortSel').value = S.sort;
+  for (const id of ['a1', 'a2', 'b1', 'b2']) { $(id).value = S[id]; $(id).min = B.min; $(id).max = B.max; }
+  document.querySelectorAll('#aggSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.agg === S.agg));
+  document.querySelectorAll('#tabs button').forEach(b => {
+    const on = b.dataset.tab === S.tab;
+    b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    $('p-' + b.dataset.tab).hidden = !on;
+  });
+}
+function activeChips() {
+  const chips = [];
+  const d = defaults(S.brand);
+  if (S.from !== d.from || S.to !== d.to) chips.push(['date', `${fmtDate(S.from)} to ${fmtDate(S.to)}`]);
+  const names = { plat: pname, src: v => 'r/' + v, lab: v => LNAME[v], asp: v => D.aspects[v] };
+  for (const k of LIST_KEYS) if (S[k] !== null) chips.push([k, (S[k].length ? S[k].map(names[k]).join(', ') : 'none') + ({ plat: '', src: '', lab: ' sentiment', asp: '' }[k])]);
+  if (S.cmin > 0 || S.cmax < 1) chips.push(['conf', `VADER confidence ${(+S.cmin).toFixed(2)} to ${(+S.cmax).toFixed(2)}`]);
+  if (S.smin > -1 || S.smax < 1) chips.push(['score', `VADER score ${(+S.smin).toFixed(2)} to ${(+S.smax).toFixed(2)}`]);
+  if (S.lsrc === 'vader') chips.push(['lsrc', 'Labels: VADER']);
+  if (S.noise) chips.push(['noise', 'Including non-opinions']);
+  if (S.q.trim()) chips.push(['q', `Search: “${S.q.trim()}”`]);
+  if (kwList().length) chips.push(['kw', `Keywords: ${kwList().join(', ')}`]);
+  if (S.topic >= 0) { const t = B.b.topics[S.k][S.topic]; chips.push(['topic', `Topic: ${t && t.label ? t.label : 'Topic ' + (S.topic + 1)}`]); }
+  return chips;
+}
+
+// ---------------------------------------------------------------- render: main
+let F = [];
+function render() {
+  F = filtered();
+  const all = B.posts.length;
+  const chips = activeChips();
+  $('status').innerHTML = `<span><strong>${esc(S.brand)}</strong>: showing ${fmtInt(F.length)} of ${fmtInt(all)} posts</span>` +
+    chips.map(([k, t]) => `<span class="chip"><span>${esc(t)}</span><button type="button" data-clear="${k}" aria-label="Remove filter: ${esc(t)}">✕</button></span>`).join('') +
+    (chips.length ? '<button class="linkbtn" type="button" data-clear="all">Clear all</button>' : '');
+  const c = counts(F);
+  $('kN').textContent = fmtInt(c.n); $('kNs').textContent = `of ${fmtInt(all)} (${fmtPct(pct(c.n, all))})`;
+  $('kPos').textContent = fmtPct(pct(c.positive, c.n)); $('kPosS').textContent = fmtInt(c.positive) + ' posts';
+  $('kNeu').textContent = fmtPct(pct(c.neutral, c.n)); $('kNeuS').textContent = fmtInt(c.neutral) + ' posts';
+  $('kNeg').textContent = fmtPct(pct(c.negative, c.n)); $('kNegS').textContent = fmtInt(c.negative) + ' posts';
+  $('kNet').textContent = c.n ? fmtPts(c.net) : '–';
+  syncInputs();
+  ({ overview: rOverview, trends: rTrends, drivers: rDrivers, explorer: rExplorer, compare: rCompare, method: rMethod, ask: rAsk })[S.tab]();
+  writeHash();
+}
+const emptyMsg = '<p class="empty">No posts match the current filters.</p>';
+
+function rOverview() {
+  // highlights
+  const byM = [...groupBy(F, p => p.date.slice(0, 7))].map(([m, a]) => ({ m, ...counts(a) })).filter(x => x.n >= 10);
+  if (byM.length) {
+    const worst = byM.reduce((a, b) => b.net < a.net ? b : a), best = byM.reduce((a, b) => b.net > a.net ? b : a);
+    const topAsp = [...groupBy(F.filter(p => p.lab === 'negative'), p => p.asp)].sort((a, b) => b[1].length - a[1].length)[0];
+    $('hiText').innerHTML = `Most negative month: <strong>${fmtMonth(worst.m)}</strong>, net ${fmtPts(worst.net)} across ${fmtInt(worst.n)} posts. ` +
+      `Most positive month: <strong>${fmtMonth(best.m)}</strong>, net ${fmtPts(best.net)} across ${fmtInt(best.n)} posts.` +
+      (topAsp ? ` The most common subject of negative posts is <strong>${esc(D.aspects[topAsp[0]].toLowerCase())}</strong> (${fmtInt(topAsp[1].length)} posts).` : '') +
+      ' Months with fewer than 10 posts are not ranked.';
+  } else $('hiText').textContent = F.length ? 'Not enough posts per month (10 or more) to rank months.' : 'No posts match the current filters.';
+  // AI summary
+  const sums = B.b.summaries || {};
+  const keys = Object.keys(sums);
+  if (!keys.includes(S.focus)) S.focus = keys[0] || 'overall';
+  $('focusSel').innerHTML = keys.map(k => `<option value="${k}" ${k === S.focus ? 'selected' : ''}>${esc(sums[k].name)}</option>`).join('');
+  const s = sums[S.focus];
+  if (s) {
+    $('sumNote').textContent = `Written by ${D.ai_model} from a random sample of ${s.posts} posts${S.focus === 'overall' ? '' : ' on this focus'}, all dates. Precomputed, so it does not change with the filters.`;
+    $('sumBody').innerHTML = `<p class="headline">${esc(s.headline)}</p><ul>${s.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="grid two section" style="gap:10px"><div><strong style="font-size:.85rem">Praised</strong><div class="pill-row">${s.praise.map(x => `<span class="pill">${esc(x)}</span>`).join('')}</div></div>
+      <div><strong style="font-size:.85rem">Criticised</strong><div class="pill-row">${s.complaints.map(x => `<span class="pill">${esc(x)}</span>`).join('')}</div></div></div>`;
+  } else { $('sumNote').textContent = ''; $('sumBody').innerHTML = '<p class="empty">No AI summary is available for this brand.</p>'; }
+  // mix
+  const c = counts(F), col = C();
+  chart('cMix', { type: 'doughnut', data: { labels: LABELS.map(l => LNAME[l]), datasets: [{ data: LABELS.map(l => c[l]), backgroundColor: LABELS.map(l => col[l]), borderColor: col.surface, borderWidth: 2 }] },
+    options: { cutout: '62%', plugins: { tooltip: { callbacks: { label: x => ` ${x.label}: ${fmtInt(x.raw)} (${fmtPct(pct(x.raw, c.n))})` } } } } });
+  $('mixLegend').innerHTML = LABELS.map(l => `<span><i style="background:var(--${l.slice(0, 3)})"></i>${LNAME[l]} ${fmtPct(pct(c[l], c.n))}</span>`).join('');
+  // sources
+  const src = [...groupBy(F, p => p.src)].map(([k, a]) => ({ k, ...counts(a) })).sort((a, b) => b.negative - a.negative || b.n - a.n).slice(0, 10);
+  const mx = Math.max(0, ...src.map(x => x.n));
+  $('srcBars').innerHTML = src.length ? src.map(x => stackRow('r/' + x.k, x, mx, `data-only="src" data-val="${esc(x.k)}" aria-label="Filter to r/${esc(x.k)}"`, ` <span style="color:var(--neg)">(${fmtInt(x.negative)} neg.)</span>`)).join('') : emptyMsg;
+  const plat = [...groupBy(F, p => p.plat)].map(([k, a]) => ({ k, ...counts(a) }));
+  const mp = Math.max(0, ...plat.map(x => x.n));
+  $('platBars').innerHTML = plat.length ? plat.map(x => stackRow(pname(x.k), x, mp, `data-only="plat" data-val="${esc(x.k)}" aria-label="Filter to ${esc(x.k)}"`)).join('') : emptyMsg;
+}
+
+function bucketOf(date, agg) {
+  if (agg === 'M') return date.slice(0, 7);
+  if (agg === 'D') return date;
+  const t = toUTC(date), dow = (new Date(t).getUTCDay() + 6) % 7;
+  return iso(t - dow * 864e5);
+}
+function bucketRange(lo, hi, agg) {
+  const out = [];
+  if (agg === 'M') {
+    let [y, m] = lo.split('-').map(Number); const [y2, m2] = hi.split('-').map(Number);
+    while (y < y2 || (y === y2 && m <= m2)) { out.push(`${y}-${String(m).padStart(2, '0')}`); m++; if (m > 12) { m = 1; y++; } }
+  } else {
+    const step = agg === 'D' ? 1 : 7;
+    for (let d = bucketOf(lo, agg); d <= hi; d = addDays(d, step)) out.push(d);
+  }
+  return out;
+}
+const bucketLabel = (b, agg) => agg === 'M' ? fmtMonth(b) : (agg === 'W' ? 'w/c ' : '') + fmtDate(b);
+
+function rTrends() {
+  $('trendHint').textContent = S.agg === 'M' ? 'Monthly is the most reliable view: post dates are estimated to about two weeks.'
+    : 'Post dates are estimated to about two weeks, so daily and weekly patterns are approximate.';
+  const col = C();
+  if (!F.length) { chart('cVol', { type: 'bar', data: { labels: [], datasets: [] } }); chart('cNet', { type: 'line', data: { labels: [], datasets: [] } }); $('trendTable').innerHTML = emptyMsg; return; }
+  const dates = F.map(p => p.date).sort();
+  const buckets = bucketRange(dates[0], dates[dates.length - 1], S.agg);
+  const g = groupBy(F, p => bucketOf(p.date, S.agg));
+  const rows = buckets.map(b => ({ b, ...counts(g.get(b) || []) }));
+  const labels = rows.map(r => bucketLabel(r.b, S.agg));
+  chart('cVol', {
+    type: 'bar',
+    data: { labels, datasets: LABELS.map(l => ({ label: LNAME[l], data: rows.map(r => r[l]), backgroundColor: col[l], borderColor: col.surface, borderWidth: S.agg === 'D' ? 0 : 1, borderRadius: 2, stack: 's' })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true, grid: { display: false }, ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 } }, y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } } } },
+  });
+  chart('cNet', {
+    type: 'line',
+    data: { labels, datasets: [{ label: 'Net sentiment', data: rows.map(r => r.n >= 5 ? +r.net.toFixed(1) : null), borderColor: col.positive, backgroundColor: col.positive, borderWidth: 2, pointRadius: S.agg === 'D' ? 0 : 3, pointHoverRadius: 5, spanGaps: false, tension: 0.2 }] },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 } }, y: { suggestedMin: -50, suggestedMax: 50, ticks: { callback: v => fmtPts(v) } } },
+      plugins: { tooltip: { callbacks: { label: x => ` Net ${fmtPts(x.raw)} (${fmtInt(rows[x.dataIndex].n)} posts)` } } } },
+  });
+  const tr = rows.filter(r => r.n);
+  $('trendTable').innerHTML = `<table><thead><tr><th scope="col">Period</th><th scope="col">Posts</th><th scope="col">Positive</th><th scope="col">Neutral</th><th scope="col">Negative</th><th scope="col">Net</th></tr></thead><tbody>` +
+    tr.map(r => `<tr><td>${bucketLabel(r.b, S.agg)}</td><td>${fmtInt(r.n)}</td><td>${fmtInt(r.positive)}</td><td>${fmtInt(r.neutral)}</td><td>${fmtInt(r.negative)}</td><td>${fmtPts(r.net)}</td></tr>`).join('') + '</tbody></table>';
+}
+
+function kwBars(el, label) {
+  const docs = F.filter(p => p.lab === label);
+  const terms = tfidf(docs, 15);
+  if (docs.length < 5 || !terms.length) { $(el).innerHTML = `<p class="empty">Too few ${label} posts in the current filters (${docs.length}).</p>`; return; }
+  const mx = terms[0].score;
+  const active = kwList();
+  $(el).innerHTML = terms.map(t => `<button type="button" class="brow" data-kw="${esc(t.term)}" aria-pressed="${active.includes(t.term)}" aria-label="Add keyword ${esc(t.term)} to the filter; in ${t.n} posts">
+    <span class="nm">${active.includes(t.term) ? '✓ ' : ''}${esc(t.term)}</span><span><span class="kbar ${label === 'positive' ? 'pos' : ''}" style="display:block;width:${100 * t.score / mx}%"></span></span><span class="num">${fmtInt(t.n)}</span></button>`).join('') +
+    `<p class="hint">Number = posts containing the term, out of ${fmtInt(docs.length)} ${label} posts.</p>`;
+}
+function rDrivers() {
+  kwBars('kwNeg', 'negative'); kwBars('kwPos', 'positive');
+  const asp = [...groupBy(F, p => p.asp)].map(([k, a]) => ({ k, ...counts(a) })).sort((a, b) => b.n - a.n);
+  const mx = Math.max(0, ...asp.map(x => x.n));
+  $('aspBars').innerHTML = asp.length ? asp.map(x => stackRow(D.aspects[x.k], x, mx, `data-only="asp" data-val="${x.k}" aria-label="Filter to ${esc(D.aspects[x.k])}"`, ` · net ${fmtPts(x.net)}`)).join('') : emptyMsg;
+  // topics
+  const topics = B.b.topics[S.k] || [];
+  const inF = new Set(F.map(p => p.i));
+  const base = S.topic >= 0 ? filteredNoTopic() : F;
+  const inBase = new Set(base.map(p => p.i));
+  $('topics').innerHTML = topics.map((t, ti) => {
+    const members = t.order.filter(i => inBase.has(i)).map(i => B.posts[i]);
+    const c = counts(members);
+    const firstLine = p => p.text.split('\n')[0];
+    const ex = members.filter(p => firstLine(p).length >= 30).concat(members.filter(p => firstLine(p).length < 30)).slice(0, 3).map(p => `<blockquote>${esc(p.text.split('\n')[0].slice(0, 180))}${p.text.split('\n')[0].length > 180 ? '…' : ''}</blockquote>`).join('');
+    const on = S.topic === ti;
+    const w = l => c.n ? 100 * c[l] / c.n : 0;
+    return `<article class="topic ${c.n ? '' : 'dim'} ${on ? 'on' : ''}">
+      <h4>${esc(t.label || 'Topic ' + (ti + 1))}</h4>
+      <div class="terms">Top words: ${esc(t.terms.join(', '))}</div>
+      ${t.summary ? `<p>${esc(t.summary)} <span class="ai-badge">AI</span></p>` : ''}
+      <div class="stack" aria-hidden="true">${LABELS.filter(l => c[l]).map(l => `<b style="width:${w(l)}%;background:var(--${l.slice(0, 3)})"></b>`).join('')}</div>
+      <div class="sr">${c.n} posts: ${c.positive} positive, ${c.neutral} neutral, ${c.negative} negative</div>
+      ${ex || '<p class="empty">No posts from this topic in the current filters.</p>'}
+      <div class="foot"><span>${fmtInt(c.n)} of ${fmtInt(t.order.length)} posts · net ${c.n ? fmtPts(c.net) : '–'}</span>
+      <button type="button" class="btn small" data-topic="${ti}" aria-pressed="${on}">${on ? 'Clear topic filter' : 'Filter to topic'}</button></div></article>`;
+  }).join('');
+  void inF;
+}
+function filteredNoTopic() { const t = S.topic; S.topic = -1; const r = filtered(); S.topic = t; return r; }
+
+const PAGE = 25;
+function sorted() {
+  const a = F.slice();
+  const by = { new: (x, y) => y.date.localeCompare(x.date) || x.i - y.i, old: (x, y) => x.date.localeCompare(y.date) || x.i - y.i,
+    neg: (x, y) => x.score - y.score, pos: (x, y) => y.score - x.score, conf: (x, y) => y.conf - x.conf }[S.sort];
+  return a.sort(by);
+}
+function rExplorer() {
+  const rows = sorted();
+  const pages = Math.max(1, Math.ceil(rows.length / PAGE));
+  S.page = Math.min(Math.max(0, S.page), pages - 1);
+  const slice = rows.slice(S.page * PAGE, S.page * PAGE + PAGE);
+  $('xNote').textContent = `${fmtInt(rows.length)} posts. Text is cut to the first ${D.text_chars} characters. The download contains every filtered post in this order.`;
+  const labCell = l => `<span class="lab"><i class="dot" style="background:var(--${l.slice(0, 3)})"></i>${LNAME[l]}</span>`;
+  $('xBody').innerHTML = slice.length ? slice.map(p => {
+    const first = p.text.split('\n')[0];
+    const short = first.length > 140 ? first.slice(0, 139) + '…' : first;
+    return `<tr><td data-h="Date">${fmtDate(p.date)}</td><td data-h="Source" style="text-align:left">r/${esc(p.src)}</td><td data-h="AI label" style="text-align:left">${labCell(p.lab)}</td>
+      <td data-h="VADER" style="text-align:left">${labCell(p.vlab)}</td><td data-h="Score">${p.score.toFixed(2)}</td><td data-h="Subject" style="text-align:left">${esc(D.aspects[p.asp])}</td>
+      <td class="txt"><details><summary>${esc(short)}</summary><div class="full">${esc(p.text)}</div></details></td></tr>`;
+  }).join('') : `<tr><td colspan="7">${emptyMsg}</td></tr>`;
+  $('pgInfo').textContent = `Page ${S.page + 1} of ${pages}`;
+  $('pgPrev').disabled = S.page === 0; $('pgNext').disabled = S.page >= pages - 1;
+  $('csvBtn').disabled = !rows.length;
+}
+function downloadCSV() {
+  const cell = v => { let s = String(v); if (/^[=+\-@\t\r]/.test(s) && isNaN(+s)) s = "'" + s; return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const head = ['date_estimated', 'brand', 'platform', 'source', 'sentiment_ai', 'sentiment_vader', 'vader_compound', 'vader_confidence', 'subject', 'text_first_' + D.text_chars + '_chars'];
+  const lines = [head.join(',')].concat(sorted().map(p => [p.date, S.brand, p.plat, p.src, p.lab, p.vlab, p.score, p.conf.toFixed(3), D.aspects[p.asp], p.text].map(cell).join(',')));
+  const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${S.brand.toLowerCase()}_filtered_posts.csv`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  toast(`Downloaded ${fmtInt(lines.length - 1)} posts as CSV`);
+}
+
+function rCompare() {
+  const base = filtered({ skipDate: true });
+  const inR = (p, a, b) => p.date >= (a < b ? a : b) && p.date <= (a < b ? b : a);
+  const A = base.filter(p => inR(p, S.a1, S.a2)), Bp = base.filter(p => inR(p, S.b1, S.b2));
+  const ca = counts(A), cb = counts(Bp);
+  const delta = (x, unit, good) => { if (!isFinite(x) || x === 0) return '<span>0</span>'; const cls = (x > 0) === good ? 'up' : 'down'; return `<span class="${cls}">${x > 0 ? '▲ +' : '▼ −'}${Math.abs(x).toFixed(1)}${unit}</span>`; };
+  const rowsT = [
+    ['Posts', fmtInt(ca.n), fmtInt(cb.n), ca.n ? `<span>${cb.n >= ca.n ? '+' : '−'}${fmtInt(Math.abs(cb.n - ca.n))} (${fmtPts(pct(cb.n - ca.n, ca.n))}%)</span>` : '–'],
+    ['Positive', fmtPct(pct(ca.positive, ca.n)), fmtPct(pct(cb.positive, cb.n)), delta(pct(cb.positive, cb.n) - pct(ca.positive, ca.n), ' pts', true)],
+    ['Neutral', fmtPct(pct(ca.neutral, ca.n)), fmtPct(pct(cb.neutral, cb.n)), `<span>${fmtPts(pct(cb.neutral, cb.n) - pct(ca.neutral, ca.n))} pts</span>`],
+    ['Negative', fmtPct(pct(ca.negative, ca.n)), fmtPct(pct(cb.negative, cb.n)), delta(pct(cb.negative, cb.n) - pct(ca.negative, ca.n), ' pts', false)],
+    ['Net sentiment', ca.n ? fmtPts(ca.net) : '–', cb.n ? fmtPts(cb.net) : '–', ca.n && cb.n ? delta(cb.net - ca.net, ' pts', true) : '–'],
+  ];
+  $('cmpTable').innerHTML = `<table><thead><tr><th scope="col">Measure</th><th scope="col">A: ${fmtDate(S.a1)} to ${fmtDate(S.a2)}</th><th scope="col">B: ${fmtDate(S.b1)} to ${fmtDate(S.b2)}</th><th scope="col">Change, B vs A</th></tr></thead><tbody>` +
+    rowsT.map(r => `<tr><th scope="row" style="text-align:left">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('') + '</tbody></table>' +
+    ((ca.n < 30 || cb.n < 30) ? '<p class="hint">One of the periods has fewer than 30 posts, so differences may be noise.</p>' : '');
+  const col = C();
+  chart('cCmp', { type: 'bar', data: { labels: LABELS.map(l => LNAME[l]), datasets: [
+    { label: 'Period A', data: LABELS.map(l => +pct(ca[l], ca.n).toFixed(1)), backgroundColor: col.a, borderRadius: 4, borderColor: col.surface, borderWidth: 1 },
+    { label: 'Period B', data: LABELS.map(l => +pct(cb[l], cb.n).toFixed(1)), backgroundColor: col.b, borderRadius: 4, borderColor: col.surface, borderWidth: 1 }] },
+    options: { scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { callback: v => v + '%' } } }, plugins: { tooltip: { callbacks: { label: x => ` ${x.dataset.label}: ${x.raw}%` } } } } });
+  // keyword shifts: share of posts containing each term
+  const df = arr => { const m = new Map(); for (const p of arr) for (const id of p.ids) m.set(id, (m.get(id) || 0) + 1); return m; };
+  const da = df(A), db = df(Bp), ids = new Set([...da.keys(), ...db.keys()]);
+  const sh = [];
+  if (ca.n && cb.n) for (const id of ids) {
+    const x = da.get(id) || 0, y = db.get(id) || 0;
+    if (x + y < 6) continue;
+    sh.push({ t: B.b.vocab[id], d: pct(y, cb.n) - pct(x, ca.n), x, y });
+  }
+  const li = r => `<li><span class="t">${esc(r.t)}</span><span class="${r.d > 0 ? 'up' : 'down'}" title="A: ${r.x} posts, B: ${r.y} posts">${fmtPts(r.d)}</span></li>`;
+  const up = sh.filter(r => r.d > 0).sort((a, b) => b.d - a.d).slice(0, 8), dn = sh.filter(r => r.d < 0).sort((a, b) => a.d - b.d).slice(0, 8);
+  $('shUp').innerHTML = up.length ? up.map(li).join('') : '<li class="empty">None</li>';
+  $('shDown').innerHTML = dn.length ? dn.map(li).join('') : '<li class="empty">None</li>';
+}
+
+function rMethod() {
+  const n = F.length;
+  const m = {}; for (const a of LABELS) { m[a] = {}; for (const v of LABELS) m[a][v] = 0; }
+  let agree = 0; for (const p of F) { m[p.ailab][p.vlab]++; if (p.ailab === p.vlab) agree++; }
+  const po = n ? agree / n : 0;
+  let pe = 0; for (const l of LABELS) pe += (F.filter(p => p.ailab === l).length / (n || 1)) * (F.filter(p => p.vlab === l).length / (n || 1));
+  const kappa = n && pe < 1 ? (po - pe) / (1 - pe) : 0;
+  $('mAgree').textContent = n ? fmtPct(100 * po) : '–';
+  $('mKappa').textContent = n ? kappa.toFixed(2) : '–';
+  const maxCell = Math.max(1, ...LABELS.flatMap(a => LABELS.map(v => m[a][v])));
+  const shade = (v, diag) => `background:color-mix(in srgb, var(${diag ? '--pos' : '--neg'}) ${Math.round(8 + 50 * v / maxCell)}%, var(--surface))`;
+  $('cmTable').innerHTML = n ? `<table class="cm"><thead><tr><th scope="col">AI label ↓ / VADER →</th>${LABELS.map(l => `<th scope="col">${LNAME[l]}</th>`).join('')}</tr></thead><tbody>` +
+    LABELS.map(a => { const rt = LABELS.reduce((s, v) => s + m[a][v], 0); return `<tr><th scope="row">${LNAME[a]}</th>${LABELS.map(v => `<td style="${shade(m[a][v], a === v)}">${fmtInt(m[a][v])}<small>${fmtPct(pct(m[a][v], rt))}</small></td>`).join('')}</tr>`; }).join('') +
+    '</tbody></table><p class="hint">Diagonal (blue tint) = both methods agree. Red tint = disagreement.</p>' : emptyMsg;
+  const ca = counts(F, 'ailab'), cv = counts(F, 'vlab'), col = C();
+  chart('cShares', { type: 'bar', data: { labels: LABELS.map(l => LNAME[l]), datasets: [
+    { label: 'AI (Gemini)', data: LABELS.map(l => +pct(ca[l], n).toFixed(1)), backgroundColor: col.a, borderRadius: 4, borderColor: col.surface, borderWidth: 1 },
+    { label: 'VADER', data: LABELS.map(l => +pct(cv[l], n).toFixed(1)), backgroundColor: col.b, borderRadius: 4, borderColor: col.surface, borderWidth: 1 }] },
+    options: { scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { callback: v => v + '%' } } }, plugins: { tooltip: { callbacks: { label: x => ` ${x.dataset.label}: ${x.raw}%` } } } } });
+  const bands = [[0, .25], [.25, .5], [.5, .75], [.75, 1.0001]];
+  $('bandBars').innerHTML = bands.map(([lo, hi]) => {
+    const a = F.filter(p => p.conf >= lo && p.conf < hi), ag = a.filter(p => p.ailab === p.vlab).length, s = pct(ag, a.length);
+    return `<div class="brow" style="cursor:default"><span class="nm">${lo.toFixed(2)} to ${Math.min(hi, 1).toFixed(2)}</span><span><span class="kbar pos" style="display:block;width:${s}%"></span></span><span class="num">${a.length ? fmtPct(s) : '–'} <span style="color:var(--text-3)">of ${fmtInt(a.length)}</span></span></div>`;
+  }).join('');
+  const e = D.method;
+  $('methodText').innerHTML = e ? `<p style="margin:0 0 6px">The pipeline keeps VADER's label only where VADER is confident and sends other posts to Gemini (${esc(e.model)}). The confidence threshold is chosen on a stratified sample of ${e.sample_size} posts as the lowest value at which VADER agrees with Gemini on at least ${Math.round(100 * e.target_agreement)}% of posts.</p>
+    <p style="margin:0">On that sample VADER agreed with Gemini on ${Math.round(100 * e.vader_vs_gemini_agreement_all)}% of posts overall and at best ${Math.round(100 * e.best_vader_agreement_at_any_threshold)}% above any threshold, so ${e.chosen_threshold === null ? 'no threshold met the target and every post was labelled by Gemini' : 'the threshold is ' + e.chosen_threshold}. Gemini labelling cost about US$${(+e.cost_usd_per_1000_posts_gemini_only).toFixed(2)} per 1,000 posts. Both are model labels, not a human gold standard.</p>` : '';
+}
+
+function rAsk() {
+  const qa = B.b.qa || [];
+  $('askNote').textContent = qa.length ? `A live question box would need an API key in the browser, which a public static page cannot keep secret. Instead, ${D.ai_model} answered these questions in advance from a random sample of ${qa[0].posts} ${S.brand} posts (all dates). The answers do not change with the filters; quotes are copied from posts.`
+    : 'No precomputed answers are available for this brand.';
+  $('qa').innerHTML = qa.map((x, i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(x.q)}</summary><div class="ans"><p style="margin:0 0 6px">${esc(x.a)}</p>${x.evidence.map(q => `<blockquote>“${esc(q)}”</blockquote>`).join('')}</div></details>`).join('');
+}
+
+// ---------------------------------------------------------------- events
+let timer = null;
+const update = (fn, delay = 0) => { fn && fn(); S.page = fn && fn.keepPage ? S.page : S.page; clearTimeout(timer); timer = setTimeout(render, delay); };
+function setFilter(fn, delay = 0) { fn(); S.page = 0; clearTimeout(timer); timer = setTimeout(render, delay); }
+function setBrand(name) {
+  const tab = S.tab;
+  Object.assign(S, defaults(name)); S.tab = tab; B = prep(name);
+  renderFilters(); render();
+}
+function clearFilter(k) {
+  const d = defaults(S.brand);
+  const map = { date: ['from', 'to'], conf: ['cmin', 'cmax'], score: ['smin', 'smax'], q: ['q'], kw: ['kw'], topic: ['topic'], plat: ['plat'], src: ['src'], lab: ['lab'], asp: ['asp'], lsrc: ['lsrc'], noise: ['noise'] };
+  if (k === 'all') { for (const ks of Object.values(map)) for (const x of ks) S[x] = d[x]; }
+  else for (const x of map[k]) S[x] = d[x];
+  applyLabelSource(); renderFilters();
+  S.page = 0; render();
+}
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); }
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.brand) setBrand(t.dataset.brand);
+  else if (t.dataset.clear) clearFilter(t.dataset.clear);
+  else if (t.dataset.all) setFilter(() => { S[t.dataset.all] = null; });
+  else if (t.dataset.only) setFilter(() => { S[t.dataset.only] = [t.dataset.val]; });
+  else if (t.dataset.kw) setFilter(() => { const l = kwList(); const k = t.dataset.kw; S.kw = (l.includes(k) ? l.filter(x => x !== k) : l.concat(k)).join(', '); });
+  else if (t.dataset.topic !== undefined) setFilter(() => { const i = +t.dataset.topic; S.topic = S.topic === i ? -1 : i; });
+  else if (t.dataset.agg) { S.agg = t.dataset.agg; render(); }
+  else if (t.dataset.lsrc) { S.lsrc = t.dataset.lsrc; applyLabelSource(); renderFilters(); render(); }
+  else if (t.dataset.sort) { S.sort = t.dataset.sort === 'date' ? (S.sort === 'new' ? 'old' : 'new') : (S.sort === 'neg' ? 'pos' : 'neg'); S.page = 0; render(); }
+  else if (t.dataset.tab) { S.tab = t.dataset.tab; render(); }
+});
+$('tabs').addEventListener('keydown', e => {
+  const btns = [...document.querySelectorAll('#tabs button')], i = btns.findIndex(b => b.dataset.tab === S.tab);
+  let j = null;
+  if (e.key === 'ArrowRight') j = (i + 1) % btns.length; else if (e.key === 'ArrowLeft') j = (i - 1 + btns.length) % btns.length;
+  else if (e.key === 'Home') j = 0; else if (e.key === 'End') j = btns.length - 1;
+  if (j !== null) { e.preventDefault(); S.tab = btns[j].dataset.tab; render(); btns[j].focus(); }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.list) setFilter(() => {
+    const k = t.dataset.list;
+    S[k] = [...document.querySelectorAll(`input[data-list="${k}"]:checked`)].map(x => x.value);
+    if (S[k].length === document.querySelectorAll(`input[data-list="${k}"]`).length) S[k] = null;
+  });
+});
+const clampDate = v => v < B.min ? B.min : v > B.max ? B.max : v;
+$('fFrom').addEventListener('change', e => { if (e.target.value) setFilter(() => { S.from = clampDate(e.target.value); if (S.from > S.to) S.to = S.from; }); });
+$('fTo').addEventListener('change', e => { if (e.target.value) setFilter(() => { S.to = clampDate(e.target.value); if (S.to < S.from) S.from = S.to; }); });
+for (const id of ['a1', 'a2', 'b1', 'b2']) $(id).addEventListener('change', e => { if (e.target.value) { S[id] = clampDate(e.target.value); render(); } });
+for (const [id, k] of [['fCmin', 'cmin'], ['fCmax', 'cmax'], ['fSmin', 'smin'], ['fSmax', 'smax']])
+  $(id).addEventListener('input', e => setFilter(() => { S[k] = +e.target.value; }, 60));
+for (const id of ['fQ', 'xQ']) $(id).addEventListener('input', e => setFilter(() => { S.q = e.target.value; }, 150));
+$('fKw').addEventListener('input', e => setFilter(() => { S.kw = e.target.value; }, 250));
+$('kRange').addEventListener('input', e => { S.k = +e.target.value; S.topic = -1; S.page = 0; $('kOut').textContent = S.k; clearTimeout(timer); timer = setTimeout(render, 30); });
+$('sortSel').addEventListener('change', e => { S.sort = e.target.value; S.page = 0; render(); });
+$('focusSel').addEventListener('change', e => { S.focus = e.target.value; render(); });
+$('pgPrev').addEventListener('click', () => { S.page--; render(); });
+$('pgNext').addEventListener('click', () => { S.page++; render(); });
+$('csvBtn').addEventListener('click', downloadCSV);
+$('fNoise').addEventListener('change', e => setFilter(() => { S.noise = e.target.checked ? 1 : 0; }));
+$('resetAll').addEventListener('click', () => clearFilter('all'));
+$('filtersToggle').addEventListener('click', e => {
+  const open = $('filters').classList.toggle('open');
+  e.currentTarget.setAttribute('aria-expanded', open);
+});
+$('shareBtn').addEventListener('click', async () => {
+  writeHash();
+  try { await navigator.clipboard.writeText(location.href); toast('Link copied. It opens this exact view.'); }
+  catch { toast('Copy the address from the address bar: it holds this exact view.'); }
+});
+window.addEventListener('hashchange', () => {
+  const before = S.brand; readHash();
+  if (before !== S.brand) renderFilters();
+  render();
+});
+
+// theme
+function currentTheme() { return document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+function paintThemeBtn() { $('themeBtn').textContent = currentTheme() === 'dark' ? 'Light theme' : 'Dark theme'; }
+try { const t = localStorage.getItem('sld-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch { /* storage unavailable */ }
+$('themeBtn').addEventListener('click', () => {
+  const next = currentTheme() === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('sld-theme', next); } catch { /* storage unavailable */ }
+  paintThemeBtn(); render();
+});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { paintThemeBtn(); render(); });
+
+// ---------------------------------------------------------------- start
+readHash();
+paintThemeBtn();
+const total = BRANDS.reduce((s, b) => s + D.brands[b].posts.length, 0);
+if (PG.title) { $('pageTitle').textContent = PG.title; document.title = PG.title; }
+$('lede').textContent = PG.lede || '';
+$('footSource').textContent = PG.source_note || '';
+$('pageNav').innerHTML = (PG.links || []).map(l => `<a class="${l.primary ? 'btn primary' : 'btn'}" href="${esc(l.href)}"${l.external ? ' target="_blank" rel="noopener"' : ''}>${esc(l.text)}</a>`).join('');
+if (D.status) { const s = D.status, upd = s.updated_utc.replace('T', ' ').slice(0, 16); const pend = Object.values(s.brands).reduce((a, b) => a + b.pending, 0); $('liveStatus').textContent = `Updated ${fmtDate(upd.slice(0, 10))}, ${upd.slice(11)} UTC. Refreshed daily.` + (pend ? ` ${fmtInt(pend)} new post${pend === 1 ? ' is' : 's are'} waiting for an AI label and will appear after the next update.` : ''); }
+if (LIVE) { $('srcGroup').hidden = true; $('srcBars').closest('.card').hidden = true; }
+$('footData').textContent = `${fmtInt(total)} ${PG.posts_noun || 'public posts'} about ${BRANDS.join(', ')}. Sentiment and subject labels by ${D.ai_model}; VADER scores for comparison. Data built on ${fmtDate(D.generated)}.` +
+  (D.dates_estimated ? ' Post dates are estimated from Reddit post IDs and are accurate to about two weeks.' : '');
+$('footChars').textContent = D.text_chars;
+renderFilters();
+render();
+})();
+</script>
+</body>
+</html>

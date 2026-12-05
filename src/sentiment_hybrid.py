@@ -8,7 +8,7 @@ Steps (run all with `python -I src/sentiment_hybrid.py all`):
   evaluate  Compare VADER with Gemini on the sample, choose the VADER
             confidence threshold, and estimate coverage, agreement and cost.
   apply     Label every post below the threshold with Gemini and write the
-            final hybrid label into data/brands/<Brand>/posts.csv.
+            final hybrid label into data/archive/reddit/<Brand>/posts.csv.
 
 The Gemini key is read from the GEMINI_API_KEY environment variable or, on
 Windows, from the user-level environment. It is never printed or saved.
@@ -29,7 +29,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-BRANDS_DIR = ROOT / "data" / "brands"
+BRANDS_DIR = ROOT / "data" / "archive" / "reddit"
 OUT_DIR = ROOT / "data" / "sentiment"
 SAMPLE_PATH = OUT_DIR / "eval_sample.csv"
 CACHE_PATH = OUT_DIR / "gemini_labels.csv"
@@ -90,7 +90,7 @@ def get_api_key() -> str | None:
 def load_posts() -> pd.DataFrame:
     frames = [pd.read_csv(p, dtype={"id": str}) for p in sorted(BRANDS_DIR.glob("*/posts.csv"))]
     if not frames:
-        raise SystemExit("No data/brands/<Brand>/posts.csv files found. Run src/prepare_data.py first.")
+        raise SystemExit("No data/archive/reddit/<Brand>/posts.csv files found. Run src/prepare_data.py first.")
     df = pd.concat(frames, ignore_index=True)
     df["abs_compound"] = df["vader_compound"].abs()
     df["band"] = pd.cut(df["abs_compound"], BANDS, labels=BAND_NAMES, right=False).astype(str)

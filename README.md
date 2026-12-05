@@ -1,6 +1,6 @@
 # Social Listening Dashboard
 
-Sentiment, topics and trends in public Reddit discussion about three example brands: Spotify, Netflix and Nike.
+What people are saying about Spotify, Netflix and Apple Music on Bluesky and YouTube, collected and labelled by AI every day, for free.
 
 **Dashboard:** https://prans-code.github.io/spotify-social-listening-demo/
 
@@ -8,79 +8,57 @@ Sentiment, topics and trends in public Reddit discussion about three example bra
 
 ![Dashboard screenshot](docs/screenshot.png)
 
-The three brands are examples chosen because they attract a lot of public discussion. This project has no connection with them.
+The brands are examples chosen because they attract a lot of public discussion. This project has no connection with them.
 
-## What it shows
+## What it does
 
-For each brand, from 2,113 public Reddit posts dated February 2025 to February 2026. Every filter updates every view at once, in the browser.
+- **Collects** public Bluesky posts and YouTube comments about each brand once a day (GitHub Actions).
+- **Samples** up to 200 posts per brand per day at random, while counting every post collected.
+- **Labels** each sampled post with Gemini: is it an opinion at all, what is its sentiment, and what is it about.
+- **Publishes** a static dashboard on GitHub Pages: overview, trends, drivers, a post explorer, period comparison, AI summaries and answers.
+- **Adds companies on request:** the "Add a company" button opens a GitHub form; the AI proposes search terms, the owner approves them with `/approve`, and the company appears on the dashboard within about 10 minutes.
 
-**Filters:** brand, date range, platform, source (subreddit), sentiment, subject, VADER confidence, VADER sentiment score, free-text search and must-have keywords. The current view, including filters and the open tab, is kept in the page address, so a copied link reopens it exactly.
+Three pages:
 
-- **Overview:** number of posts, share positive, neutral and negative, net sentiment (positive share minus negative share, in percentage points), highlights, sentiment mix, sources and platforms by sentiment, and an AI summary with a choice of focus (overall, pricing and ads, product and content, reliability and service).
-- **Trends:** posts and net sentiment over time, by day, week or month.
-- **Drivers:** TF-IDF keywords in negative and positive posts (select one to filter by it), subjects by sentiment, and topic clusters with an adjustable number of topics (2 to 10), each with an AI-written name and summary and typical example posts.
-- **Explorer:** a searchable, sortable, paged table of posts (newest, oldest, most negative, most positive, most confident), with CSV download of every filtered post.
-- **Compare periods:** any two date ranges side by side: key figures with changes, sentiment mix and the terms whose share rose or fell most.
-- **VADER vs AI:** agreement, Cohen's kappa, confusion matrix, label shares and agreement by VADER confidence, all for the filtered posts.
-- **AI answers:** answers to six fixed questions per brand, with short quotes as evidence. A live question box would need an API key in the browser, which a public static page cannot keep secret, so these answers are generated in advance and labelled as such.
+| Page | What it shows |
+|---|---|
+| `docs/index.html` | Live dashboard: last 30 days of sampled Bluesky and YouTube posts |
+| `docs/archive.html` | Reddit archive: 2,113 posts about Spotify, Netflix and Nike, February 2025 to February 2026 (no longer updated) |
+| `docs/method.html` | About the method: collection, sampling, labelling, AI versus VADER, limits |
 
-AI text (summaries, answers, topic names) is generated in advance from samples of posts and does not change with the filters; the page says so wherever it appears.
+## Why the data comes from Bluesky and YouTube
 
-The page is a single static HTML file, `docs/index.html`, with the data embedded in it (about 1.6 MB), so it works opened straight from disk and on GitHub Pages without a server. Charts use Chart.js from a CDN; without an internet connection the figures, tables and lists still work. A Streamlit app (`app.py`) offers the same data with live AI questions when a Gemini API key is set.
-
-| Brand | Posts | Subreddits |
-|---|---|---|
-| Spotify | 1,244 | r/truespotify, r/music, r/spotify, r/audiophile, r/headphones, r/technology |
-| Netflix | 585 | r/netflix, r/movies, r/television, r/cordcutters |
-| Nike | 284 | r/sneakers, r/running, r/streetwear |
+The first version collected Reddit posts through Reddit's logged-out search. In 2026 Reddit started refusing those requests (HTTP 403, confirmed for this project on 5 December 2026), and its official API now needs approval. The Reddit data is kept as an archive. Bluesky's public search needs no login, and YouTube comments come through Google's official, free YouTube Data API.
 
 ## How sentiment works
 
-Each post gets one label: positive, neutral or negative. The pipeline is a hybrid of two methods:
+Each sampled post is sent to Gemini (`gemini-3.5-flash-lite`, free tier), 20 posts per request, which returns strict JSON:
 
-1. **VADER**, a fast rule-based scorer, gives every post a compound score from -1 to +1.
-2. **Gemini** (`gemini-3.5-flash-lite`) labels a post with sentiment and its main subject, returning strict JSON.
+- `is_opinion`: false for adverts, deals, automatic "now playing" song shares, bots, headlines with no comment and unrelated uses of the brand name. On the first live run about 42% of sampled posts were not opinions. They are hidden on the dashboard by default and can be included with one tick.
+- `sentiment`: positive, neutral or negative.
+- `aspect`: pricing, ads, product quality, features, content, reliability, customer service, community or other.
 
-The rule is: keep VADER's label where VADER is confident (|compound| at or above a threshold), otherwise use Gemini. The threshold is chosen on an evaluation sample as the lowest value at which VADER agrees with Gemini on at least 85% of posts.
+**AI versus VADER.** VADER is a free rule-based scorer. On the live opinion posts it gives the same label as the AI only about half the time (Cohen's kappa about 0.26). On the archived Reddit posts it agreed on 37%, and it called 72% of posts positive against the AI's 26%, because it counts words such as "love" or "best" even in complaints and questions. A planned hybrid (VADER where confident, AI elsewhere) was dropped because VADER never reached the 85% agreement target at any confidence level. The dashboard's **Sentiment labels from** switch redraws every chart with VADER's labels so the difference is visible. Details and current figures are on the method page.
 
-**Evaluation sample.** 200 posts, stratified by brand and by VADER confidence band (four bands of |compound|), with weights so that results represent the full dataset.
+**These labels are model-generated, not a human gold standard.** A spot check of 20 archived posts judged the AI label reasonable for 18 and VADER's for 10. A human-labelled sample would be needed to report true accuracy.
 
-**Results on this data:**
-
-| Measure | Result |
-|---|---|
-| VADER agrees with Gemini (all posts, weighted) | 37% |
-| Best VADER agreement above any threshold (0.05 to 0.95) | 44% (target 85%) |
-| Threshold chosen | none: no threshold reached the target |
-| Posts labelled by VADER / by Gemini | 0% / 100% |
-| Share labelled positive: VADER / Gemini | 72% / 26% |
-| Share labelled neutral: VADER / Gemini | 11% / 47% |
-| Estimated Gemini cost per 1,000 posts | about US$0.14 |
-
-Cost is measured from the token counts of the actual requests, at the `gemini-3.5-flash-lite` paid-tier list price of US$0.30 per million input tokens and US$2.50 per million output tokens (Google AI pricing page, checked 1 December 2026). Labelling all 2,113 posts cost about US$0.30. Full results, including agreement by confidence band and by brand and the confusion matrix, are in `data/sentiment/evaluation.json`.
-
-In practice, VADER reads long Reddit posts as positive far more often than they are: it counts words such as "love", "best" and "thanks" even when the post is a question, a complaint or a neutral description. Its confidence does not help, because its strongest scores are no more reliable than its weakest. So on this dataset the hybrid rule sends every post to Gemini, and VADER is kept as the fallback when no API key is available. The code still applies the rule, so on other data where VADER is reliable above some threshold, it will keep those labels.
-
-**These labels are model-generated, not a human gold standard.** The evaluation compares two models with each other. A spot check, reading 20 random posts from the sample, judged the Gemini label reasonable for 18 and the VADER label for 10. A human-labelled sample would be needed to report true accuracy.
-
-Gemini labels are cached in `data/sentiment/gemini_labels.csv` and AI summaries, answers and topic names in `data/sentiment/ai_cache.json`; requests are rate-limited (about 15 a minute, 20 posts per request) and retried with back-off on quota errors.
+**Cost: nothing.** With three brands the daily run uses roughly 70 Gemini requests (about 30 for labels, the rest for summaries and topic names) and under 1,000 of YouTube's 10,000 free daily quota units. If Gemini's free daily limit is reached, the remaining posts stay "pending" and are labelled the next day. At paid prices, labelling measured about US$0.14 per 1,000 posts.
 
 ## Data and ethics
 
-- **Public posts only.** Posts were collected through Reddit's public search (`search.json`), using brand search terms in relevant subreddits. Searches were limited to the past year and returned the newest results, so the volume of recent months is higher by construction; the posts-per-month chart describes the sample, not total discussion.
-- **No usernames stored.** Author names are never collected. Usernames, @handles and e-mail addresses that appear inside post text are replaced with `[user]` or `[email]`. Post IDs are kept so the data can be checked and refreshed; links and author fields are not stored.
-- **Short text only.** The dashboard holds no post IDs, usernames or links, and each post's text is cut to its first 600 characters.
-- **Dates are estimated.** The stored snapshot has no original timestamps. Reddit post IDs are sequential base-36 numbers, so each post's date is estimated by interpolating its ID between reference posts with known dates (see `src/prepare_data.py`). This is accurate to about two weeks, which is why trends are shown by month. A fresh scrape records exact timestamps.
-- **Platform terms.** Reddit and YouTube restrict automated collection and reuse of their content. Check their current terms (Reddit's Developer and Data API terms, YouTube's Terms of Service) before collecting data, and use the official APIs for anything beyond small personal research. The YouTube comment scraper is included for completeness; the stored snapshot contains Reddit posts only.
+- **Public posts only.** No usernames, handles, display names or author IDs are stored. Post IDs are one-way hashes. Handles, usernames and e-mail addresses inside post text are replaced with `[user]` or `[email]`.
+- **Short text only.** The dashboard holds no IDs, usernames or links, and each post's text is cut to its first 600 characters.
+- **Free-tier AI.** Under Google's free tier, the text sent to Gemini (public posts, already masked) may be used by Google to improve its products.
+- **Platform terms.** Check Bluesky's and YouTube's current terms before reusing this code to collect data, and keep collection small and polite.
 
 ## Limitations
 
-- About 2,100 posts across three brands is a small sample, and early months contain few posts.
-- Sentiment is the overall tone of a post, not necessarily its view of the brand. A post praising a film on Netflix counts as positive.
-- Subreddit choice shapes the results: r/sneakers and r/music are enthusiast communities, r/cordcutters is cost-focused.
+- Bluesky and YouTube users are not a representative sample of any brand's customers.
+- 200 posts per brand per day gives daily sentiment shares within about 7 percentage points; weekly views are steadier.
+- Search terms decide what is collected. The AI's opinion flag removes most unrelated posts, not all.
+- Sentiment is the overall tone of a post, not necessarily its view of the brand.
 - Topics come from k-means on TF-IDF features; they group posts by shared words and need human interpretation.
-- AI summaries (150 posts per focus), answers (200 posts per brand) and topic names (8 typical posts per topic) are written from samples and can miss or overstate themes.
-- Trends by day or week are approximate, because post dates are estimated to about two weeks.
+- AI summaries, answers and topic names are written from samples and can miss or overstate themes.
 
 ## Run locally
 
@@ -93,30 +71,49 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-AI features in the app need a Gemini API key in the `GEMINI_API_KEY` environment variable, or in `.streamlit/secrets.toml` as `GEMINI_API_KEY = "..."` (this file is git-ignored). Everything else works without a key.
-
 To view the static dashboard, open `docs/index.html` in a browser. No server is needed.
 
-### Rebuild the data
+### API keys
+
+The daily pipeline needs two free keys, set as environment variables (on Windows, user environment variables also work):
+
+- `GEMINI_API_KEY`: from Google AI Studio. Use a project without billing to stay on the free tier.
+- `YOUTUBE_API_KEY`: from Google Cloud Console, with the YouTube Data API v3 enabled.
+
+On GitHub, add both as repository secrets (Settings, Secrets and variables, Actions). The Streamlit app's AI questions also read `GEMINI_API_KEY`, or `.streamlit/secrets.toml` (git-ignored).
+
+### Run the daily update by hand
 
 ```bash
-pip install -r requirements-scrape.txt
-python -I scripts/hard_scrape_reddit_json.py --brand Spotify --subreddits "spotify,truespotify,music" --queries "spotify,spotify app,spotify ads"
-python -I src/prepare_data.py                 # data/raw -> data/brands, masks usernames, scores with VADER
-python -I src/sentiment_hybrid.py all         # evaluation sample, Gemini labels, threshold, final labels
-python -I src/export_dashboard.py             # embeds the data in docs/index.html (--no-ai: cached AI text only)
+pip install -r requirements-pipeline.txt
+python -I scripts/collect_bluesky.py          # last 2 days of Bluesky posts -> data/raw/live/
+python -I scripts/collect_youtube.py          # recent YouTube comments -> data/raw/live/
+python -I src/live_update.py                  # count, sample, label -> data/live/
+python -I src/export_dashboard.py             # live page -> docs/index.html
+python -I src/build_method_page.py            # -> docs/method.html
 ```
+
+`python -I src/export_dashboard.py --mode archive` rebuilds the Reddit archive page.
 
 ### Project layout
 
 ```
-app.py                          Streamlit app
-data/brands/<Brand>/posts.csv   one row per post: text, estimated date, VADER score, final label, subject
-data/sentiment/                 evaluation sample, Gemini label cache, token usage, evaluation results, AI text cache
-docs/                           static dashboard (GitHub Pages), data embedded
-scripts/                        Reddit and YouTube collectors
-src/                            data preparation, hybrid sentiment, dashboard export
+config/brands.json                  brands and their search terms (the Add a company flow edits this)
+scripts/collect_bluesky.py          Bluesky public search, walks back by date
+scripts/collect_youtube.py          YouTube Data API v3 comments
+src/live_update.py                  daily count, sample and Gemini labelling
+src/export_dashboard.py             builds docs/index.html or docs/archive.html from src/dashboard_template.html
+src/build_method_page.py            builds docs/method.html
+src/brand_requests.py               AI proposal and approval for new companies
+data/live/                          sampled, labelled live posts, daily counts, label cache, status
+data/archive/reddit/                the Reddit archive (2025 to 2026)
+data/sentiment/                     Reddit evaluation sample and results, AI text cache
+.github/workflows/daily-update.yml  daily run
+.github/workflows/add-company.yml   Add a company: propose, then apply on /approve
+app.py                              Streamlit app
 ```
+
+The older Reddit scripts (`scripts/hard_scrape_*.py`, `src/prepare_data.py`, `src/sentiment_hybrid.py`) built the archive and are kept for reference.
 
 ## Licence
 
