@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-06T09:24:52Z",
-  "labelled_this_run": 857,
+  "updated_utc": "2026-12-06T09:52:36Z",
+  "labelled_this_run": 95,
   "labelling_note": "stopped early: free daily quota reached; the rest wait for the next run",
   "brands": {
     "Spotify": {
@@ -17,9 +17,15 @@
     },
     "Apple Music": {
       "sampled": 6600,
-      "pending": 60,
-      "opinions": 1310,
+      "pending": 0,
+      "opinions": 1333,
       "collected": 26334
+    },
+    "Duolingo": {
+      "sampled": 714,
+      "pending": 679,
+      "opinions": 21,
+      "collected": 714
     }
   }
 }

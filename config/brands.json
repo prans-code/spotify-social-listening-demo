@@ -33,6 +33,17 @@
         "apple music vs spotify"
       ],
       "exclude_terms": []
+    },
+    {
+      "name": "Duolingo",
+      "bluesky_queries": [
+        "duolingo"
+      ],
+      "youtube_queries": [
+        "duolingo review",
+        "duolingo app"
+      ],
+      "exclude_terms": []
     }
   ]
 }
