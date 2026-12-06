@@ -212,8 +212,8 @@ class Gemini:
         if key in self.cache:
             return self.cache[key]
         if self.client is None:
-            return None
-        cfg = self.types.GenerateContentConfig(
+            return self.fallback(key)
+        cfg =self.types.GenerateContentConfig(
             response_mime_type="application/json", response_schema=schema, temperature=0.2,
             thinking_config=self.types.ThinkingConfig(thinking_level="low"),
         )
@@ -244,12 +244,29 @@ class Gemini:
                 print(f"  Gemini error ({type(e).__name__}): skipping this AI text")
                 break
         if data is None:
+            old = self.fallback(key)
+            if old is not None:
+                return old
             print(f"  no AI text for {key.split('|')[1:3]}")
             return None
         self.calls += 1
         self.cache[key] = data
         self.save()
         return data
+
+    def fallback(self, key: str):
+        """When no fresh AI text can be made (daily limit reached), keep the newest earlier
+        summary or answer set for the same topic instead of showing nothing. The key's last
+        part fingerprints the post sample, which changes whenever new posts arrive.
+        Topic names are not reused: they describe one particular clustering."""
+        if key[len(self.prefix):].split("|")[0] not in ("summary", "qa"):
+            return None
+        stem = key.rsplit("|", 1)[0] + "|"
+        older = [k for k in self.cache if k.startswith(stem)]
+        if not older:
+            return None
+        self.used.add(older[-1])      # keep it through pruning until fresh text replaces it
+        return self.cache[older[-1]]
 
     def save(self, prune: bool = False) -> None:
         if prune and self.prefix:
