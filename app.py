@@ -19,7 +19,7 @@ from google import genai
 # ---------------------------
 # Streamlit config (MUST be first Streamlit call)
 # ---------------------------
-st.set_page_config(page_title="Social Listening Dashboard", layout="wide")
+st.set_page_config(page_title="Archived: Social Listening Dashboard", layout="wide")
 
 # Hide Streamlit pages nav (if any)
 st.markdown(
@@ -345,8 +345,29 @@ def apply_keyword_filter(df: pd.DataFrame, keywords: list[str]) -> pd.DataFrame:
 # ---------------------------
 # UI header
 # ---------------------------
-st.title("Social Listening Dashboard")
-st.caption("Public Reddit discussion about example brands: sentiment, trends, drivers, topics and AI summaries.")
+MONITOR_URL = "https://prans-code.github.io/spotify-social-listening-demo/"
+st.markdown(
+    f"""
+<div style="border:3px solid #d97706;background:#fef3c7;color:#111;border-radius:10px;
+            padding:18px 22px;margin-bottom:18px">
+  <div style="font-size:1.35rem;font-weight:800;margin-bottom:6px">
+    Archive: this is an earlier version, no longer updated
+  </div>
+  <div style="font-size:1rem;margin-bottom:12px">
+    This app was the first version of the project. The current, daily-updated
+    <b>Public Sentiment Monitor</b> lives on its own site.
+  </div>
+  <a href="{MONITOR_URL}" target="_blank" rel="noopener"
+     style="display:inline-block;background:#111;color:#fff;text-decoration:none;
+            font-weight:700;font-size:1.1rem;padding:10px 18px;border-radius:8px">
+    Go to the Public Sentiment Monitor &rarr;
+  </a>
+</div>
+""",
+    unsafe_allow_html=True,
+)
+st.title("Social Listening Dashboard (archived)")
+st.caption("Earlier version of the project, kept for reference. Sentiment, trends, drivers, topics and AI summaries.")
 
 
 # ---------------------------
