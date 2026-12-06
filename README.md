@@ -19,7 +19,7 @@ The brands are examples chosen because they attract a lot of public discussion. 
 - **Labels** each sampled post with Gemini: is it an opinion at all, its sentiment, emotion, stance (for or against the topic), any plan to act (cancel, switch, buy, recommend, and which competitor), sarcasm, and a sentiment for each subject it mentions.
 - **Finds events:** flags days when the number of Bluesky posts, or the share of negative or positive opinions, jumps far above the previous 14 days; Gemini explains each one from that day's posts and matches it to news headlines from GDELT (with the Guardian as a backup).
 - **Publishes** a static dashboard on GitHub Pages: overview, trends, drivers, a post explorer, period comparison, AI summaries and answers.
-- **Adds companies on request:** the "Suggest a company" button opens a GitHub form that anyone signed in to GitHub can fill in. The AI proposes search terms (up to 5 requests a day, to protect the free AI quota), the owner approves them with `/approve`, and the company appears on the dashboard within about 10 minutes. Only the owner's `/approve` changes anything.
+- **Adds topics on request:** the "+ Suggest a topic" button opens a GitHub form; the owner approves with `/approve`. See [Adding a topic](#adding-a-topic).
 
 Four pages:
 
@@ -29,6 +29,18 @@ Four pages:
 | `docs/technical.html` | Technical view: every labelled post with filters, explorer, topics, drivers, period comparison, AI versus VADER |
 | `docs/archive.html` | Reddit archive: 2,113 posts about Spotify, Netflix and Nike, February 2025 to February 2026 (no longer updated) |
 | `docs/method.html` | About the method: collection, sampling, labelling, AI versus VADER, limits |
+
+## Adding a topic
+
+1. **Suggest.** Anyone signed in to GitHub clicks **+ Suggest a topic** on the main page and fills in the form (name, optional notes). This opens an issue.
+2. **The AI proposes search terms.** A GitHub Action asks Gemini for Bluesky and YouTube search terms plus words to exclude, tests them on the last 24 hours of Bluesky, and replies on the issue with the terms (as a JSON block), the number of posts found and a few example posts. Fewer than about 50 posts a day means the topic's pages will be thin. At most 5 suggestions a day get a proposal, to protect the free AI quota; later ones are closed with a note asking to try again tomorrow.
+3. **The owner decides.** Only the repository owner's comment counts:
+   - `/approve` adds the topic with the proposed terms.
+   - To change the terms, copy the JSON block into a new comment, edit it (for example add referral links to `exclude_terms`), and include `/approve` in that comment.
+   - Closing the issue cancels the request.
+4. **The topic goes live.** The Action adds it to `config/brands.json`, collects the last 3 days of Bluesky posts and 7 days of YouTube comments, labels a sample, rebuilds the pages and closes the issue. It waits if the daily update is running (the two never run at once). The topic usually appears within 10 to 30 minutes, but if the free Gemini quota for the day is used up its posts show as "not labelled yet" until the next daily run. From then on the daily update collects it like every other topic, so its history builds up day by day. If adding fails, the Action says so on the issue and you can comment `/approve` again.
+
+Every topic shares one free Gemini quota, so about 15 to 20 topics is the practical limit.
 
 ## Why the data comes from Bluesky and YouTube
 
