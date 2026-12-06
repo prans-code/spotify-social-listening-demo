@@ -60,4 +60,5 @@ jobs:
           git add data/live data/sentiment/ai_cache.json docs
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Daily data update $(date -u +%Y-%m-%d)"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 15; done   # pick up anything pushed meanwhile; this run's data wins clashes
+          test "$(git rev-parse HEAD)" = "$(git rev-parse @{u})"   # fail loudly if all three tries failed
