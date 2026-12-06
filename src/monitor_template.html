@@ -298,7 +298,7 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
     <div class="card"><div id="calSum" class="calsum"></div><div class="months" id="cal"></div>
       <div class="ramp" aria-hidden="true">More negative <i style="background:var(--neg)"></i><i style="background:color-mix(in srgb,var(--neg) 45%,var(--mid))"></i><i style="background:var(--mid)"></i><i style="background:color-mix(in srgb,var(--pos) 45%,var(--mid))"></i><i style="background:var(--pos)"></i> More positive
         <span class="rk"><i style="background:var(--mid);box-shadow:0 0 0 2px var(--lime),0 0 0 3.5px var(--ink)"></i> Event day</span>
-        <span class="rk"><i style="background:repeating-linear-gradient(135deg,var(--mid) 0 3px,transparent 3px 6px);outline:1px solid var(--line)"></i> Not labelled yet</span></div>
+        <span class="rk" id="waitKey"><i style="background:repeating-linear-gradient(135deg,var(--mid) 0 3px,transparent 3px 6px);outline:1px solid var(--line)"></i> Not labelled yet</span></div>
       <p class="small muted" style="margin:8px 0 0">The number in each day is its net mood: the share of positive opinions minus the share of negative ones. Tap an event day to read what happened.</p></div>
   </section>
 
@@ -503,6 +503,7 @@ function calendar(rows, events) {
     html += `<div class="month"><h3>${FULLM[mo - 1]} ${y}${evN ? `<small>${evN} event day${evN > 1 ? 's' : ''}</small>` : ''}</h3><div class="mgrid">${cells}</div></div>`;
   }
   $('cal').innerHTML = html;
+  $('waitKey').hidden = !$('cal').querySelector('.wait');   // only explain the striped days when there are some
 }
 
 // ---------------------------------------------------------------- sections
@@ -615,7 +616,7 @@ function eventList(events) {
     const [y, mo, d] = e.date.split('-');
     return `<article class="card event" id="ev-${e.date}"><div class="when">${+d} ${MONTHS[+mo - 1]}<small>${y}</small></div><div>
       <div class="badges">${e.signals.map(s => `<span class="badge">${esc(sig(s))}</span>`).join('')}${x ? `<span class="badge soft">AI confidence: ${esc(x.confidence)}</span>` : ''}</div>
-      <h3>${x ? esc(x.headline) : 'Explanation coming soon'}</h3>${x ? '' : '<p class="small muted" style="margin:0">The AI explanation will be added on a later daily run (the free daily AI allowance ran out). Until then, the headlines below have not been checked for relevance.</p>'}
+      <h3>${x ? esc(x.headline.replace(/\.\s*$/, '')) : 'Explanation coming soon'}</h3>${x ? '' : '<p class="small muted" style="margin:0">The AI explanation will be added on a later daily run (the free daily AI allowance ran out). Until then, the headlines below have not been checked for relevance.</p>'}
       ${x ? `<p style="margin:0 0 6px">${esc(x.summary)}</p><p class="small muted" style="margin:0">Likely trigger: <b style="color:var(--ink)">${esc(x.trigger)}</b></p>` : ''}
       ${match.length ? `<div class="news">${match.map(newsCard).join('')}</div>` : (x && e.news_source && e.news_source !== 'news search failed' ? '<p class="small muted">No matching news headline found.</p>' : '')}
       ${other.length ? `<details class="more"><summary>Other headlines from those days (${other.length})</summary><div class="news">${other.slice(0, 6).map(newsCard).join('')}</div></details>` : ''}
