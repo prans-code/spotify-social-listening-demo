@@ -6,11 +6,11 @@ What people feel about any topic on Bluesky and YouTube, how it changes, and whi
 
 **Main page:** https://prans-code.github.io/spotify-social-listening-demo/ · **Technical view:** https://prans-code.github.io/spotify-social-listening-demo/technical.html
 
-**Streamlit app (with live AI questions):** https://spotify-social-listening-demo-n7nv2yqjzfxfc92cnqtk4n.streamlit.app
-
 ![Dashboard screenshot](docs/screenshot.png)
 
 The brands are examples chosen because they attract a lot of public discussion. This project has no connection with them.
+
+> **Archive only:** an earlier version of this project, a Streamlit app, is still online at https://spotify-social-listening-demo-n7nv2yqjzfxfc92cnqtk4n.streamlit.app. It is no longer updated. Use the main page above for current data.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Requires Python 3.11 or later.
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run app.py                         # the archived earlier version
 ```
 
 To view the static dashboard, open `docs/index.html` in a browser. No server is needed.
@@ -97,7 +97,7 @@ The daily pipeline needs two free keys, set as environment variables (on Windows
 - `YOUTUBE_API_KEY`: from Google Cloud Console, with the YouTube Data API v3 enabled.
 - `GUARDIAN_API_KEY` (optional): a free non-commercial developer key from the Guardian's Open Platform, used only when GDELT returns no news.
 
-On GitHub, add both as repository secrets (Settings, Secrets and variables, Actions). The Streamlit app's AI questions also read `GEMINI_API_KEY`, or `.streamlit/secrets.toml` (git-ignored).
+On GitHub, add both as repository secrets (Settings, Secrets and variables, Actions). The archived Streamlit app's AI questions also read `GEMINI_API_KEY`, or `.streamlit/secrets.toml` (git-ignored).
 
 ### Run the daily update by hand
 
@@ -131,7 +131,7 @@ data/archive/reddit/                the Reddit archive (2025 to 2026)
 data/sentiment/                     Reddit evaluation sample and results, AI text cache
 .github/workflows/daily-update.yml  daily run
 .github/workflows/add-company.yml   Add a company: propose, then apply on /approve
-app.py                              Streamlit app
+app.py                              Streamlit app (archived earlier version, not updated)
 ```
 
 The older Reddit scripts (`scripts/hard_scrape_*.py`, `src/prepare_data.py`, `src/sentiment_hybrid.py`) built the archive and are kept for reference.
