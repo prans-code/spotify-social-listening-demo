@@ -1,4 +1,382 @@
 {
+ "live|summary|Spotify|overall|v1|d2762d8b54": {
+  "headline": "Users shared mixed views on Spotify covering music discovery, audiobooks, and ongoing platform frustrations.",
+  "points": [
+   "Users appreciate the app's diverse library, audiobooks, and discovery features like Wrapped.",
+   "Many express frustration over poor artist payouts and rising advertisements.",
+   "Concerns are raised regarding AI-generated music and aggressive podcast pushing.",
+   "Several users consider switching to alternatives like Tidal or Apple Music."
+  ],
+  "praise": [
+   "Great playlist discovery",
+   "Helpful audiobooks feature",
+   "Enjoyable Wrapped stats"
+  ],
+  "complaints": [
+   "Low artist payouts",
+   "Too many ads",
+   "Annoying AI features"
+  ]
+ },
+ "live|summary|Spotify|pricing|v1|8f7b1dfc37": {
+  "headline": "Users express frustration over Spotify pricing, low artist payouts, and frequent ads on the free tier.",
+  "points": [
+   "Many listeners complain about the high frequency and poor quality of advertisements on the free Spotify tier.",
+   "Users frequently highlight that artist payouts per stream are extremely low compared to alternative streaming services.",
+   "Some customers choose to cancel their subscriptions due to rising costs or a perceived lack of value.",
+   "A number of users prefer alternative platforms like Tidal, Qobuz, or Bandcamp for better artist support."
+  ],
+  "praise": [
+   "Skip podcast ads",
+   "No ads with premium",
+   "Simple family sharing"
+  ],
+  "complaints": [
+   "Too many ads",
+   "Low artist pay",
+   "Audiobook hour limits"
+  ]
+ },
+ "live|summary|Spotify|product|v1|39eb7acf30": {
+  "headline": "Users discuss Spotify features, audio quality, discovery tools, and annual Wrapped summaries.",
+  "points": [
+   "The Home feed update introduces cleaner tile management and easier content hiding options.",
+   "Discovery and radio features continue to receive praise compared to competitors.",
+   "Wrapped statistics frequently spark conversation, humor, and occasional complaints.",
+   "Users note missing tracks and complicated distribution processes for artists."
+  ],
+  "praise": [
+   "Great discovery tools",
+   "Tidier Home feed",
+   "Strong audio quality"
+  ],
+  "complaints": [
+   "Missing music catalogues",
+   "Inaccurate recommendation timing",
+   "Complicated artist uploads"
+  ]
+ },
+ "live|summary|Spotify|reliability|v1|a4c3cdd099": {
+  "headline": "Users report ongoing reliability issues with Spotify, including app crashes, playback bugs, and missing content.",
+  "points": [
+   "Multiple users experienced service outages, connection failures, and slow user interface loading times.",
+   "Playback problems involve randomized looping, unrequested pausing, and disappearing downloaded albums or playlists.",
+   "Podcast availability issues and missing episodes frustrated both listeners and creators.",
+   "Wrapped statistics errors and incorrect metadata caused widespread user confusion."
+  ],
+  "praise": [
+   "Works well via certain third-party clients",
+   "Reliable alternative to buggy competitors",
+   "Appreciated for wide music selection"
+  ],
+  "complaints": [
+   "App logs out and crashes",
+   "Downloads randomly disappear offline",
+   "Playlists lose saved songs"
+  ]
+ },
+ "live|qa|Spotify|all|v1|9c672e39aa": [
+  {
+   "answer": "The most common complaints involve poor artist pay, the inclusion and promotion of artificial intelligence music or features, political donations and controversies, and annoying advertisements.",
+   "evidence": [
+    "Worst payments for artists",
+    "Allows and encourages AI music",
+    "Spotify donated to Trump"
+   ]
+  },
+  {
+   "answer": "People most frequently praise Spotify Wrapped features, the lyrics display, music discovery, and the autoplay or home feed improvements.",
+   "evidence": [
+    "I like the Wrapped thingys",
+    "taking full advantage of the lyrics feature",
+    "Home feed is finally getting tidier"
+   ]
+  },
+  {
+   "answer": "Opinions on price and value vary, with some users paying for premium or considering subscriptions worth continuing, while others lack a music budget or use free tiers.",
+   "evidence": [
+    "subscription/service worth continuing or cancelling",
+    "I don't have a music budget",
+    "i don't pay for it"
+   ]
+  },
+  {
+   "answer": "Technical and reliability problems include sudden service outages, music pausing when opening other applications, and disappearing songs or missing albums.",
+   "evidence": [
+    "Public outage reports for Spotify are far above normal",
+    "Spotify PAUSE MY MUSIC EVERY DAMN TIME I OPEN INSTAGRAM",
+    "Not? On there anymore"
+   ]
+  },
+  {
+   "answer": "Users mention Tidal, Apple Music, YouTube, Qobuz, Bandcamp, and physical media as alternatives. Some find competitor apps or sound quality to be better.",
+   "evidence": [
+    "Switched from Spotify to Tidal",
+    "Apple Music is superior",
+    "BUY PHYSICAL MEDIA"
+   ]
+  },
+  {
+   "answer": "The brand team should examine recurring issues regarding artificial intelligence content, artist compensation, user interface navigation, and recurring technical glitches.",
+   "evidence": [
+    "Generative AI has NO fucking place in music",
+    "Worst payments for artists",
+    "UI is nightmarish to navigate"
+   ]
+  }
+ ],
+ "live|summary|Netflix|overall|v1|65a1d216f3": {
+  "headline": "Public reactions to Netflix cover a mix of praise for original content and complaints about pricing and technical issues.",
+  "points": [
+   "Viewers express varied opinions about new releases such as Pride and Prejudice and various documentary series.",
+   "Several users report technical problems regarding casting, streaming, and login authentication.",
+   "Concerns are raised regarding subscription costs, pricing structures, and content availability over time.",
+   "Positive feedback highlights specific shows, anime adaptations, and high production standards in certain titles."
+  ],
+  "praise": [
+   "Great original content",
+   "Strong production quality",
+   "Enjoyable variety of shows"
+  ],
+  "complaints": [
+   "Rising subscription costs",
+   "Technical streaming issues",
+   "Content removal frustration"
+  ]
+ },
+ "live|summary|Netflix|pricing|v1|c02dd2431c": {
+  "headline": "Users express frustration over rising Netflix subscription costs, ad loads, and proposed broadcasting fees.",
+  "points": [
+   "Customers report frustration with frequent price increases and high monthly costs.",
+   "Unskippable ads and long commercial breaks during streaming and live events ruin the viewing experience.",
+   "Proposed government and broadcasting license fees tied to streaming services have sparked widespread backlash.",
+   "Many subscribers choose to cancel memberships or use alternative methods due to poor value."
+  ],
+  "praise": [
+   "Background viewing convenience",
+   "Bundle add-on options",
+   "Affordable regional pricing"
+  ],
+  "complaints": [
+   "Excessive unskippable ads",
+   "Continual price hikes",
+   "Forced broadcasting taxes"
+  ]
+ },
+ "live|summary|Netflix|product|v1|599498a1a7": {
+  "headline": "Public reactions to Netflix highlight a mix of praised original content and ongoing frustrations with streaming availability.",
+  "points": [
+   "Viewers praised the animation, music, and clever dialogue of the new title Bass X Machina.",
+   "The Body emerged as a breakout hit, drawing comparisons to a demonic Gossip Girl and earning an early season renewal.",
+   "Several users expressed frustration over regional content restrictions and shows moving to rival streaming platforms.",
+   "Subscribers debated the value of Netflix expanding into live events, sports, and documentary formats."
+  ],
+  "praise": [
+   "Amazing animation",
+   "Engaging storyline",
+   "Strong cast chemistry"
+  ],
+  "complaints": [
+   "Frustrating content removals",
+   "Poor dialogue quality",
+   "Confusing UI decisions"
+  ]
+ },
+ "live|summary|Netflix|reliability|v1|168078f06b": {
+  "headline": "Recent public feedback highlights recurring issues with Netflix streaming reliability, audio quality, and live event broadcasts.",
+  "points": [
+   "Users frequently report technical issues including app crashes, loading errors, and unexpected downtime during major streaming events.",
+   "Audio quality is a common concern, with mentions of intermittent sound, audio sync problems, and excessive crackling sounds.",
+   "Video compression and picture quality during live streams receive notable criticism for poor resolution and blocky visuals.",
+   "Account security and access issues, such as unexpected device lockouts and unauthorised profile creation, frustrate long-term subscribers."
+  ],
+  "praise": [
+   "App works normally",
+   "Occasionally finds good content",
+   "Service remains operational"
+  ],
+  "complaints": [
+   "Poor streaming quality",
+   "Audio sync issues",
+   "Unexpected service outages"
+  ]
+ },
+ "live|qa|Netflix|all|v1|c4c7686c82": [
+  {
+   "answer": "The most common complaints focus on show cancellations, content being removed, low production quality or poor acting in some originals, and frustrating release schedules like dropping whole series at once or splitting them up.",
+   "evidence": [
+    "canceling shows",
+    "Netflix really does love removing the cozy stuff",
+    "Some of the American acting is laughable"
+   ]
+  },
+  {
+   "answer": "People most frequently praise specific compelling series, films, and documentaries, particularly finding hidden gems, engaging mysteries, comedies, and strong casting or chemistry.",
+   "evidence": [
+    "The Body on Netflix and it isn't nearly as awful",
+    "The Body is a juicy, wicked treat",
+    "Keira Knightley and Ben Whishaw still have that killer chemistry"
+   ]
+  },
+  {
+   "answer": "Views on price and value are mixed, with some feeling frustrated by paying for multiple subscriptions alongside other broadcasting fees, currency conversion gripes, or subscription costs feeling unjustified given repetitive content.",
+   "evidence": [
+    "charging me in usd while new members get charged in aud",
+    "No way in hell they’ll be getting nearly &pound;200 a year with my netflix",
+    "it's all the same stuff on it, do they ever fresh it up"
+   ]
+  },
+  {
+   "answer": "The posts mention issues with autoplay settings, foreign currency exchange charges, and complaints regarding audio quality or mumbling actors in streaming content.",
+   "evidence": [
+    "You can switch autoplay off in each kids profile's settings now",
+    "charging me in usd while new members get charged in aud",
+    "Everyone mumbles for Netflix"
+   ]
+  },
+  {
+   "answer": "Competitors or alternatives such as Amazon Prime, Crave, and Apple Arcade are mentioned, alongside comparisons to traditional cinema releases or other streaming services, with users often weighing the relative quality of their libraries.",
+   "evidence": [
+    "I won't subscribe to CRAVE because BELL owns it",
+    "Anthropoid on Netflix, Stone of Destiny on Amazon",
+    "I watch Netflix, Amazon Prime and HBO"
+   ]
+  },
+  {
+   "answer": "The brand team should look at customer dissatisfaction regarding show cancellations, content removal, and user concerns over billing transparency and subscription value.",
+   "evidence": [
+    "cancelled like every good Netflix show",
+    "Netflix really does love removing the cozy stuff",
+    "charging me in usd while new members get charged in aud"
+   ]
+  }
+ ],
+ "live|summary|Apple Music|overall|v1|acc93dab00": {
+  "headline": "Users share varied feedback on Apple Music features, discovery options, and the annual Replay review.",
+  "points": [
+   "Many users praise Apple Music for its sound quality, library depth, and exclusive tracks not found on competing platforms.",
+   "Several complaints highlight frustrations with CarPlay integration, download issues, and the lack of device handoff features.",
+   "Users frequently discuss their year-end Apple Music Replay stats, comparing them with rival services like Spotify Wrapped.",
+   "Some listeners report annoying auto-play behaviors, explicit tagging errors, and missing tracks in their rotation."
+  ],
+  "praise": [
+   "Great sound quality",
+   "Excellent music discovery",
+   "Easy playlist transfer"
+  ],
+  "complaints": [
+   "Poor CarPlay experience",
+   "Download and sync issues",
+   "Frustrating Replay stats"
+  ]
+ },
+ "live|summary|Apple Music|pricing|v1|2dfe33c0b4": {
+  "headline": "Public feedback on Apple Music highlights mixed views regarding subscription costs, unwanted ads, and the shift towards streaming models.",
+  "points": [
+   "Some users appreciate the option of paying annually or finding value through bundled subscriptions like Apple One.",
+   "Concerns were raised about aggressive advertising and promotional pop-ups related to Apple services.",
+   "Several commenters expressed frustration over recurring subscription charges and difficulties with billing disputes.",
+   "Users noted a preference for purchasing music outright rather than renting tracks through streaming platforms."
+  ],
+  "praise": [
+   "Great perk via bundles",
+   "Annual payment option",
+   "Alternative to other apps"
+  ],
+  "complaints": [
+   "Spammy promotional pop-ups",
+   "Unexpected subscription charges",
+   "Forced rental model"
+  ]
+ },
+ "live|summary|Apple Music|product|v1|f069be936d": {
+  "headline": "Users share mixed reviews on Apple Music features, Replay stats, and recent design updates.",
+  "points": [
+   "Listeners praise Apple Music for immersive audio experiences like Dolby Atmos and word-by-word lyrics support on Windows.",
+   "The Replay feature receives varied feedback, with some users enjoying annual listening stats while others find algorithms inaccurate.",
+   "Several complaints focus on app design changes, including updates to the logo and minimalism in recent versions.",
+   "Users note frustration with cross-device syncing limitations and playlist management issues involving problematic artists."
+  ],
+  "praise": [
+   "Dolby Atmos sound",
+   "Word-by-word lyrics",
+   "Great music discovery"
+  ],
+  "complaints": [
+   "No cross-device handoff",
+   "Unpopular icon redesign",
+   "Inaccurate Replay stats"
+  ]
+ },
+ "live|summary|Apple Music|reliability|v1|f1d66a9b9a": {
+  "headline": "Users report widespread service outages, login failures, and playlist errors affecting Apple Music.",
+  "points": [
+   "Recent updates caused significant account and sign-in disruptions across Apple services including Apple Music.",
+   "Users experienced missing or deleted playlists, disappearing tracks, and content suddenly becoming unavailable.",
+   "Technical issues affected app performance on both desktop and mobile devices, leading to crashes and streaming errors.",
+   "Some customers noted that while disruptions occurred, other users experienced no service interruptions."
+  ],
+  "praise": [
+   "Works fine for some",
+   "No issue during use",
+   "Functional in the UK"
+  ],
+  "complaints": [
+   "Deleted user playlists",
+   "Service outage issues",
+   "App crashes frequently"
+  ]
+ },
+ "live|qa|Apple Music|all|v1|1808fab4c7": [
+  {
+   "answer": "Users frequently complain about the Apple Music Replay feature's accuracy and design, poor algorithmic recommendations, unexpected edits or missing tracks, and recent UI updates.",
+   "evidence": [
+    "Apple Music Replay is honestly shit",
+    "Apple Music Replay design is just bad",
+    "Apple Music Replay isn't entirely accurate"
+   ]
+  },
+  {
+   "answer": "Users most praise the audio quality, lossless streaming, seamless integration within the Apple ecosystem and car play, and the ability to upload their own files.",
+   "evidence": [
+    "better audio quality",
+    "It’s seamless",
+    "apple music is like the only streaming service that lets you upload your own files"
+   ]
+  },
+  {
+   "answer": "There are minor mentions of spending money or wasting funds on subscriptions or devices, but specific value for money discussions are not prominent.",
+   "evidence": [
+    "Contemplating signing up for Apple Music just for this",
+    "Since I’m only wasting money on the Dwitch 2",
+    "A lot of money for not much value/utility"
+   ]
+  },
+  {
+   "answer": "Technical and reliability problems include difficulty downloading music, sync issues across devices, missing or disappeared tracks, and app crashes.",
+   "evidence": [
+    "can't download shit on Apple Music for some reason",
+    "Apple Music still doesn’t have a way to sync/handoff",
+    "tracks that just disappeared at some point"
+   ]
+  },
+  {
+   "answer": "Competitors mentioned include Spotify and Tidal. Apple Music is generally preferred over Spotify for better audio quality and a less cluttered interface, though some prefer Tidal or note migration issues.",
+   "evidence": [
+    "I prefer it to Spotify",
+    "I am very close to ditching Apple music for Tidal",
+    "Spotify UI is soooooo ugly"
+   ]
+  },
+  {
+   "answer": "The brand team should look at fixing recent UI and icon complaints, improving algorithmic recommendations, and resolving device sync and download reliability issues.",
+   "evidence": [
+    "i do not like the new apple music icon",
+    "Apple Music Replay design is just bad",
+    "Apple Music still doesn’t have a way to sync/handoff"
+   ]
+  }
+ ],
  "topics|Spotify|k2|v1|c528eb7a95": [
   {
    "label": "Music sharing and recommendations",
