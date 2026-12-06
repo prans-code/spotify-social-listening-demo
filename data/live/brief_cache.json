@@ -1,1 +1,62 @@
-{}
+{
+ "Spotify|2026-11-30": {
+  "headline": "Spotify Wrapped dominates social feeds, sparking amusement, data-roasting, and music twin searches.",
+  "bullets": [
+   "Users are reacting to their Spotify Wrapped statistics with a mix of amusement, nostalgia, and public self-deprecation over their listening ages.",
+   "Many posts highlight the new 'Spotify twin' feature, prompting users to share and joke about their matched listeners around the world.",
+   "While Wrapped is popular, several users are voicing ongoing criticisms regarding app bugs, pricing, and ethical concerns surrounding the company."
+  ],
+  "emerging": [
+   {
+    "name": "Spotify Twin feature",
+    "why": "Users are actively sharing and joking about their anonymous music twins generated in this year's Wrapped data."
+   },
+   {
+    "name": "Wrapped algorithm roasts",
+    "why": "A growing number of posts specifically focus on how the annual summary feels like personal call-outs or comedic roasts."
+   }
+  ],
+  "week_start": "2026-11-30",
+  "until": "2026-12-05"
+ },
+ "Netflix|2026-11-30": {
+  "headline": "Policy proposals linking streaming services to public broadcasting fees spark widespread backlash.",
+  "bullets": [
+   "Users are expressing significant frustration over proposals that could require streaming service subscribers to pay for public broadcasting.",
+   "The content catalogue remains a major topic of discussion, with polarized reactions to new series, documentaries, and anime releases.",
+   "Discussions around pricing and policy regulations continue to drive negative sentiment across the platform this week."
+  ],
+  "emerging": [
+   {
+    "name": "TV Licence Fee Protests",
+    "why": "Users are heavily debating and pushing back against government proposals to bundle or apply TV licence fees to streaming platforms like Netflix."
+   },
+   {
+    "name": "Environmental AI Concerns",
+    "why": "A growing subset of users are voicing frustration over AI usage and its environmental impact in relation to entertainment platforms."
+   }
+  ],
+  "week_start": "2026-11-30",
+  "until": "2026-12-05"
+ },
+ "Apple Music|2026-11-30": {
+  "headline": "Users react to annual listening recaps alongside ongoing feature and migration discussions.",
+  "bullets": [
+   "Users are sharing and reacting to their annual Apple Music Replay stats, with many posting top artists and personalized summaries.",
+   "Some users expressed frustration with recommendation quirks, algorithm changes, and imported library limitations in their year-end recaps.",
+   "Several users discussed switching between Spotify and Apple Music, citing ethical considerations, platform features, and interface preferences."
+  ],
+  "emerging": [
+   {
+    "name": "Annual Recap Sharing",
+    "why": "Users are heavily discussing and sharing their yearly listening statistics and top artist lists."
+   },
+   {
+    "name": "Platform Migration",
+    "why": "A noticeable group of users are talking about switching between Spotify and Apple Music due to various policies or personal preferences."
+   }
+  ],
+  "week_start": "2026-11-30",
+  "until": "2026-12-05"
+ }
+}

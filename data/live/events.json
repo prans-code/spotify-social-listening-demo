@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T15:11:08Z",
+ "generated_utc": "2026-12-06T08:56:31Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -14,146 +14,146 @@
     {
      "date": "2026-11-04",
      "volume": 384,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 73,
+     "positive": 23,
+     "neutral": 19,
+     "negative": 31
     },
     {
      "date": "2026-11-05",
      "volume": 560,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 52,
+     "positive": 15,
+     "neutral": 14,
+     "negative": 23
     },
     {
      "date": "2026-11-06",
      "volume": 839,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 66,
+     "positive": 27,
+     "neutral": 9,
+     "negative": 30
     },
     {
      "date": "2026-11-07",
      "volume": 469,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 56,
+     "positive": 23,
+     "neutral": 16,
+     "negative": 17
     },
     {
      "date": "2026-11-08",
      "volume": 432,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 67,
+     "positive": 25,
+     "neutral": 16,
+     "negative": 26
     },
     {
      "date": "2026-11-09",
      "volume": 568,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 73,
+     "positive": 25,
+     "neutral": 16,
+     "negative": 32
     },
     {
      "date": "2026-11-10",
      "volume": 617,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 75,
+     "positive": 15,
+     "neutral": 27,
+     "negative": 33
     },
     {
      "date": "2026-11-11",
      "volume": 599,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 63,
+     "positive": 27,
+     "neutral": 15,
+     "negative": 21
     },
     {
      "date": "2026-11-12",
      "volume": 654,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 69,
+     "positive": 27,
+     "neutral": 16,
+     "negative": 26
     },
     {
      "date": "2026-11-13",
      "volume": 738,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 60,
+     "positive": 16,
+     "neutral": 15,
+     "negative": 29
     },
     {
      "date": "2026-11-14",
      "volume": 459,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 73,
+     "positive": 24,
+     "neutral": 20,
+     "negative": 29
     },
     {
      "date": "2026-11-15",
      "volume": 436,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 75,
+     "positive": 31,
+     "neutral": 17,
+     "negative": 27
     },
     {
      "date": "2026-11-16",
      "volume": 556,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 64,
+     "positive": 31,
+     "neutral": 10,
+     "negative": 23
     },
     {
      "date": "2026-11-17",
      "volume": 600,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 69,
+     "positive": 26,
+     "neutral": 15,
+     "negative": 28
     },
     {
      "date": "2026-11-18",
      "volume": 615,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 80,
+     "positive": 33,
+     "neutral": 25,
+     "negative": 22
     },
     {
      "date": "2026-11-19",
      "volume": 582,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 65,
+     "positive": 29,
+     "neutral": 17,
+     "negative": 19
     },
     {
      "date": "2026-11-20",
      "volume": 747,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 60,
+     "positive": 18,
+     "neutral": 17,
+     "negative": 25
     },
     {
      "date": "2026-11-21",
      "volume": 521,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 74,
+     "positive": 30,
+     "neutral": 16,
+     "negative": 28
     },
     {
      "date": "2026-11-22",
@@ -277,6 +277,13 @@
        "z": 5.4,
        "value": 1474,
        "usual": 590
+      },
+      {
+       "type": "negative",
+       "z": 4.2,
+       "value": 0.571,
+       "usual": 0.381,
+       "n": 133
       }
      ],
      "score": 5.4,
@@ -298,9 +305,9 @@
      ],
      "news_source": "The Guardian",
      "explanation": {
-      "headline": "Tidal ban on AI music drives users to leave Spotify",
-      "summary": "Users discussed canceling their Spotify subscriptions and switching to Tidal after Tidal announced a complete ban on AI-generated music. The conversation spiked as people criticized Spotify's handling of AI content and artist compensation.",
-      "trigger": "Tidal banning AI-generated music",
+      "headline": "Tidal bans AI music, prompting users to cancel Spotify",
+      "summary": "Users expressed anger toward Spotify for its association with AI-generated music and poor artist compensation, often sharing instructions on how to cancel their accounts and switch to Tidal. The discussion spiked because Tidal's announcement served as a direct catalyst for users to organize boycotts and migrate to a competitor.",
+      "trigger": "Tidal's ban on AI music",
       "confidence": "high"
      },
      "news_match": [
@@ -562,7 +569,14 @@
        "image": "https://media.guim.co.uk/f30ac4f64fe6759941e51cde966b0aa6e2696ee7/119_0_2594_2075/500.jpg"
       }
      ],
-     "news_source": "The Guardian"
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Spotify Wrapped release causes surge in social media discussions",
+      "summary": "Users across social media are sharing, reacting to, and discussing their annual Spotify Wrapped results and data stats. The topic stands out because of the massive volume of posts about listening ages, data tracking, and audio twins.",
+      "trigger": "Spotify Wrapped",
+      "confidence": "medium"
+     },
+     "news_match": []
     }
    ]
   },
@@ -571,146 +585,146 @@
     {
      "date": "2026-11-04",
      "volume": 282,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 101,
+     "positive": 36,
+     "neutral": 35,
+     "negative": 30
     },
     {
      "date": "2026-11-05",
      "volume": 672,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 122,
+     "positive": 53,
+     "neutral": 42,
+     "negative": 27
     },
     {
      "date": "2026-11-06",
      "volume": 863,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 105,
+     "positive": 48,
+     "neutral": 22,
+     "negative": 35
     },
     {
      "date": "2026-11-07",
      "volume": 618,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 123,
+     "positive": 59,
+     "neutral": 40,
+     "negative": 24
     },
     {
      "date": "2026-11-08",
      "volume": 605,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 135,
+     "positive": 59,
+     "neutral": 36,
+     "negative": 40
     },
     {
      "date": "2026-11-09",
      "volume": 778,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 119,
+     "positive": 51,
+     "neutral": 35,
+     "negative": 33
     },
     {
      "date": "2026-11-10",
      "volume": 766,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 131,
+     "positive": 44,
+     "neutral": 38,
+     "negative": 49
     },
     {
      "date": "2026-11-11",
      "volume": 683,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 146,
+     "positive": 59,
+     "neutral": 42,
+     "negative": 45
     },
     {
      "date": "2026-11-12",
      "volume": 742,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 135,
+     "positive": 43,
+     "neutral": 42,
+     "negative": 50
     },
     {
      "date": "2026-11-13",
      "volume": 881,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 130,
+     "positive": 59,
+     "neutral": 46,
+     "negative": 25
     },
     {
      "date": "2026-11-14",
      "volume": 666,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 128,
+     "positive": 59,
+     "neutral": 40,
+     "negative": 29
     },
     {
      "date": "2026-11-15",
      "volume": 628,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 124,
+     "positive": 54,
+     "neutral": 31,
+     "negative": 39
     },
     {
      "date": "2026-11-16",
      "volume": 800,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 130,
+     "positive": 63,
+     "neutral": 31,
+     "negative": 36
     },
     {
      "date": "2026-11-17",
      "volume": 851,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 122,
+     "positive": 46,
+     "neutral": 40,
+     "negative": 36
     },
     {
      "date": "2026-11-18",
      "volume": 836,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 122,
+     "positive": 50,
+     "neutral": 41,
+     "negative": 31
     },
     {
      "date": "2026-11-19",
      "volume": 809,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 98,
+     "positive": 33,
+     "neutral": 32,
+     "negative": 33
     },
     {
      "date": "2026-11-20",
      "volume": 786,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 125,
+     "positive": 46,
+     "neutral": 37,
+     "negative": 42
     },
     {
      "date": "2026-11-21",
      "volume": 702,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 134,
+     "positive": 64,
+     "neutral": 34,
+     "negative": 36
     },
     {
      "date": "2026-11-22",
@@ -831,13 +845,13 @@
      "signals": [
       {
        "type": "negative",
-       "z": 3.3,
+       "z": 3.9,
        "value": 0.449,
-       "usual": 0.297,
+       "usual": 0.289,
        "n": 136
       }
      ],
-     "score": 3.3,
+     "score": 3.9,
      "news": [
       {
        "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
@@ -912,9 +926,116 @@
      ],
      "news_source": "The Guardian",
      "explanation": {
-      "headline": "Netflix NFL live broadcast and pre-game coverage draw viewer complaints",
-      "summary": "Users expressed frustration over technical issues, poor pre-game shows, and commercial interruptions during a live NFL game streamed on Netflix. This discussion stood out due to a sharp increase in negative sentiment compared to normal levels.",
-      "trigger": "Live NFL streaming broadcast on Netflix",
+      "headline": "Users complain about Netflix live streaming quality during NFL game",
+      "summary": "Users expressed heavy frustration with Netflix's live broadcast of an NFL game, complaining about poor picture quality, excessive commercials, and cringeworthy pre-game coverage. This stands out because live sports broadcasting is a relatively new and heavily criticized venture for the platform.",
+      "trigger": "Netflix NFL live stream issues",
+      "confidence": "medium"
+     },
+     "news_match": []
+    },
+    {
+     "date": "2026-11-29",
+     "signals": [
+      {
+       "type": "negative",
+       "z": 3.1,
+       "value": 0.434,
+       "usual": 0.31,
+       "n": 145
+      }
+     ],
+     "score": 3.1,
+     "news": [
+      {
+       "title": "Netflix Has Its True Rival To Disney & Pixar (& It Bigger Than Anything Either Of Them Have Right Now )",
+       "url": "https://screenrant.com/netflix-disney-pixar-rival-kpop-demon-hunters/",
+       "source": "screenrant.com",
+       "date": "20261128",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/elsa-looking-in-wonder-in-frozen-2.jpg?&fit=crop"
+      },
+      {
+       "title": "Prediction : Here the Netflix Stock Price I Expect at the End of 2030",
+       "url": "https://www.fool.com/investing/2026/11/28/prediction-here-s-the-netflix-stock-price-i-expect-at-the-end-of-2030/?source=iedfolrf0000001",
+       "source": "fool.com",
+       "date": "20261128",
+       "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/bf2c04c72d4443f72b53209e7360fdbb004d4547-2000x1200.jpg"
+      },
+      {
+       "title": "Netflix Is Officially Transforming Global Streaming After One Genre Sets a 12 Billion - Hour Record",
+       "url": "https://movieweb.com/netflix-global-anime-initiative/",
+       "source": "movieweb.com",
+       "date": "20261128",
+       "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/netflix-cyberpunk-edgerunners-2-streaming-success-anime.jpg?&fit=crop"
+      },
+      {
+       "title": "10 Most Rewatchable Netflix Comedy Shows Of All Time",
+       "url": "https://www.tvline.com/2329948/most-rewatchable-netflix-comedy-shows/",
+       "source": "tvline.com",
+       "date": "20261128",
+       "image": "https://www.tvline.com/img/gallery/10-most-rewatchable-netflix-comedy-shows-of-all-time/l-intro-1795501312.jpg"
+      },
+      {
+       "title": "Netflix Crowns New Top Anime As Dragon Ball And One Piece Lose Their Spot To New Gen Classic",
+       "url": "https://screenrant.com/cyberpunk-edgerunners-2-netflix-new-top-anime-beats-dragon-ball/",
+       "source": "screenrant.com",
+       "date": "20261128",
+       "image": ""
+      },
+      {
+       "title": "Netflix Advertising Business Was Supposed to Be Its Next Growth Engine . What Went Wrong ?",
+       "url": "https://www.aol.com/articles/netflixs-advertising-business-supposed-next-152002000.html",
+       "source": "aol.com",
+       "date": "20261129",
+       "image": "https://hermes.media.transform.aol.com/dc9bdfb2d43010a5efed40003991b5e9fef9e2d3/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/c4a620a3-47fa-33cc-a9b1-3a9850a9ff25/a24087c4-7081-46d6-abd0-2f900c2998cf.jpg"
+      },
+      {
+       "title": "Netflix Blasted After Posting Lesbian Sex Scene On Thanksgiving",
+       "url": "https://dailycaller.com/2026/11/27/netflix-blasted-posting-lesbian-sex-scene-thanksgiving-kissing-the-hunting-wives-backlash-donald-trump-jr/",
+       "source": "dailycaller.com",
+       "date": "20261128",
+       "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/11/GettyImages-73014426.jpg"
+      },
+      {
+       "title": "Why is everyone obsessed with Netflix  The Body ?",
+       "url": "https://www.ynetnews.com/culture/article/h1s3a6vj7g",
+       "source": "ynetnews.com",
+       "date": "20261128",
+       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/26/rk9Uw6nhfg/rk9Uw6nhfg_0_114_3000_1689_0_large.jpg"
+      },
+      {
+       "title": "Taylor Sheridan Crime Thriller Hit Officially Smashes Half a Billion Views on Streaming in 1 Week",
+       "url": "https://movieweb.com/tulsa-king-nielsen-ratings-november-2026/",
+       "source": "movieweb.com",
+       "date": "20261128",
+       "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/tulsa-king_3nh7ba-1.jpg?&fit=crop"
+      },
+      {
+       "title": "AICWA writes to PM Modi against  Jo Bachay Hain Sang Samait Lo , demands  complete ban on every source of Pakistani content in India",
+       "url": "https://aninews.in/news/entertainment/bollywood/aicwa-writes-to-pm-modi-against-8216jo-bachay-hain-sang-samait-lo8217-demands-complete-ban-on-every-source-of-pakistani-content-in-india20261129182000/",
+       "source": "aninews.in",
+       "date": "20261129",
+       "image": ""
+      },
+      {
+       "title": "Meryl Streep Officially Sets Sophie Choice Reunion In Netflix New Bestselling Adaptation After 44 Years",
+       "url": "https://screenrant.com/netflix-the-corrections-meryl-streep-kevin-kline-sophies-choice-reunion/",
+       "source": "screenrant.com",
+       "date": "20261128",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/meryl-streep-in-sophie-s-choice.jpg?&fit=crop"
+      },
+      {
+       "title": "5 Best New Netflix Series To Binge - Watch This Week ( Nov 30 – Dec 4 , 2026 )",
+       "url": "https://screenrant.com/best-new-netflix-shows-to-watch-week-november-30-2026/",
+       "source": "screenrant.com",
+       "date": "20261130",
+       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/tv-binge-guide-33.jpg?&fit=crop"
+      }
+     ],
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Netflix users react negatively to potential UK TV license expansion for streaming",
+      "summary": "Many social media users expressed anger over reports that the UK government might require a TV license to watch streaming services like Netflix to fund the BBC. This sudden backlash significantly drove up negative sentiment on that day.",
+      "trigger": "BBC license fee expansion for streaming",
       "confidence": "medium"
      },
      "news_match": []
@@ -1016,7 +1137,17 @@
        "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Blue-Box-Netflix.jpg"
       }
      ],
-     "news_source": "GDELT"
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Mixed discussions on Netflix shows, Voltron, and UK taxes drive chatter",
+      "summary": "Users discussed various Netflix topics including opinions on a live-action Voltron adaptation, the David sculpture fine in Italy, and UK tax debates. The volume stood out due to a mix of entertainment chatter and policy discussions.",
+      "trigger": "unclear",
+      "confidence": "medium"
+     },
+     "news_match": [
+      9,
+      10
+     ]
     }
    ]
   },
@@ -1025,154 +1156,154 @@
     {
      "date": "2026-11-04",
      "volume": 348,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 31,
+     "positive": 18,
+     "neutral": 5,
+     "negative": 8
     },
     {
      "date": "2026-11-05",
      "volume": 653,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 25,
+     "positive": 13,
+     "neutral": 6,
+     "negative": 6
     },
     {
      "date": "2026-11-06",
      "volume": 733,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 36,
+     "positive": 24,
+     "neutral": 7,
+     "negative": 5
     },
     {
      "date": "2026-11-07",
      "volume": 661,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 54,
+     "positive": 38,
+     "neutral": 7,
+     "negative": 9
     },
     {
      "date": "2026-11-08",
      "volume": 609,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 24,
+     "positive": 16,
+     "neutral": 4,
+     "negative": 4
     },
     {
      "date": "2026-11-09",
      "volume": 715,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 42,
+     "positive": 27,
+     "neutral": 7,
+     "negative": 8
     },
     {
      "date": "2026-11-10",
      "volume": 674,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 27,
+     "positive": 19,
+     "neutral": 3,
+     "negative": 5
     },
     {
      "date": "2026-11-11",
      "volume": 667,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 18,
+     "positive": 10,
+     "neutral": 3,
+     "negative": 5
     },
     {
      "date": "2026-11-12",
      "volume": 538,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 38,
+     "positive": 26,
+     "neutral": 4,
+     "negative": 8
     },
     {
      "date": "2026-11-13",
      "volume": 793,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 45,
+     "positive": 28,
+     "neutral": 6,
+     "negative": 11
     },
     {
      "date": "2026-11-14",
      "volume": 669,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 37,
+     "positive": 26,
+     "neutral": 7,
+     "negative": 4
     },
     {
      "date": "2026-11-15",
      "volume": 633,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 40,
+     "positive": 34,
+     "neutral": 1,
+     "negative": 5
     },
     {
      "date": "2026-11-16",
      "volume": 667,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 39,
+     "positive": 21,
+     "neutral": 10,
+     "negative": 8
     },
     {
      "date": "2026-11-17",
      "volume": 886,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 53,
+     "positive": 28,
+     "neutral": 6,
+     "negative": 19
     },
     {
      "date": "2026-11-18",
      "volume": 704,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 36,
+     "positive": 21,
+     "neutral": 4,
+     "negative": 11
     },
     {
      "date": "2026-11-19",
      "volume": 703,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 39,
+     "positive": 28,
+     "neutral": 3,
+     "negative": 8
     },
     {
      "date": "2026-11-20",
      "volume": 738,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 29,
+     "positive": 18,
+     "neutral": 3,
+     "negative": 8
     },
     {
      "date": "2026-11-21",
      "volume": 667,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 40,
+     "positive": 27,
+     "neutral": 5,
+     "negative": 8
     },
     {
      "date": "2026-11-22",
      "volume": 701,
-     "opinions": 6,
-     "positive": 2,
-     "neutral": 2,
-     "negative": 2
+     "opinions": 30,
+     "positive": 21,
+     "neutral": 3,
+     "negative": 6
     },
     {
      "date": "2026-11-23",
@@ -1281,36 +1412,6 @@
    ],
    "events": [
     {
-     "date": "2026-11-25",
-     "signals": [
-      {
-       "type": "positive",
-       "z": 3.2,
-       "value": 0.763,
-       "usual": 0.455,
-       "n": 38
-      }
-     ],
-     "score": 3.2,
-     "news": [
-      {
-       "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
-       "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
-       "source": "theguardian.com",
-       "date": "20261125",
-       "image": "https://media.guim.co.uk/b8638ee431643455ce8b3251c145e5241b067c0a/1120_0_5600_4480/500.jpg"
-      },
-      {
-       "title": "Lumière album review – finding solace in the rich, lyrical world of French cello music",
-       "url": "https://www.theguardian.com/music/2026/nov/26/lumiere-album-review-laura-van-der-heijden-jams-coleman",
-       "source": "theguardian.com",
-       "date": "20261126",
-       "image": "https://media.guim.co.uk/9a9149a742f15d36e188a26f32a69a979f21f4cb/0_1527_3699_2959/500.jpg"
-      }
-     ],
-     "news_source": "The Guardian"
-    },
-    {
      "date": "2026-12-01",
      "signals": [
       {
@@ -1386,7 +1487,21 @@
        "image": "https://helios-i.mashable.com/imagery/articles/00OWpqbQ1bUL1ikwwe94qcz/hero-image.fill.size_1200x675.v1796075485.jpg"
       }
      ],
-     "news_source": "GDELT"
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Apple Music Replay 2026 release drives social media discussions",
+      "summary": "Users shared and debated their personalized year-end listening statistics and top artist lists. The topic trended upward as people compared their streaming habits and musical tastes.",
+      "trigger": "Apple Music Replay 2026 release",
+      "confidence": "high"
+     },
+     "news_match": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
     },
     {
      "date": "2026-12-02",
@@ -1408,7 +1523,14 @@
        "image": "https://media.guim.co.uk/ae83da243b3a06bdd0d43db225e2dc96aa7aaf42/560_0_5600_4480/500.jpg"
       }
      ],
-     "news_source": "The Guardian"
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Apple Music Replay annual listening stats released",
+      "summary": "Users flooded social media sharing and discussing their annual Apple Music Replay statistics and listening summaries. The surge was driven by people posting their year-end music reviews and comparing them with other streaming services.",
+      "trigger": "Apple Music Replay release",
+      "confidence": "medium"
+     },
+     "news_match": []
     },
     {
      "date": "2026-12-03",
@@ -1486,7 +1608,16 @@
        "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
       }
      ],
-     "news_source": "GDELT"
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Users Discuss Apple Music Replay and Year-End Stats",
+      "summary": "Users shared and discussed their annual Apple Music Replay summaries, debating the accuracy of the algorithm and comparing the service to competitors. The spike was driven by the release of year-end music review data.",
+      "trigger": "Apple Music Replay release",
+      "confidence": "high"
+     },
+     "news_match": [
+      3
+     ]
     },
     {
      "date": "2026-12-04",
@@ -1536,7 +1667,14 @@
        "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
       }
      ],
-     "news_source": "GDELT"
+     "news_source": "GDELT",
+     "explanation": {
+      "headline": "Apple Music users shared year-end replay statistics and music recommendations.",
+      "summary": "Users shared their year-end Apple Music replay stats, compared streaming services, and posted song links. The spike stood out because the discussion centered on annual music reviews and playlist sharing.",
+      "trigger": "Apple Music Replay year-end stats",
+      "confidence": "medium"
+     },
+     "news_match": []
     }
    ]
   }
