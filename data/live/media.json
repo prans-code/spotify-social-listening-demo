@@ -37,15 +37,5 @@
    "licence": "Public domain",
    "author": "Apple"
   }
- },
- "Duolingo": {
-  "wikidata": "Q47004745",
-  "description": "mobile app",
-  "logo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Duolingo_logo_%282019%29.svg/960px-Duolingo_logo_%282019%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Duolingo_logo_(2019).svg",
-   "licence": "Public domain",
-   "author": "Duolingo, Inc. / Johnson Banks / Fontsmith (Monotype)"
-  }
  }
 }
