@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T09:24:53Z",
+ "generated_utc": "2026-12-06T09:52:37Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -1420,10 +1420,10 @@
     {
      "date": "2026-12-05",
      "volume": 851,
-     "opinions": 17,
-     "positive": 14,
-     "neutral": 1,
-     "negative": 2
+     "opinions": 27,
+     "positive": 21,
+     "neutral": 3,
+     "negative": 3
     },
     {
      "date": "2026-12-06",
@@ -1701,6 +1701,43 @@
      "news_match": []
     }
    ]
+  },
+  "Duolingo": {
+   "series": [
+    {
+     "date": "2026-12-03",
+     "volume": 45,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-12-04",
+     "volume": 61,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-12-05",
+     "volume": 52,
+     "opinions": 0,
+     "positive": 0,
+     "neutral": 0,
+     "negative": 0
+    },
+    {
+     "date": "2026-12-06",
+     "volume": 16,
+     "opinions": 13,
+     "positive": 2,
+     "neutral": 5,
+     "negative": 6
+    }
+   ],
+   "events": []
   }
  }
 }
