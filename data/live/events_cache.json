@@ -199,11 +199,11 @@
    }
   ],
   "news_source": "The Guardian",
-  "fp": "1911b2837c588de3",
+  "fp": "27292bfd05ff54f2",
   "explanation": {
-   "headline": "Tidal ban on AI music drives users to leave Spotify",
-   "summary": "Users discussed canceling their Spotify subscriptions and switching to Tidal after Tidal announced a complete ban on AI-generated music. The conversation spiked as people criticized Spotify's handling of AI content and artist compensation.",
-   "trigger": "Tidal banning AI-generated music",
+   "headline": "Tidal bans AI music, prompting users to cancel Spotify",
+   "summary": "Users expressed anger toward Spotify for its association with AI-generated music and poor artist compensation, often sharing instructions on how to cancel their accounts and switch to Tidal. The discussion spiked because Tidal's announcement served as a direct catalyst for users to organize boycotts and migrate to a competitor.",
+   "trigger": "Tidal's ban on AI music",
    "news_match": [
     1
    ],
@@ -255,7 +255,15 @@
     "image": "https://media.guim.co.uk/f30ac4f64fe6759941e51cde966b0aa6e2696ee7/119_0_2594_2075/500.jpg"
    }
   ],
-  "news_source": "The Guardian"
+  "news_source": "The Guardian",
+  "fp": "0bfe8e04dfe66a07",
+  "explanation": {
+   "headline": "Spotify Wrapped release causes surge in social media discussions",
+   "summary": "Users across social media are sharing, reacting to, and discussing their annual Spotify Wrapped results and data stats. The topic stands out because of the massive volume of posts about listening ages, data tracking, and audio twins.",
+   "trigger": "Spotify Wrapped",
+   "news_match": [],
+   "confidence": "medium"
+  }
  },
  "Netflix|2026-11-26": {
   "news": [
@@ -331,11 +339,11 @@
    }
   ],
   "news_source": "The Guardian",
-  "fp": "48b3e10b1e082994",
+  "fp": "bb165e40d0dbad8f",
   "explanation": {
-   "headline": "Netflix NFL live broadcast and pre-game coverage draw viewer complaints",
-   "summary": "Users expressed frustration over technical issues, poor pre-game shows, and commercial interruptions during a live NFL game streamed on Netflix. This discussion stood out due to a sharp increase in negative sentiment compared to normal levels.",
-   "trigger": "Live NFL streaming broadcast on Netflix",
+   "headline": "Users complain about Netflix live streaming quality during NFL game",
+   "summary": "Users expressed heavy frustration with Netflix's live broadcast of an NFL game, complaining about poor picture quality, excessive commercials, and cringeworthy pre-game coverage. This stands out because live sports broadcasting is a relatively new and heavily criticized venture for the platform.",
+   "trigger": "Netflix NFL live stream issues",
    "news_match": [],
    "confidence": "medium"
   }
@@ -427,7 +435,18 @@
     "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Blue-Box-Netflix.jpg"
    }
   ],
-  "news_source": "GDELT"
+  "news_source": "GDELT",
+  "fp": "22d8817f60df1102",
+  "explanation": {
+   "headline": "Mixed discussions on Netflix shows, Voltron, and UK taxes drive chatter",
+   "summary": "Users discussed various Netflix topics including opinions on a live-action Voltron adaptation, the David sculpture fine in Italy, and UK tax debates. The volume stood out due to a mix of entertainment chatter and policy discussions.",
+   "trigger": "unclear",
+   "news_match": [
+    10,
+    11
+   ],
+   "confidence": "medium"
+  }
  },
  "Apple Music|2026-12-02": {
   "news": [
@@ -439,7 +458,15 @@
     "image": "https://media.guim.co.uk/ae83da243b3a06bdd0d43db225e2dc96aa7aaf42/560_0_5600_4480/500.jpg"
    }
   ],
-  "news_source": "The Guardian"
+  "news_source": "The Guardian",
+  "fp": "4100d1316abdcebb",
+  "explanation": {
+   "headline": "Apple Music Replay annual listening stats released",
+   "summary": "Users flooded social media sharing and discussing their annual Apple Music Replay statistics and listening summaries. The surge was driven by people posting their year-end music reviews and comparing them with other streaming services.",
+   "trigger": "Apple Music Replay release",
+   "news_match": [],
+   "confidence": "medium"
+  }
  },
  "Apple Music|2026-12-04": {
   "news": [
@@ -479,7 +506,15 @@
     "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
    }
   ],
-  "news_source": "GDELT"
+  "news_source": "GDELT",
+  "fp": "0f28b186097eab4b",
+  "explanation": {
+   "headline": "Apple Music users shared year-end replay statistics and music recommendations.",
+   "summary": "Users shared their year-end Apple Music replay stats, compared streaming services, and posted song links. The spike stood out because the discussion centered on annual music reviews and playlist sharing.",
+   "trigger": "Apple Music Replay year-end stats",
+   "news_match": [],
+   "confidence": "medium"
+  }
  },
  "Apple Music|2026-12-01": {
   "news": [
@@ -547,7 +582,22 @@
     "image": "https://helios-i.mashable.com/imagery/articles/00OWpqbQ1bUL1ikwwe94qcz/hero-image.fill.size_1200x675.v1796075485.jpg"
    }
   ],
-  "news_source": "GDELT"
+  "news_source": "GDELT",
+  "fp": "c5063346767ab793",
+  "explanation": {
+   "headline": "Apple Music Replay 2026 release drives social media discussions",
+   "summary": "Users shared and debated their personalized year-end listening statistics and top artist lists. The topic trended upward as people compared their streaming habits and musical tastes.",
+   "trigger": "Apple Music Replay 2026 release",
+   "news_match": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "confidence": "high"
+  }
  },
  "Apple Music|2026-12-03": {
   "news": [
@@ -615,7 +665,17 @@
     "image": "https://www.cnet.com/wp-content/uploads/sites/2/e8eb16e6-ffc5-443d-b048-e65fb7bba362.png"
    }
   ],
-  "news_source": "GDELT"
+  "news_source": "GDELT",
+  "fp": "297ae6c84fe44b15",
+  "explanation": {
+   "headline": "Users Discuss Apple Music Replay and Year-End Stats",
+   "summary": "Users shared and discussed their annual Apple Music Replay summaries, debating the accuracy of the algorithm and comparing the service to competitors. The spike was driven by the release of year-end music review data.",
+   "trigger": "Apple Music Replay release",
+   "news_match": [
+    4
+   ],
+   "confidence": "high"
+  }
  },
  "Apple Music|2026-11-25": {
   "news": [
@@ -635,5 +695,102 @@
    }
   ],
   "news_source": "The Guardian"
+ },
+ "Netflix|2026-11-29": {
+  "news": [
+   {
+    "title": "Netflix Has Its True Rival To Disney & Pixar (& It Bigger Than Anything Either Of Them Have Right Now )",
+    "url": "https://screenrant.com/netflix-disney-pixar-rival-kpop-demon-hunters/",
+    "source": "screenrant.com",
+    "date": "20261128",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/elsa-looking-in-wonder-in-frozen-2.jpg?&fit=crop"
+   },
+   {
+    "title": "Prediction : Here the Netflix Stock Price I Expect at the End of 2030",
+    "url": "https://www.fool.com/investing/2026/11/28/prediction-here-s-the-netflix-stock-price-i-expect-at-the-end-of-2030/?source=iedfolrf0000001",
+    "source": "fool.com",
+    "date": "20261128",
+    "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/bf2c04c72d4443f72b53209e7360fdbb004d4547-2000x1200.jpg"
+   },
+   {
+    "title": "Netflix Is Officially Transforming Global Streaming After One Genre Sets a 12 Billion - Hour Record",
+    "url": "https://movieweb.com/netflix-global-anime-initiative/",
+    "source": "movieweb.com",
+    "date": "20261128",
+    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/netflix-cyberpunk-edgerunners-2-streaming-success-anime.jpg?&fit=crop"
+   },
+   {
+    "title": "10 Most Rewatchable Netflix Comedy Shows Of All Time",
+    "url": "https://www.tvline.com/2329948/most-rewatchable-netflix-comedy-shows/",
+    "source": "tvline.com",
+    "date": "20261128",
+    "image": "https://www.tvline.com/img/gallery/10-most-rewatchable-netflix-comedy-shows-of-all-time/l-intro-1795501312.jpg"
+   },
+   {
+    "title": "Netflix Crowns New Top Anime As Dragon Ball And One Piece Lose Their Spot To New Gen Classic",
+    "url": "https://screenrant.com/cyberpunk-edgerunners-2-netflix-new-top-anime-beats-dragon-ball/",
+    "source": "screenrant.com",
+    "date": "20261128",
+    "image": ""
+   },
+   {
+    "title": "Netflix Advertising Business Was Supposed to Be Its Next Growth Engine . What Went Wrong ?",
+    "url": "https://www.aol.com/articles/netflixs-advertising-business-supposed-next-152002000.html",
+    "source": "aol.com",
+    "date": "20261129",
+    "image": "https://hermes.media.transform.aol.com/dc9bdfb2d43010a5efed40003991b5e9fef9e2d3/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/c4a620a3-47fa-33cc-a9b1-3a9850a9ff25/a24087c4-7081-46d6-abd0-2f900c2998cf.jpg"
+   },
+   {
+    "title": "Netflix Blasted After Posting Lesbian Sex Scene On Thanksgiving",
+    "url": "https://dailycaller.com/2026/11/27/netflix-blasted-posting-lesbian-sex-scene-thanksgiving-kissing-the-hunting-wives-backlash-donald-trump-jr/",
+    "source": "dailycaller.com",
+    "date": "20261128",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/11/GettyImages-73014426.jpg"
+   },
+   {
+    "title": "Why is everyone obsessed with Netflix  The Body ?",
+    "url": "https://www.ynetnews.com/culture/article/h1s3a6vj7g",
+    "source": "ynetnews.com",
+    "date": "20261128",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/26/rk9Uw6nhfg/rk9Uw6nhfg_0_114_3000_1689_0_large.jpg"
+   },
+   {
+    "title": "Taylor Sheridan Crime Thriller Hit Officially Smashes Half a Billion Views on Streaming in 1 Week",
+    "url": "https://movieweb.com/tulsa-king-nielsen-ratings-november-2026/",
+    "source": "movieweb.com",
+    "date": "20261128",
+    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/tulsa-king_3nh7ba-1.jpg?&fit=crop"
+   },
+   {
+    "title": "AICWA writes to PM Modi against  Jo Bachay Hain Sang Samait Lo , demands  complete ban on every source of Pakistani content in India",
+    "url": "https://aninews.in/news/entertainment/bollywood/aicwa-writes-to-pm-modi-against-8216jo-bachay-hain-sang-samait-lo8217-demands-complete-ban-on-every-source-of-pakistani-content-in-india20261129182000/",
+    "source": "aninews.in",
+    "date": "20261129",
+    "image": ""
+   },
+   {
+    "title": "Meryl Streep Officially Sets Sophie Choice Reunion In Netflix New Bestselling Adaptation After 44 Years",
+    "url": "https://screenrant.com/netflix-the-corrections-meryl-streep-kevin-kline-sophies-choice-reunion/",
+    "source": "screenrant.com",
+    "date": "20261128",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/meryl-streep-in-sophie-s-choice.jpg?&fit=crop"
+   },
+   {
+    "title": "5 Best New Netflix Series To Binge - Watch This Week ( Nov 30 – Dec 4 , 2026 )",
+    "url": "https://screenrant.com/best-new-netflix-shows-to-watch-week-november-30-2026/",
+    "source": "screenrant.com",
+    "date": "20261130",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/tv-binge-guide-33.jpg?&fit=crop"
+   }
+  ],
+  "news_source": "GDELT",
+  "fp": "8b150f536372f839",
+  "explanation": {
+   "headline": "Netflix users react negatively to potential UK TV license expansion for streaming",
+   "summary": "Many social media users expressed anger over reports that the UK government might require a TV license to watch streaming services like Netflix to fund the BBC. This sudden backlash significantly drove up negative sentiment on that day.",
+   "trigger": "BBC license fee expansion for streaming",
+   "news_match": [],
+   "confidence": "medium"
+  }
  }
 }

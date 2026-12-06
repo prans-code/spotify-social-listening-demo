@@ -1298,7 +1298,7 @@ function rAsk() {
   const qa = B.b.qa || [];
   $('askNote').textContent = qa.length ? `A live question box would need a secret key in the browser, which a public page cannot keep. Instead, ${D.ai_model} answered these questions in advance from a random sample of ${qa[0].posts} ${S.brand} posts (all dates). The answers do not follow the filters; quotes are copied from posts.`
     : `The answers for ${S.brand} will appear after the next daily update (the free daily AI allowance ran out on this run).`;
-  $('qa').innerHTML = qa.map((x, i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(x.q)}</summary><div class="ans"><p style="margin:0">${esc(x.a)}</p>${x.evidence.map(q => `<blockquote>“${esc(q)}”</blockquote>`).join('')}</div></details>`).join('');
+  $('qa').innerHTML = qa.map((x, i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(x.q)}</summary><div class="ans"><p style="margin:0">${esc(x.a)}</p>${x.evidence.filter(q => !RUDE.test(q.toLowerCase())).map(q => `<blockquote>“${esc(q)}”</blockquote>`).join('')}</div></details>`).join('');
 }
 
 // ---------------------------------------------------------------- events
