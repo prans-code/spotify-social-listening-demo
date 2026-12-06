@@ -147,7 +147,8 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add config/brands.json data/live data/sentiment/ai_cache.json docs
           git commit -m "Add company: $NAME (request #$ISSUE)"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 15; done   # pick up anything pushed meanwhile; this run's data wins clashes
+          test "$(git rev-parse HEAD)" = "$(git rev-parse @{u})"   # fail loudly if all three tries failed
           gh issue close "$ISSUE" --comment "Added **$NAME**. It will appear on the dashboard in a few minutes, once GitHub Pages has updated. From now on it is collected every day."
 
       - name: Report a failure
