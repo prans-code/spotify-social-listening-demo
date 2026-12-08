@@ -20111,3 +20111,43 @@ yt_90af91cd278d4598,positive,features_ux,True,joy,favour,none,Spotify,False,feat
 yt_a320a5b3063cde8a,positive,features_ux,True,joy,favour,recommend,Spotify,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
 yt_ed1ed35c32309666,positive,features_ux,True,joy,favour,none,Spotify,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
 yt_f48af6ffa0875afc,positive,features_ux,True,joy,favour,none,Spotify,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
+bsky_03df40cfb2464cff,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_0448fa1c9076464d,negative,features_ux,True,frustration,against,switch,soundcloud,False,features_ux:negative,gemini-3.5-flash-lite,live-v2
+bsky_05cc8aa88d2d950b,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_07879071e7aedd0e,neutral,other,True,none,favour,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_0848ab0740c4a2e7,neutral,content_catalogue,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_0ce497d9259ac6c0,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_107b75ffbe8a9743,positive,features_ux,True,joy,favour,none,,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
+bsky_13bf0d67ecc40b21,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_1762e944b1d42c3e,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_1a70400950fa5372,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_1aaa23637b34087c,neutral,features_ux,True,none,neutral,none,,False,features_ux:neutral,gemini-3.5-flash-lite,live-v2
+bsky_1b3dd9e58c3f9a30,neutral,features_ux,True,none,neutral,none,,False,features_ux:neutral,gemini-3.5-flash-lite,live-v2
+bsky_1c48f366dc0af7b4,negative,ads,True,frustration,favour,none,,False,ads:negative;features_ux:positive,gemini-3.5-flash-lite,live-v2
+bsky_1c6d2e3afa397ba0,neutral,content_catalogue,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_1cc23c67610d0183,positive,content_catalogue,True,joy,favour,none,,False,content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+bsky_1d583f786de5cec6,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_1eddffd3320d573e,positive,features_ux,True,joy,favour,none,,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
+bsky_20c595eb7dfadf1d,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_2505daaccf754a71,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_27a712918232d060,positive,content_catalogue,True,joy,favour,none,,False,content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+bsky_293599c9d752055e,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_2fd1780fa8c2f708,neutral,content_catalogue,False,none,not_applicable,none,Apple Podcasts,False,,gemini-3.5-flash-lite,live-v2
+bsky_3028dc0473075c3b,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_3126cc2b26a9ccc0,neutral,features_ux,False,none,neutral,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_32d2559b5f941ef9,negative,features_ux,True,frustration,against,none,,False,features_ux:negative,gemini-3.5-flash-lite,live-v2
+bsky_360d4e6436153e8b,negative,other,True,sadness,against,none,YouTube,False,other:negative,gemini-3.5-flash-lite,live-v2
+bsky_3631db2b0317b58c,neutral,content_catalogue,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_366c237d0a693dd4,neutral,content_catalogue,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_3a1782cff936acc9,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_3baad5c9c470d43d,positive,features_ux,True,joy,favour,none,,False,features_ux:positive,gemini-3.5-flash-lite,live-v2
+bsky_3c23b585cbe906c5,neutral,content_catalogue,False,none,not_applicable,none,Apple,False,,gemini-3.5-flash-lite,live-v2
+bsky_3c936ad6360499e5,positive,content_catalogue,True,joy,favour,none,,False,content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+bsky_3dd8bb5e28c372d4,positive,content_catalogue,True,joy,favour,none,,False,content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+bsky_3e6e841c7fa638cc,neutral,content_catalogue,False,none,not_applicable,none,YouTube,False,,gemini-3.5-flash-lite,live-v2
+bsky_3eaabd77d0c0941a,neutral,pricing,True,none,neutral,buy_or_try,,False,pricing:neutral,gemini-3.5-flash-lite,live-v2
+bsky_3f7b27c7debdf8b7,neutral,content_catalogue,False,none,not_applicable,none,Apple Music,False,,gemini-3.5-flash-lite,live-v2
+bsky_412f44ca5cd00836,neutral,content_catalogue,False,none,not_applicable,none,Youtube,False,,gemini-3.5-flash-lite,live-v2
+bsky_42f472eb4802026a,neutral,content_catalogue,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_441d94ec848d7f62,neutral,content_catalogue,False,none,not_applicable,none,Apple,False,,gemini-3.5-flash-lite,live-v2
+bsky_45b87418dab5208c,neutral,content_catalogue,False,none,not_applicable,none,Apple Podcasts,False,,gemini-3.5-flash-lite,live-v2
