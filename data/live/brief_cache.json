@@ -58,5 +58,45 @@
   ],
   "week_start": "2026-11-30",
   "until": "2026-12-05"
+ },
+ "Spotify|2026-12-07": {
+  "headline": "Spotify Wrapped dominates conversations, sparking humor, amusement, and criticism over algorithmic music profiles.",
+  "bullets": [
+   "Many users shared and joked about their Spotify Wrapped results, including listening ages and musical twins.",
+   "Some people expressed frustration or annoyance with the widespread trend of annual recap features across apps.",
+   "A number of users discussed switching to alternatives like Qobuz or Tidal due to ethical concerns or audio quality."
+  ],
+  "emerging": [
+   {
+    "name": "Spotify Wrapped and Listening Twins",
+    "why": "Users widely posted about their annual Spotify Wrapped summaries, joking about their algorithmic listening age and finding their musical twin."
+   },
+   {
+    "name": "Recap Fatigue",
+    "why": "Users expressed annoyance at the growing trend of end-of-year recap features spreading to non-music apps."
+   }
+  ],
+  "week_start": "2026-12-07",
+  "until": "2026-12-09"
+ },
+ "Apple Music|2026-12-07": {
+  "headline": "Apple Music users celebrate year-end recaps while algorithmic recommendations face scrutiny.",
+  "bullets": [
+   "Users are sharing their Apple Music Replay results, comparing top artists and realizing unusual genres dominated their listening habits.",
+   "Algorithm complaints emerged as users criticized station and infinity features for recommending completely unrelated or unwanted tracks.",
+   "Discussions around artist compensation and platform comparisons resurfaced alongside year-end music reviews."
+  ],
+  "emerging": [
+   {
+    "name": "Replay Accuracy Debate",
+    "why": "Users are actively debating the accuracy and surprising outcomes of their annual Apple Music Replay summaries compared to other services."
+   },
+   {
+    "name": "Algorithm Misfires",
+    "why": "A noticeable volume of complaints highlights strange or unwanted music recommendations appearing in infinite play and station features."
+   }
+  ],
+  "week_start": "2026-12-07",
+  "until": "2026-12-09"
  }
 }
