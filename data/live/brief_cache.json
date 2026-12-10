@@ -98,5 +98,25 @@
   ],
   "week_start": "2026-12-07",
   "until": "2026-12-09"
+ },
+ "Netflix|2026-12-07": {
+  "headline": "Netflix viewers praise documentaries and series adaptations while debating new releases.",
+  "bullets": [
+   "Viewers highly recommend the documentary '14th' on Netflix, calling it powerful, important, and essential viewing.",
+   "Reactions to the new Pride and Prejudice adaptation are mixed, with some praising Olivia Colman's performance while others critique the script and casting.",
+   "Frustration persists around account sign-in changes, rising prices, and perceived drops in overall catalogue quality."
+  ],
+  "emerging": [
+   {
+    "name": "Pride and Prejudice adaptation debate",
+    "why": "Users are actively discussing and split over the creative choices in Netflix's new adaptation of the classic novel."
+   },
+   {
+    "name": "AI usage concerns",
+    "why": "Negative sentiment has emerged regarding Netflix reportedly using AI to alter actor appearances to save money."
+   }
+  ],
+  "week_start": "2026-12-07",
+  "until": "2026-12-10"
  }
 }
