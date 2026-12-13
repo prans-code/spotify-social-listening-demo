@@ -38306,7 +38306,6 @@ bsky_00eb6339ae29c452,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_014f9f336206fc02,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/ca/album/cla... it's a message,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_01f7eee4cd8a90d5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Noveno destello hacia el 24.
 Hoy, la fortaleza: esa calma firme que nos sostiene por dentro y nos recuerda que podemos con todo, sin perder la ternura. 🕯️🤍
 
@@ -38336,6 +38335,8 @@ bsky_0353846fa42bb7c4,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Science & Sorcery
 
 🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_04cd726f61dfddb7,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Full Story:
+https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app",0.0,neutral,news_events,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_05fa9d92f8c942f4,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,https://music.apple.com/be/album/this-is-who-i-am-from-the-day-of-the-jackal/1776591973?i=1776591978,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_06443d441fdfd262,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/hvi...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_0818d5938a7e81b1,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/tra...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
@@ -38345,11 +38346,11 @@ and the mix is FANTASTIC
 
 war pigs to this day the heaviest song i've ever heard",0.5913,positive,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
 bsky_0a9c9e81be54cef9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/artist/ba...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_0c0a077e3fe4db7b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,sade album healings this saturday lunch time,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0cff3d4c86a69b24,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"this is actually quite lovely
+music.apple.com/us/album/cal...",0.624,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_0d50ce621cd174b2,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Try imaginging a place 
 
 music.apple.com/ca/album/she...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_0dcacf10e07b8495,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Apple Music is very much not good for this imo so I’ve been listening more to what ppl post on here tbh,-0.3959,negative,product_quality,True,negative,gemini,disappointment,against,switch,,False,product_quality:negative
 bsky_0f0838c242670ad2,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,It is encouraging that some of the particular foibles of the iTunes/Apple Music UI can't even be explained by the giant LLMs in the sky.,0.5267,positive,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
 bsky_0f80efa4d73dc825,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"If you don't know the musician who trades as The Divine Comedy, you are missing out. Here's his lovely holiday song which I've just discovered.
 music.apple.com/ca/album/all...",0.886,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
@@ -38424,26 +38425,6 @@ bsky_18bcfd52dea17d13,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 bsky_19ed5ad7cba8d3e6,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Positive or negative?  It may be about a serial killer? ¯\_(ツ)_/¯
  
 music.apple.com/us/album/no-...",-0.6966,negative,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
-bsky_1a6741e5ae43f22b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕔 5:08 am
-
-🎵 Blow Up The Pokies
-🧑‍🎤 The Whitlams
-💿 Love This City
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_1b5e25813827ad69,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕤 9:48 pm
-
-🎵 Evil Eye
-🧑‍🎤 Fu Manchu
-💿 The Action Is Go
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",-0.8779,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_1b5e3ae80fc2b705,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕝 2:34 pm
 
@@ -38452,7 +38433,17 @@ bsky_1b5e3ae80fc2b705,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Owelu Dreamhouse
 
 🎧 Apple Music / YouTube Music",-0.25,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_1de3e6a6074ca8fb,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/sum...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1e7f8291bf34b5c8,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,shoutout to whoever complied a playlist of all the music from Skins on apple music (its like 9hrs long),0.3612,positive,content_catalogue,True,positive,gemini,gratitude,favour,none,,False,content_catalogue:positive
+bsky_20a48929753aea8f,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕙 10:08 am
+
+🎵 Superstar
+🧑‍🎤 Lupe Fiasco
+💿 The Cool
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.25,negative,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_22a6e56896ccd07a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕠 5:38 am
 
@@ -38495,28 +38486,15 @@ bsky_2ac28feaafcd650c,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_2b05d6a5af8a967d,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕡 6:56 am
-
-🎵 Steady On
-🧑‍🎤 The Abstrakts
-
-🎧 Apple Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_2b90e12613f1a5a3,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,what is with aniplex and giving chiwa saito perfect pop songs dawg: this thing is excellently produced (with exquisite bass and guitar production) and I just found this out of nowhere as a character song,0.8807,positive,content_catalogue,True,positive,gemini,joy,not_applicable,none,,False,content_catalogue:positive
+bsky_2bc25ccd42791b2d,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"huge missed opportunity to not drop this during a dre'quan quest in ch.3/4
+
+music.apple.com/us/album/boo...",0.5739,positive,content_catalogue,True,negative,gemini,disappointment,neutral,none,,False,content_catalogue:negative
 bsky_2ce5e152004c800f,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/out...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_2e90e51f5e749818,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,i still cannot ever find the apple music icon on any of my devices i would love to have a conversation with the people who made this decision,0.6369,positive,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
 bsky_2fb0b35b6f46dde9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,i need remember what i’m alive for,0.3818,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_308c668be12ec557,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/com...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_30a281ccd33889cb,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"TONIGHT LIVE 🔥 U MY LUV (Yacht Club Remix) OUT NOW worldwide 🌍 Pull up, hear it live, and turn viewers into family. Buy it on Apple Music + Bandcamp, stream it everywhere. Black Life Album Vol.1 out now. Life Music, global based in California. #KphuShameer #UMYLUV #LifeMusic #BlackLifeAlbumVol1",-0.34,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_31579d31e6ed5b09,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕐 1:04 pm
-
-🎵 Walking Wounded
-🧑‍🎤 Everything But The Girl
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3501ba6c16d7b2f0,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"🎧 Top Songs: All I Want for Christmas Is You
 Hype Score 100/100. New on Apple Music Top Songs today.",0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_367afab5dfa5ca26,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/ca/album/ang... makes me cry cry crumble,-0.7351,negative,content_catalogue,True,positive,gemini,sadness,favour,none,,False,content_catalogue:positive
@@ -38564,6 +38542,7 @@ bsky_3bc878d46bcf223e,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music
 
 📝 Lyrics",-0.1779,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3d6d8244c12bcfd6,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/flo...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3e643ba7237ae718,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕟 4:30 am
 
@@ -38585,6 +38564,14 @@ bsky_3fda2fb6a84defb8,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3fdd29bfdd7e65bf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Also a good reminder that this entire album is great and Gotye is a phenomenal talent.,0.8689,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4489c9b206a68777,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕗 8:19 am
+
+🎵 Can't Stand It
+🧑‍🎤 Wilco
+💿 Summer Teeth
+
+🎧 Apple Music / YouTube Music",0.2263,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_44dafc3d9298ba24,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,croatian amor - in aikulla: i SWEAR the opening synth is riffing on tim hecker's song of the highwire shrimper. anyway this is surprisingly UKG which isn't what i particularly have heard from this project before. it's a little slight but pretty good. songport.link/t/croatian-a...,0.8616,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_467ece8838600439,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕜 12:37 am
@@ -38604,12 +38591,6 @@ bsky_470dd8c1010fee08,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 
 🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_4a3a30fa5b60b890,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,i still need to settle on a music app. tidal is missing too many of my favorite songs. apple music actively fights your attempts to use it if you dont have an ios device. youtube music just has a terrible user interface.,-0.4019,negative,features_ux,True,negative,gemini,frustration,against,switch,Tidal,False,content_catalogue:negative;features_ux:negative
-bsky_4b468f1327599f52,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"I appreciate that Apple Music added a karaoke mode at some point. 
-
-I just wish they had more of my weirdo songs in there. 
-
-They’ve got a decent track record of Rilo Kiley and TMBG. Maybe 40%.",0.3262,positive,content_catalogue,True,neutral,gemini,gratitude,favour,none,,False,features_ux:positive;content_catalogue:neutral
-bsky_4c4a40bc799bf517,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,this might be the song with the craziest real good music to extremely embarrassing lyrics ratio,-0.0498,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_4d5cfbd4ffa17aa9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕤 9:30 pm
 
@@ -38678,7 +38659,6 @@ bsky_5f554c4ab8d66288,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_6057ceb490cd9aaa,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Listening to a few @[user] albums on Apple Music. Great FUNNY music!,0.8412,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_62dbd9fdc85b8829,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕑 2:08 am
 
@@ -38689,6 +38669,9 @@ bsky_62dbd9fdc85b8829,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",-0.296,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_64866ccf74ade830,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Love of this country is based on nothing but the fear of living somewhere worse / And gratitude shouldn't be the reaction to someone else being slaughtered first
+
+music.apple.com/us/album/the...",0.7463,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_67e3b1984274ce0c,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Time’s “Person of the Year” is a fucking thief. Artists are out there pouring their hearts into their work and Amodei Hoovers it up and sells it without a second thought. Dylan nailed it, 
 “Steal a little and they throw you in jail
 Steal a lot and they make you king”
@@ -38714,26 +38697,20 @@ bsky_6ade11d840174d37,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🧑‍🎤 Jamie Hutchings
 
 🎧 Apple Music / YouTube Music",0.5574,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_6c0c70c48892e2e1,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕟 4:47 am
-
-🎵 IN THE NAME OF YOUR LOVE
-🧑‍🎤 Telenova
-💿 The Warning
-
-🌱 Triple J Unearthed
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.5473,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_6cef77895b643a11,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"This live version of this song is fucking siiiiiiiiick. Good grief, Rachel.
 
 music.apple.com/us/album/the...",-0.0735,negative,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
 bsky_7128341e334c165c,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,do I really need to pay for another month of Apple Music to get access to my playlists and move them to another streaming service? This is extortion!,-0.2396,negative,pricing,True,negative,gemini,frustration,against,cancel,,False,pricing:negative
 bsky_71aee31941608959,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Since this is my first year having Apple Music (or any streaming service of any kind), I am horrified to learn that they keep track of what I listen to and want to give me a recap. Mostly horrifying because I use streaming to listen to the same 20 or so songs over and over.",-0.5423,negative,features_ux,True,negative,gemini,surprise,against,none,,False,features_ux:negative
-bsky_72697d82c03823e5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/gee...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_72bedce60415f355,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,This album goes hard,-0.1027,negative,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_72bf98eba326f9ff,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/hoo...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_76ea42f4cfa7719a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕘 9:24 am
+
+🎵 El Corazon
+🧑‍🎤 Ezra Collective
+💿 Here Because Of Hope
+
+🎧 Apple Music / YouTube Music",0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_790c3ca7249fd662,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Featured on @[user]: ""Apple Music + Last.fm: The Comprehensive Scrobbling Guide""
 
 @[user] is awarded 3 nerd points, and has 22 points all time on the Nerdboard.",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
@@ -38748,6 +38725,7 @@ bsky_79d978d6bd073152,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 
 📝 Lyrics",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_7a6e6be1dc423481,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,... i see larry has dropped some new new.,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_7c406e00a2a9c0ea,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Los sabores de los días de diciembre - music.apple.com/us/album/can...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_7c93d83533980a95,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Apple Music Charts - #NCT
 Dec. 11, 2026
 Worldwide Albums
@@ -38760,14 +38738,9 @@ bsky_7c9b52a090f7bfe0,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 bsky_7d6bad7bc27ab37b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Pardon my tits and makeup.
 
 music.apple.com/us/album/dee...",0.1027,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_819eb9190bb60b79,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕣 8:44 pm
+bsky_7e39beb09036a65b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"“Also, CD sound is fuller, richer than the tinny bit rates of streaming. Sometimes audio quality matters. I mean, you claim to be a Steely Dan freak but you’re streaming Aja on your phone? Drink your big black cow and get outta here.”
 
-🎵 One More Time (The Sunshine Song)
-🧑‍🎤 Groove Terminator
-💿 Road Kill
-
-🎧 Apple Music / YouTube Music",-0.3041,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+Not linking this dreck. Nobody wants to write anymore.",0.0772,positive,product_quality,True,negative,gemini,frustration,neutral,none,,False,product_quality:negative
 bsky_81b527e3caa2f046,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕠 5:55 am
 
@@ -38776,16 +38749,6 @@ bsky_81b527e3caa2f046,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 1000 Forms Of Fear
 
 🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.25,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_82b1ac5e653166f7,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕖 7:18 am
-
-🎵 Norway
-🧑‍🎤 Beach House
-💿 Teen Dream
-
-🎧 Apple Music
 
 📝 Lyrics",0.25,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_831dc85b21cae963,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/swi...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
@@ -38798,7 +38761,6 @@ bsky_8389fd0432dcbeb5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 
 🎧 Apple Music / YouTube Music",-0.7003,negative,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_84a400900cc022cf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Belt loops,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_8635b855faae6711,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/ca/album/lon...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_88dd6ccd39703537,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"For anybody who’s had their fill of picture-perfect Christmas music, here’s “Old One’s Home” from Cliff Potts & the AI Rebellion. Find it on Spotify, YouTube Music, and Apple Music.",-0.128,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,Spotify,False,content_catalogue:neutral
 bsky_89f23c2373b75459,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕝 2:47 am
@@ -38808,6 +38770,9 @@ bsky_89f23c2373b75459,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Something Greater
 
 🎧 Apple Music / YouTube Music",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_8a5a9aa95fdbd7e7,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"It’s phony rock ‘n’ roll!
+
+music.apple.com/us/album/see...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_8b51570863f8e319,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕤 9:44 pm
 
@@ -38818,9 +38783,14 @@ bsky_8b51570863f8e319,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music
 
 📝 Lyrics",0.0772,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_9083a58c26082642,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"☕️🎸💦💨❄️ 
-music.apple.com/us/album/rev...
-#MusicSky #music #rock #Beatles",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8ba76e376c20697f,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,I AM HYPE!!! 🔥🔥🔥🔥,-0.8582,negative,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
+bsky_8e66c129f5bf18ff,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Sublime,0.0,neutral,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_90443c0eeceae17e,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"All I Want for Christmas Is You by Mariah Carey has landed #1 at 18 gates — #1 on Apple Music in 18 countries.
+Top 25 in 35 countries · Dec 12, 2026
+
+🇺🇸 🇨🇦 🇮🇪 🇩🇪 🇳🇱 🇧🇪 🇨🇭 🇦🇹 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇸🇮 🇱🇹 🇦🇪 🇦🇺 🇳🇿
+
+soundborders.com/song/585972803 #MusicCharts",0.2732,positive,news_events,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_96b98728a2ad15fc,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕜 1:58 am
 
@@ -38840,6 +38810,7 @@ bsky_99050d9db77140c2,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_9aa6433f2cfbcfe2,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,So good to me. Alfos. 🏠,0.4927,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_9b8bc9a2c8a62b3b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Your screenshot is 1:20.60~1:38.00 of License: 2 Kills.
 
 By the way, Apple Music still only offers lossy downloads but the underlying files for this release are lossless and are presented as such for streaming, and it's possible to retrieve that data, so Ototoy wasn't the only possible source.",-0.431,negative,product_quality,True,negative,gemini,none,neutral,none,Ototoy,False,product_quality:negative
@@ -38858,6 +38829,9 @@ bsky_9c9b99f3fdcffa56,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 📝 Lyrics",0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_9cb4773a9156434c,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/ete...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9ddae71a5762678a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Apple Music music.apple.com/us/album/u-m... Bandcamp $2 kphushameer.bandcamp.com/track/u-my-l...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,Bandcamp,False,
+bsky_9de2c58e120ff395,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Where’s Brother Jay? ✊🏾
+
+music.apple.com/us/album/hee...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9ea38d386247259a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/pil...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_a285406cef5de4e3,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/jac...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_a38b49b2ee731c03,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Don’t you know it!
@@ -38875,7 +38849,6 @@ You always find some kind words for a stranger
 I wish that you could find some for yourself, ah, ah
 You claw yourself apart in private moments
 And over bruises you put plasters on",0.7269,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_a75c5153194482b5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"mike - mt. misery: shit you're ALWAYS gonna have a good time with a MIKE single. this kind of rap music is really consistently good, and i like him more than earl at this point so... songport.link/t/mike-mt-mi...",0.0717,positive,content_catalogue,True,positive,gemini,excitement,favour,none,earl,False,content_catalogue:positive
 bsky_aa34a2542aeadf32,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕗 8:02 pm
 
@@ -38894,23 +38867,24 @@ bsky_ab60f2843ac31a68,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Enema Of The State
 
 🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ab83d6dafd504d9e,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/inc...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_ad208c6ce45de864,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"…
 10. Altar Stone - Alex Cline, Aina Kemanis, Jeff Gauthier, Hank Roberts, Wayne Peet, Eric Essen, & Nels Cline
 11. Slopes - Wolfgang Muthspiel, Lionel Loueke, & Linda May Oh
 12. Prelude to a Kiss - Dollar Bramd & Sathima Bea Benjamin
 13. Fantasia Nr. 1 - Brian Marsella, Jorge Roeder, & Ches Smith
 …",0.4215,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_ad5663a9cfd06a95,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕔 5:18 am
+bsky_af34d18621bab573,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,This is great.,0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b1caac9d21098fb0,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕥 10:31 am
 
-🎵 4 Degrees
-🧑‍🎤 ANOHNI
-💿 HOPELESSNESS
+🎵 So Says I
+🧑‍🎤 The Shins
+💿 Chutes Too Narrow
 
 🎧 Apple Music / YouTube Music
 
-📝 Lyrics",-0.7034,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_af34d18621bab573,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,This is great.,0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_b1e658be973c12b9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"music.apple.com/us/music-vid...
 so-weet!",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_b2d2f6f4d7cfbd24,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
@@ -38964,6 +38938,9 @@ bsky_b7dcd1725ad447c5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b89f3b9556173f58,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Behind door no. 12 of #DecemberDopamine advent calendar is an excuse to relax with tea (or whatever drink you like) and some music
+
+link to playlist: open.spotify.com/playlist/4EJ...",0.6908,positive,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
 bsky_b8f0a156494ea3bf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/dan...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_b9ee542e52c4b1c6,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"I had no sense to change my ways 
 
@@ -38985,7 +38962,6 @@ bsky_bc3f1c03f2434a8d,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Take Me As I Am
 
 🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_bdb16a4f38dadfbf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"No, I don’t know why this live version, from the Albert Hall in October this year, just had me immediately crying like a small child… just absolutely flawless in every way",0.4576,positive,content_catalogue,True,positive,gemini,sadness,favour,none,,False,content_catalogue:positive
 bsky_bfb2156d23d8b7a0,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"music.apple.com/us/album/you...
 No kidding",-0.0762,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c067b83236bcea83,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
@@ -39008,6 +38984,7 @@ bsky_c08ad7475df98614,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🌱 Triple J Unearthed
 
 🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c219f54537e1be18,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"surprisingly, it is pinegrove season right now",0.296,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c25f9cff53ae4c66,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕔 5:28 am
 
@@ -39016,6 +38993,15 @@ bsky_c25f9cff53ae4c66,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 THIS MUSIC MAY CONTAIN HOPE.
 
 🎧 Apple Music / YouTube Music",0.5622,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c3a2eb808c80b0b1,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕘 9:15 am
+
+🎵 Other Way
+🧑‍🎤 jayteehazard
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c3c7675d4ff8573e,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying #NP
 Kraftwerk ~ ‘Autobahn’
 Philips Records (1974)
@@ -39031,6 +39017,7 @@ bsky_c3cd1bca23cfbeb5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c3f554d6784232e5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,the Garota de Ipanema interpolation is just very delicious,0.6115,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c49743aa78291fd4,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/a-b...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c4ba1192ae2928bf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕚 11:07 am
@@ -39042,16 +39029,7 @@ bsky_c4ba1192ae2928bf,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_c66ce7c317eb254f,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕔 5:00 am
-
-🎵 Wishing Bone
-🧑‍🎤 Freak Slug
-💿 Amulet
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",-0.25,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c5dad57a469e7432,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/ca/album/you...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c760abfa5bd156b9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕞 3:41 pm
 
@@ -39082,17 +39060,8 @@ bsky_c8163f932cb285cd,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c8be5b1618d2d060,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,good night my loves ❣️,0.8957,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c92f27100ac887c5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/mat...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_cac436108df9aca1,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕡 6:30 pm
-
-🎵 Summer Clothes
-🧑‍🎤 Michael Kiwanuka
-💿 FUDGE
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_cd3294e5c3117dd9,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕘 9:12 pm
 
@@ -39127,17 +39096,8 @@ bsky_d296cdfab69a1714,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d29bdbe6c04aba34,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,1972,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_d2af1b5c74afd32a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,🔥🔥🔥🔥,-0.8225,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_d34664f871de3303,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕐 1:26 pm
-
-🎵 The Hardest Thing
-🧑‍🎤 Julia Jacklin
-💿 The Gem
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_d43001fb728c9e55,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Forever Love (Remix) by JA Jax now out!!
 🎶🎵
 Check it out!",0.7249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
@@ -39159,9 +39119,15 @@ Steven Wilson
 #MusicChallenge
 #Top26of2026
 15 not ranked",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d988e1c0b6be6296,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕘 9:11 am
+
+🎵 Ain't Nuthin' But A She Thing
+🧑‍🎤 Salt-N-Pepa
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_d9932d4c92eac82a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/som...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_dbb96ac9d94cc111,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/hyp...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_dc3f23049c282e38,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/lad...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_dcbfa4a72fbf3825,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"And since this movie is for kids, I made a clean version of the playlist too! 🪄",0.4574,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_de9155350c0bbb2a,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/pea...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_deec0e35173ee66b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
@@ -39172,16 +39138,6 @@ bsky_deec0e35173ee66b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 💿 Freedom Tower – No Wave Dance Party 2015
 
 🎧 Apple Music / YouTube Music",0.6908,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e0bcf5b77b9445bd,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕜 1:52 pm
-
-🎵 Balcony
-🧑‍🎤 Eliza Hull
-💿 You'd Think We'd Be Used To Change By Now
-
-🌱 Triple J Unearthed
-
-🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_e2b03b323f8a3716,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,listen.ambiqo.nl/de-we-found-...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_e44fe7ab24c44b46,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"ELEGANT 🗣️ DANGEROUS 🗣️
 
@@ -39197,16 +39153,6 @@ bsky_e71a32efbdf4b4d6,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",-0.296,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e85a4e48f1e74c8c,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"guys let's feel sad and awful together 😍
-music.apple.com/us/album/you...",-0.4767,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e8fa50857549e925,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕗 8:14 pm
-
-🎵 This Boy's In Love
-🧑‍🎤 The Presets
-💿 Apocalypso
-
-🎧 Apple Music",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_ea711ba23bdff167,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,i went back to wired headphones,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_ecf8cf660b323000,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"📱 Hiring: iPhone Video Recorder (India)
 
@@ -39217,14 +39163,16 @@ Film 3+ min Hindi chat/music clips (up to 10 tasks) at micro1 (200 roles).
 
 Apply 👇
 jobs.micro1.ai/post/c79730d...",-0.1027,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ed47be8cf48909de,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowListening
+
+Pergolesi
+Stabat Mater
+Manahan/Blaze/Florilegium
+
+music.apple.com/au/album/per...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_edcb097f7e4bc590,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/hey...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_ee7459284a020321,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,I don’t want to do this anymore,0.0772,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_ef26c4f028834d6b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"…
-5. Poème suspendu (1.9.0.4) - Philippe Mouratoglou
-6. Every Color You Are - David Sylvain & Robert Fripp
-7. I’ll Take That Applause - Protomartyr
-8. The Warm Crept Out (A Leuven Carillon) - Shovel Dance Collective
-9. Chirping into the twilight hours - Zeynep Toraman
-…",0.5719,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_eec8f0425cb6617d,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,🤯 music.apple.com/us/album/not...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_f0611adbdb4c49c5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕜 1:47 pm
 
@@ -39239,19 +39187,16 @@ bsky_f0611adbdb4c49c5,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 bsky_f2122a3d73764aa2,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,Horny Christmas songs are great.,0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_f376ba5ee1d1aa29,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/ca/album/lan...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_f462a8f9079a36f3,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,music.apple.com/us/album/joh...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_f777a11b7734796d,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
-🕦 11:44 am
-
-🎵 Fever Of The Mind
-🧑‍🎤 Clap Your Hands Say Yeah
-💿 Burned
-
-🎧 Apple Music / YouTube Music
-
-📝 Lyrics",0.296,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
 bsky_f80c5a89245adf5f,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Coffee shop coding to this
 
 music.apple.com/gb/album/arp...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_fa37c2c4ee464758,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕢 7:43 am
+
+🎵 At Home
+🧑‍🎤 English Lit
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_fa6039a296f1f918,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"Not Groove Coverage 
 God is a Girl 
 music.apple.com/us/album/god... #musicsky #nowplaying",-0.2057,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
@@ -39287,6 +39232,16 @@ bsky_fd50e64a219e5d83,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 🎧 Apple Music / YouTube Music
 
 📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_fd86dd21c07d71e7,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
+🕙 10:06 am
+
+🎵 Young And Dumb
+🧑‍🎤 Everything But The Girl
+💿 Blue Reservoir
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.2846,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_fdb590e567eb2152,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"#NowPlaying
 🕤 9:57 pm
 
@@ -39302,15 +39257,1040 @@ bsky_fdb590e567eb2152,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"
 bsky_fef0face0fc1e52b,Apple Music,bluesky,bluesky,apple music,2026-12-12,False,"oh my god what a treat to watch for the first time, and yes. Absolutely an utter masterpiece
 
 Actually my li’l crying jag yesterday kicked off when “shuffle all” threw me the My Morning Jacket cover of “Our World” lmao 😅",0.9377,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-yt_4db1f38b0bc7a6de,Apple Music,youtube,youtube,apple music vs spotify,2026-12-12,False,"acho o app do apple music otimo o audio ótimio tbm, mas o algoritmo pessimo, tentei usar e ficaram me jogando um monte de artista esquisito com umas musicas muito nada a ver, tinha q garimpar para vir alguém que eu conhecia, ai tive que desistir dele msm.",0.0,neutral,features_ux,True,negative,gemini,frustration,against,cancel,,False,features_ux:positive;product_quality:positive;features_ux:negative
-yt_628ad16ccb880f0a,Apple Music,youtube,youtube,apple music vs spotify,2026-12-12,False,"Eu parei de usar o Apple Music em novembro. Voltei pro Spotify pois tenho plano familiar. 
+yt_c7f6d31913b0b3a3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-12,False,"Sempre fui apaixonado pelo Spotify, mas sinto que o design dele está melhorando MUITO DEVAGAR. Uma coisa que sempre comentei com meus amigos é que sinto falta de um design mais claro, ou de um modo branco dentro do aplicativo. Essa é praticamente a única crítica que tenho ao Spotify. Acredito que, se tivesse uma versão branca, ficaria LINDO demais.
 
-O lance do áudio em Dolby Atmos mais baixo é pq a música sai do Estéreo (2 canais) para Atmos (Multicanal) e aí em fones de ouvido (que é obviamente estéreo) ele tenta virtualizar e fica péssimo. Mas ouvindo numa Soundbar ou Home Theater Atmos você percebe a espacialidade, a voz do cantor vindo de um lado, os efeitos e batidas de fundo vindo de outro. Mas é algo bem específico mesmo, no fone na academia, melhor ir de estéreo. 
+Já tentei usar Apple Music, YouTube Music, Deezer e até aquele da Bey, mas sempre volto para o Spotify por conta do excelente algoritmo que o aplicativo tem.
 
-Mas a questão da qualidade de áudio é melhor sim no Apple Music! O Spotify NÃO TEM MÚSICA EM ALTA RESOLUÇÃO. Pelo menos não foi lançado no Brasil. E acho que isso é péssimo pq isso faria muitaaaa diferença a favor do Spotify. 
+Uma coisa boa de pontuar também é que, com o Spotify, você consegue reproduzir músicas não só na Alexa, mas também simultaneamente no PC e na TV. Enquanto isso, no Apple Music, você acaba ficando TOTALMENTE dependente dos produtos da Apple, como a Apple TV.
 
-Gosto das Rádios do Apple Music. Pois as vezes quero sair da minha bolha musical e as rádios (com radialista e comentários e entrevistas e vinhetas) me ajudam a ampliar meus gostos. E se você está sozinho, é uma ótima companhia tb. E eu AMO rádio, então às vezes gosto mto de ouvir um programa com Pessoas reais e até entrevistas de artistas. 
+Eu adoro o design do Apple Music por ter uma versão clara, mas o algoritmo do Spotify, a qualidade e todo o rolê social de amigos e seguidores me prendem muito.
 
-Enfim amo os dois, mas agora infelizmente só tô podendo ficar no Spotify, que tem funcionalidade imbatível, algoritmo maravilhoso (Peca em forçar sempre algumas músicas, as vezes irrita). 
-Apple Music tem qualidade e features de NICHO, pra quem tem produtos Apple, então eh mto fechado.",-0.6588,negative,product_quality,True,positive,gemini,joy,favour,cancel,Spotify,False,product_quality:positive;features_ux:positive
-yt_e893d1ada50d9523,Apple Music,youtube,youtube,apple music vs spotify,2026-12-12,False,"Tem uma coisa que quase ninguém fala nesses comparativos entre Apple Music e Spotify, quando se fala em qualidade sonora: Apple Digital Masters. Pra mim o Apple Music sempre soou melhor no fone Bluetooth, mesmo com lossless e Dolby Atmos desativado. Acredito que muito dessa percepção se deve a esse programa, que o spotify não possui. Quem tiver interesse, pesquise sobre.",-0.296,negative,product_quality,True,positive,gemini,none,favour,none,Spotify,False,product_quality:positive
+O Spoti segue sendo o reizinho quando se trata de música.",-0.5267,negative,features_ux,True,neutral,gemini,none,neutral,none,Spotify,False,features_ux:positive;features_ux:negative
+bsky_000abd4c86532876,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Music video, couple years ago in LA. My spruce-top Godin Multiac Nylon guitar acoustically. My arrangement of an old Christmas Song ""I Wonder As I Wander."" My Gershwin-esque arrangement! First Installment of “Holly Happy Daze!” Listen with Apple EarPods (or better).
+drive.google.com/file/d/1M2kO...",0.8011,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_02a2660c36300ca3,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕛 12:26 am
+
+🎵 Backseat Driver
+🧑‍🎤 Jordie Lane
+💿 Habitual
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_037f9f8fd6a76749,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:00 am
+
+🎵 Love Is Mystical
+🧑‍🎤 Cold War Kids
+💿 LA Divine
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5994,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_03b89809bcd0f339,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 12:49 am
+
+🎵 In the Aeroplane Over the Sea
+🧑‍🎤 Neutral Milk Hotel
+💿 In The Aeroplane Over The Sea
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_05587a176e9e1960,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:45 pm
+
+🎵 I Wish
+🧑‍🎤 Julia Jacklin
+💿 The Gem
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.4019,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_05f28470bc8877f4,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:27 pm
+
+🎵 Lovertits
+🧑‍🎤 Peaches
+💿 The Teaches Of Peaches
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_05f764a100460211,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Okay also it appears Apple Music has stopped showing me my playlist stats
+
+Mate I wanna see how big my Polyjamorous playlist it",0.0,neutral,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_0787043773a3d97d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Another superstar coming…
+
+Wow!!! 
+
+It doesn’t get better!!!
+
+music.apple.com/us/album/par...",0.8346,positive,content_catalogue,True,positive,gemini,excitement,favour,recommend,,False,content_catalogue:positive
+bsky_0797dad192c3e645,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Never change, Apple Music",0.0,neutral,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_07e4b65038542bf8,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:38 pm
+
+🎵 Mulberry
+🧑‍🎤 Body Type
+💿 Tally
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0a2281f3a765da4c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:34 pm
+
+🎵 Fever Of The Mind
+🧑‍🎤 Clap Your Hands Say Yeah
+💿 Burned
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.296,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_0a6aea5b2a603563,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/clo... = This song is basically “Tricky” expanded to 15 minutes lmao,0.5994,positive,content_catalogue,True,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+bsky_0b8f9826ff70a762,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Cain Culto's CULTO is so fucking good.,0.5379,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0cba1b79f4713a07,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕓 4:17 am
+
+🎵 Baby
+🧑‍🎤 Robbie Miller
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_0eff37c3667f030e,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,10 yrs 🥲,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_10313c8b57787c55,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Und auf nem japanischen Weihnachtsmarkt gab’s erst mal Trance Musik xD
+
+music.apple.com/de/album/%E8...",0.5859,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1169cd868b75af81,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"That’s a wrap, on my Apple Music listening history for 2026 🎶🎶🎄🎄🤩🤩🥰 #AppleMusic #MusicHistory",0.8074,positive,features_ux,True,positive,gemini,excitement,favour,none,,False,features_ux:positive
+bsky_14cd7f581f0d49cc,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Tems continues to put African music on the global stage! 🌍🔥
+
+She's topping Apple Music's African streaming chart for 2026.
+
+What is your favourite Tems song?
+
+Read more: joemaccollections.wordpress.com?p=612
+
+#Tems #Afrobeats #AfricanMusic",-0.4682,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1548ea59bffe5213,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,soundcloud.com/skrillex/skr...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,SoundCloud,False,
+bsky_15562f13c0c1c6ce,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,i really adore them music.apple.com/us/album/lan...,0.5984,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_15c44e140fd8584c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Great new Christmas album by Bryan Adams and friends. Very Canadian vibe!! 🇨🇦 🎄 
+
+music.apple.com/ca/album/a-g...",0.8309,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_15f26a69f140eae9,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,go look at my last.fm if you wanna see me listening to mainstream stuff lol (connected apple music to it),0.4215,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_162d61fdc8783008,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,this is the playlist music.apple.com/us/playlist/...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_17c26ef61ac210ff,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Thank you for wanting to hear it!@[user] 
+
+YouTube Music is probably easiest (even though Apple Music wins on audio-fidelity.
+
+music.youtube.com/watch?v=WLw6...",0.8516,positive,product_quality,True,positive,gemini,gratitude,favour,none,YouTube Music,False,product_quality:positive
+bsky_18df029e9d7e4470,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Crucial Track for December 12, 2026
+
+""Day Glow"" by Chalk Hands
+
+Listen on Apple Music
+
+Your browser does not support the audio element.
+
+I’ve been loving this song lately.
+
+https://www.crucialtracks.org/profile/mbjones/20261212",0.3903,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_1a1d07f1faae2d03,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕒 3:24 am
+
+🎵 Fuel
+🧑‍🎤 Metallica
+💿 Reload
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1b78c0be343ea405,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:58 am
+
+🎵 Angels
+🧑‍🎤 Chance The Rapper
+💿 Colouring Book
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.25,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1b9c7cbb15032425,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Good Morning.
+Rise & Shine!!✨ 
+
+music.apple.com/us/album/dar...",0.6988,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1c730bbce1c7afe7,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,#Musicsky A dreadzone Sunday I reckon ! 👌 music.apple.com/gb/album/bla...,0.7525,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1cf5b7d595844717,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/set...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_220a991954db4e0b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:12 am
+
+🎵 Date With The Night
+🧑‍🎤 Yeah Yeah Yeahs
+💿 Fever To Tell
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5267,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_24021dc28b8810c7,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Currently listening to ‘Virtual Leisure’ by Anat Ben-David - Bandcamp bit.ly/4jS8rvr Apple Music bit.ly/4lJl5PI Spotify bit.ly/4jLRDWy #music 
+
+Live performance and interview on the #HelloGoodbyeShow on @[user] bit.ly/3WrcxTm #radio",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_244848cd2d74466f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,🎪 配信スタート！🇯🇵「ひとつのテントの下で」— Under One Tentの日本語版がSpotifyとApple Musicに登場！▶️ news.aicircus.ai/music-japanese 🎧 open.spotify.com/album/2fHSaE...,0.34,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_24bdcb53e96f245d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕑 2:11 am
+
+🎵 Easy Love
+🧑‍🎤 MSTRKRFT
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.7964,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_268b8e74297cad9c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"top five christmas song for me
+
+from atlantic to pacific
+gee the traffic is terrific music.apple.com/us/album/the...",0.5994,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_28c1fb3bca25c20a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"🎪 अब लाइव है! 🇮🇳 ""एक ही तंबू के नीचे"" — Under One Tent का हिंदी संस्करण अब Spotify और Apple Music पर! ▶️ news.aicircus.ai/music-hindi 🎧 open.spotify.com/album/2AvsFi...",0.4559,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_29171335be50029f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/eve...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_29942bdd1fce117b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"A MOMENT!
+
+I woke up to pee, starting scrolling, saw the release, but couldn't download it because at the time my hotspot was my main internet and Apple Music didn't let you download on cell service.
+
+Went upstairs to the homies 3rd floor apartment and sat outside his door to connect to wifi! lol",0.6467,positive,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_29c3d3199cde6269,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Absolute classic. I got the 30th anniversary #Vinyl a couple of years ago at a gig - also my first encounter with them back in the day. (Off the tits era, as you say 😱🤣).  This has just popped up now 😂.... music.apple.com/gb/album/fig...",-0.1531,negative,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_2aa15960b04d68df,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕐 1:14 am
+
+🎵 Drift
+🧑‍🎤 Bonobo
+💿 Distance In Static
+
+🎧 Apple Music / YouTube Music",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_2b08602ac0235a00,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,i adore this jimmy eat world version of last christmas music.apple.com/us/album/las...,0.5574,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_2fb772a71b1e6d4c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/th/album/im-...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_30c2530cebe248e4,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Morning joy music.apple.com/us/album/get...,0.5859,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_3245f9a26cf1b1ca,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/inv...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_324d9db8615136f2,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,#Musicsky for sure Martin! Still shuffling...😱😂 music.apple.com/gb/album/wak...,-0.2244,negative,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_32d07347e3527633,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Tonight’s jam…
+
+music.apple.com/us/album/liv...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_33fb77a8fb8a3f81,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"‎Reflections
+
+Chanticleer
+
+1997
+
+music.apple.com/us/album/ref...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3590c207f4b5a36f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/de/album/sta...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_368c92e7ebdf3bfd,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕑 2:27 am
+
+🎵 Everybody Scream
+🧑‍🎤 Florence + The Machine
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.4019,negative,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_36a5cdd9c1ee3dd7,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"One of the best dancepop songs from this year. 
+
+music.apple.com/us/album/hea...",0.6369,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_38a76911fce4cd84,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/artist/in...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3ae2526ae672fe66,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕥 10:47 pm
+
+🎵 Won't Be Heavy
+🧑‍🎤 Josh Pyke
+💿 Kingdom Within
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_3b68d312a7fc92a9,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕚 11:03 am
+
+🎵 Rocket
+🧑‍🎤 The Cat Empire
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_3b72d288127ff31d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕚 11:23 am
+
+🎵 Flood (Dream Edition)
+🧑‍🎤 PVA
+💿 A Dream Like This
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.6705,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_3c1ec3437701d9e6,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕦 11:49 pm
+
+🎵 big freak
+🧑‍🎤 Middle Kids
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.4404,negative,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_3d5c2794e6d2b079,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Wake me up when AI starts making Sharon Apple music.
+youtu.be/s1Ar7eE91cY?...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3fee79ed5c83812f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"“Ten minutes’ drive, a world away.”
+
+Five Miles · My new single is out 18 December on Spotify and Apple Music.
+
+#FiveMiles #HeinVisser #SynthPop #NewMusic",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
+bsky_40bca33452593630,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕓 4:05 pm
+
+🎵 This Is Love
+🧑‍🎤 PJ Harvey
+💿 Stories From The City, Stories From The Sea
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_4154245cc7158d3b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/opi... this band is fuckin good,0.4927,positive,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
+bsky_4245624913e34b9c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:30 pm
+
+🎵 So Much For The Afterglow
+🧑‍🎤 Everclear
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,YouTube Music,False,
+bsky_4282c0114ef36283,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:50 am
+
+🎵 Limoncello River
+🧑‍🎤 Baby Smith
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_486b04d5b239a1d6,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕙 10:23 pm
+
+🎵 Hanging On the Telephone
+🧑‍🎤 Blondie
+💿 Parallel Lines
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_48e6bf2c2f2e0003,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕛 12:05 pm
+
+🎵 Land of Sunshine
+🧑‍🎤 Faith No More
+💿 Angel Dust
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5859,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4c8eb1324875e95b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:39 am
+
+🎵 Summer Clothes
+🧑‍🎤 Michael Kiwanuka
+💿 FUDGE
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4cd252397844517c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕓 4:21 pm
+
+🎵 Unlearning Of Love
+🧑‍🎤 Rowena Wise
+💿 Bad Things Feel Good*
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.7717,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4e4a7b04ba290440,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"LETS ALL TUNE IN NEOW!!
+
+One of my fave albums! 😌
+
+music.apple.com/us/album/sin...",0.7488,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_4ecf279634689fbc,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,berlinstoday.com/2026/10/23/t...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_501b30dbeb1bf579,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕓 4:13 pm
+
+🎵 Reckless
+🧑‍🎤 Bernard Fanning
+💿 Civil Dusk
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.4019,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_537af2da8922eaa3,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/cha...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_5384a0b4e94d346f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕐 1:18 am
+
+🎵 Rolling In The Deep
+🧑‍🎤 Adele
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_53e036595a6602ee,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Well played.,0.5423,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_550f10dd6e561044,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 12:43 pm
+
+🎵 Jizzlobber
+🧑‍🎤 Faith No More
+💿 Angel Dust
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.1531,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_55aa419fb24292eb,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/whe...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_58e32e93d0d21955,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 12:34 am
+
+🎵 By The River
+🧑‍🎤 Fanny Lumsden
+💿 Traditions
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_598e258059756f5b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:57 am
+
+🎵 Bad Things Feel Good
+🧑‍🎤 Rowena Wise
+💿 Bad Things Feel Good*
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.2263,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_59ba6f18df74c0b3,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕒 3:21 am
+
+🎵 Sugar In The Tank
+🧑‍🎤 Julien Baker & TORRES
+💿 Send A Prayer My Way
+
+🎧 Apple Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_59f61cd1f20da2b9,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕘 9:23 pm
+
+🎵 Self Sabotage
+🧑‍🎤 Eddy Current Suppression Ring
+💿 In Light Of Recent Events
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.5267,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_59f690e15413cd90,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/th/album/che...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_5abf387e5fd2cd19,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/gb/album/a-b...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_5bdcb16efc723f85,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"☕️🎸 Sad but true this LP is 35 years old.
+music.apple.com/us/album/met...
+##MusicSky #music #metal",0.3919,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_60ab61b1ae40ff8b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:41 pm
+
+🎵 Superbloom
+🧑‍🎤 Jessie Ware
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_62c021a9e756515d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"The Birds were pondering whether to tank for the rest of the season, and after watching this half of football, it’s probably they were inspired by this track on the Tank Girl soundtrack (which frayed Joan Jett, Paul Westerberg & Brian Baker!): Yeah, let’s do it. 
+
+music.apple.com/us/album/let...",0.69,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_631fa12a5f2d104b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"My single RAINING FIRE FT. KWAN is out now at #AppleMusic https://apple.co/3Xb3Rh7 and #Spotify https://spoti.fi/2gQooGo Let your hair down with me, you can be anyone you want to be! #edm #chillout #relax #music #love #ibiza #lounge #tropicalhouse #cafedelmar #deezer #tidal #singer #summer #np",0.6766,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_63f7e31db79dd22f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Found a new song from a YouTube short. Instruments produce such otherworldly sounds, there’s a calm that comes over me I swear
+
+music.apple.com/us/album/mrs...",0.2732,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_648f106f61b0f56f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:32 pm
+
+🎵 Summer Clothes
+🧑‍🎤 Michael Kiwanuka
+💿 FUDGE
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_65e303c8c9640a7f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/mrs...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_66e49f1ef702af5a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"IPhone users, are you still getting that U2 album from 2014 forced on you or is it just my wife's phone that randomly opens apple music to Songs of Innocence?",-0.1027,negative,reliability_bugs,True,negative,gemini,frustration,against,none,,False,reliability_bugs:negative
+bsky_6a6fae66b3d6a142,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕣 8:42 pm
+
+🎵 DND (It's Not Personal)
+🧑‍🎤 Rapsody
+💿 Please Don't Cry
+
+🎧 Apple Music",0.5932,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6cc80df68d17a45b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:35 am
+
+🎵 Self Sabotage
+🧑‍🎤 Eddy Current Suppression Ring
+💿 In Light Of Recent Events
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.5267,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6dc08e05cbc86fe5,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/ca/album/do-...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6fcabe678c2c6af0,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:47 am
+
+🎵 Dandelions
+🧑‍🎤 Whitney
+💿 Small Talk
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_711b30f7fa70a2bf,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕒 3:27 pm
+
+🎵 Confide In Me
+🧑‍🎤 Kylie Minogue
+💿 Kylie Minogue
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_715db4c691bcd7de,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,This breaks my heart! 🥺 And that song is my fave song from this era. RIP Talay 🕊️ I hope Out The Windows Gets the Grammy it deserves. Cuz it is times better than Folded anyway.,0.9215,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_71a2f1d61872437b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 12:52 am
+
+🎵 Dolly
+🧑‍🎤 Geowulf
+💿 The Child
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_746410daa5cef1b5,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕦 11:34 am
+
+🎵 Riders Of The Moon
+🧑‍🎤 Arc De Soleil
+💿 Lumin Rain
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_76a707676aa13602,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/who...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_76c2ca865283c29f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,My #Spanish single OJALÁ is out now at #AppleMusic https://apple.co/4i5mMlt and #Spotify https://spoti.fi/2jdtKwa ¿Recuerdas dónde estabas cuando te enamoraste? Do you remember where you were when you fell in love? #edm #deep #love #latin #music #youtube #tiktok #shazam #ibiza #deezer #tidal #amor,0.9295,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_78b35ddca364c47a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:41 pm
+
+🎵 Wordy Rappinghood
+🧑‍🎤 Chicks On Speed
+💿 99 Cents
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_7bfe26d65df84e8e,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/coa...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_7e585ed1a5b83677,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"‎Jeff Umbehauer - Apple Music
+Who is out there?
+Peace
+‎https://youtu.be/GkCJ8-zqB8c?list=OLAK5uy_k1soGDbJ_Zes9h7QtiYprL2vM54B5-nhY",0.594,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_7e736e678205096f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕟 4:33 am
+
+🎵 Jacaranda
+🧑‍🎤 Ruby Gill
+💿 Fishing is not about fishing
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_7fa81505268793bf,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"With all this concern about tech companies using algorithms to exploit data about their users I can reassure myself that Apple knows absolutely nothing about my musical or cultural preferences, because my reaction to this suggestion is an instant - fuck no",-0.5719,negative,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_80d6b90bd8979fbc,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,🔁,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_82da68044fffd2c8,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕚 11:22 pm
+
+🎵 Arm's Length
+🧑‍🎤 Hannah Cameron
+💿 Bodies In Motion
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8789648db3f43d9a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕒 3:00 am
+
+🎵 Clark Griswold
+🧑‍🎤 Hilltop Hoods
+💿 The Great Expanse
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_891adb7b7b9cdf56,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"🎧 Listen on your favorite platform:
+Spotify: open.spotify.com/track/0BQyQB...
+Apple Music: music.apple.com/us/album/ell...",0.4588,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_897891645fb84afd,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 1:53 pm
+
+🎵 Australian Crawl
+🧑‍🎤 Georgia Mooney
+💿 Private Theatre
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_897d55cdd92f7b27,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕤 9:51 pm
+
+🎵 Jesus Of Suburbia
+🧑‍🎤 Green Day
+💿 American Idiot
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.5106,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_89ea79346befbd28,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"The most beautiful song in the world 
+Second: summer by Joe Hisaishi
+
+music.apple.com/jp/album/hop...",0.6361,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_8aa5339607aed168,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#CatchThePhrase #MusicChallenge | 500
+
+music.apple.com/us/album/don...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8b05cf09a265c2b8,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕟 4:44 am
+
+🎵 Sugar On Top
+🧑‍🎤 The Bamboos
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.2023,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8c6dc359a2911c19,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕚 11:13 pm
+
+🎵 Talk It Over
+🧑‍🎤 Leon Bridges
+💿 Happiness Anytime
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5574,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8c9e041ed1914312,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕟 4:36 am
+
+🎵 Random Violence
+🧑‍🎤 Hot Chip
+💿 A Long Way From Kansas
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.6249,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8d14555af799a781,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕙 10:14 pm
+
+🎵 Young And Dumb
+🧑‍🎤 Everything But The Girl
+💿 Blue Reservoir
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",-0.2846,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8ffb82823cd2f913,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,She like to argue so I sent that bitch to law school.,-0.5719,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_919d1d66e12a8865,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/yo-...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_91b8528bec256b76,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"When things go wrong,
+And no one seems to care..
+Just look around,
+He’s everywhere.. 
+
+🤍",-0.2732,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9236c864807ca09f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/the...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_92cbdee5c0ccc589,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:57 am
+
+🎵 Stay Awake
+🧑‍🎤 Audrey Powne
+💿 Bodies of Water
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_92d1180fec2975ea,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Also new: Apple Watch Heart Rate Accuracy Running: A Practical Guide (2026)
+
+• How to Wear Lululemon Running Belt
+• Apple Watch Music While Running: Setup Steps and Tips (2026)
+
+#Prevention #Travel",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_949c232fdaa47ebe,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕝 2:49 pm
+
+🎵 Sacred Women's Ways
+🧑‍🎤 Cooee
+💿 Messengers
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_94fddf0295014ec2,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/kr/album/eve...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_95dddb52c56ab852,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/gb/album/sca...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_96080aed8250456c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/artist/ja...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9627190683689956,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"…
+16. La voix du Burundi - Art Zoyd & Gérard Hourbette
+
+music.apple.com/us/playlist/...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_99d212acfade2d67,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Why pay for high-fidelity audio when you can get it for FREE? 👀
+
+🟢 Spotify: $12.99/month
+🍎 Apple Music: $11.99/month
+🎵 TIDAL: $11.99/month
+🔥 The Boss: $0.00/month
+
+🍎 iOS: apps.apple.com/us/app/the-b...
+📱 Android: play.google.com/store/apps/d...
+🎧 Lossless FLAC: www.bossglobalradio.com",0.3034,positive,pricing,True,neutral,gemini,none,neutral,none,Spotify,False,pricing:neutral
+bsky_9a3530601667ff41,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/a-h...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9d2d62dcfe1d61d0,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/hea... #MusicSky,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9dcc08c5310f0dbb,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/eur...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9f3079a7aaf710fb,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:13 pm
+
+🎵 Bathroomboogie
+🧑‍🎤 Leroy Hanghofer
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a10417f527d7731c,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"The first of several huge Saturdays featured some history in Champaign and Tucson, while there were some close games with Texas and Kentucky winning in the final moments.
+Here's your recap:
+ fortyminutesofhoopsfun.wordpress.com/2026/12/13/k...",0.7096,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a4513cf8ba426011,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕦 11:47 am
+
+🎵 Mimesis
+🧑‍🎤 Fontaines D.C.
+💿 Dopamine Chamber
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a5b43f2007373c54,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕦 11:46 pm
+
+🎵 Grant Green
+🧑‍🎤 Mr Jukes
+💿 God First
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5574,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_abbfd20aec5495f0,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#nowplaying 
+
+I farking love Kathleen Edwards. 
+
+music.apple.com/ie/album/bil...",0.6369,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_abccfa813950b30b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕙 10:00 pm
+
+🎵 While I Got Time
+🧑‍🎤 Jessica Mauboy
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ad87a50976ed7ecb,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"POV: Not every love is worth holding onto. 🚩
+
+🎧 “Red Flag” — Edren
+On Spotify & Apple Music.
+
+#lofistudy #lofimusic #lofibeats",-0.3544,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b06d862bdfdd2c32,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:44 am
+
+🎵 Stability Please
+🧑‍🎤 GRUB
+💿 GRUB
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.3182,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b0d33ba813051087,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Put something new in your listening rotation this week.
+
+Discover it now on Apple Music and Spotify.
+
+Produced by Chris Burke-Gaffney
+Mastered by Allen Hunnie
+
+#ChrisBurkeGaffney #BorrowedTime #MasteredByAllenHunnie",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b497197eddc5c504,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,I’m 666.  music.apple.com/ca/album/the...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b55fa8c257708546,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/artist/wi...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b58839f9c3fdad1d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"LINCOLN MILL (in Philly) review… (Based on my 3 haunt needs)
+
+✅ Scare Actors that give a shit
+❌ Apple Cider Donuts
+❌ Rob Zombie Music
+
+Halloween Haunts do other holidays a lot. This smaller Christmas one was super solid. It’s in an old factory too which is part of the story.",-0.7906,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b76272bb7b9a78a4,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕢 7:56 pm
+
+🎵 Sky And Hill
+🧑‍🎤 The Church
+💿 Lacuna
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b7ddf89766595585,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/artist/ca...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b87869fda0836cdc,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:55 pm
+
+🎵 Warp
+🧑‍🎤 New Musik
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b94900a24d75261d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕑 2:10 pm
+
+🎵 Rose Rouge
+🧑‍🎤 St Germain
+💿 Tourist
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ba8411b1dc5f5cf7,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/ca/album/no-...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_bad4360a9a69567f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Boy you know you got it
+look what you started
+A Christmas party for two",0.4019,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_badf1f48f9dcc8a3,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"hear me out...
+
+...this song rocks music.apple.com/us/album/gre...",0.0,neutral,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_bbe55496481d7d10,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/how...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_bd2415195c0fa13f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:56 pm
+
+🎵 Mr Wendal
+🧑‍🎤 Arrested Development
+💿 3 Years, 5 Months & 2 Days in the Life Of...
+
+🎧 Apple Music",-0.4767,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_be5c5a126bc22e35,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"the sadness comes crashing like a brick through the window
+it's christmas and no one can fix it music.apple.com/us/album/chr...",-0.3818,negative,content_catalogue,True,negative,gemini,sadness,neutral,none,,False,content_catalogue:negative
+bsky_bea856d3e5e4ac96,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Night Rider by slowfoam
+
+music.apple.com/us/album/nig...
+
+#electronicmusic",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_bf36c44c386fef2b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/dem...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_bf83ad1c0c1dc9ef,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/not...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_bfc0c75d14d45ef3,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:04 pm
+
+🎵 Watching You Without Me
+🧑‍🎤 Kate Bush
+💿 Hounds Of Love
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c1a22c503c014d9e,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/d-m...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c366281d43b9cc32,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕦 11:37 am
+
+🎵 Balcony
+🧑‍🎤 Eliza Hull
+💿 You'd Think We'd Be Used To Change By Now
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c4bcbab011e91f7a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"when i leeeeave attach a piece of you to my ghost... cuz i can't stray too far from the one that i love... if they grieeeeve i'll send a sign to let them knoooow that i was okay to watch it all disappear...
+
+music.apple.com/br/album/end...",0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c80656f7c417de7a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕜 12:50 pm
+
+🎵 Easy
+🧑‍🎤 Faith No More
+💿 Angel Dust
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5423,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ca6d01f175be2d39,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/jui...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_cad9485f76236b4a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Spotify isn't the #1 App Store result for ""music"" in any of 52 countries. Apple Music is #1 in 30, YouTube Music in 20. Spotify is #3 in 35 of them and #6 in the US.
+
+applaunchflow.com/?utm_source=bluesky&utm_medium=social&utm_campaign=b03-1213",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
+bsky_cb5ae5bdc75476ad,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,nah they're fucking groovy their asses off,-0.1027,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_cfb82143df6a477d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕘 9:18 pm
+
+🎵 Gabriel
+🧑‍🎤 Lamb
+💿 What Sound
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d13da243336e81a1,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:33 am
+
+🎵 Make You Believe
+🧑‍🎤 Ella Thompson
+💿 Triumph & Sadness
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0516,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d28e0a398da0888a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"So apparently, Apple Music's Industrial Metal genre thingie doesn't actually distinguish between Industrial Metal and Industrial.",0.0,neutral,content_catalogue,True,negative,gemini,frustration,neutral,none,,False,content_catalogue:negative
+bsky_d6a8f788882b8c02,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,a musica mais devils minion q ja devils minioneou music.apple.com/br/album/you...,-0.8126,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d83d9f576c71f5f2,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/rol...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d88186eec605258d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕢 7:49 pm
+
+🎵 Won't Let You Down
+🧑‍🎤 C.O.F.F.I.N
+💿 Out In Oslo
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d8d2f3bfbd800c8f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"I made a playlist a while ago showing the sixties origins of midwestern punk and of course it features two Sonics songs.
+
+music.apple.com/us/playlist/...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d8f25594e71f1f8d,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕓 4:16 pm
+
+🎵 Rodeo
+🧑‍🎤 Pale Jay
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d8f9c66478fb4c6f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Scott Mescudi does it again. 
+
+This shit fucks
+
+music.apple.com/us/album/vis...",-0.81,negative,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
+bsky_dc64d018a130acae,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Top most hated songs are all by Pentatonix, the group that Apple Music relentlessly forces upon me whenever I hit the shuffle button.",-0.5709,negative,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_dede977ed9db70bd,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕔 5:01 pm
+
+🎵 Down With Prince
+🧑‍🎤 Hot Chip
+💿 Coming On Strong
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_df205669ce13ca74,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕠 5:48 pm
+
+🎵 Sandwiches
+🧑‍🎤 Detroit Grand Pubahs
+
+🎧 Apple Music / YouTube Music",0.4588,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e2fa28883ec6a99b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕛 12:11 am
+
+🎵 Hazy
+🧑‍🎤 VASSY
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e3267799164d3e93,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕑 2:18 pm
+
+🎵 All The Time In The World
+🧑‍🎤 The Avalanches
+💿 No Bad Memories
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.431,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e515509aba77e8c0,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕒 3:13 am
+
+🎵 I'm Free
+🧑‍🎤 The Soup Dragons
+💿 Lovegod
+
+🎧 Apple Music / YouTube Music",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e527905e3a621438,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"Lost in the Datacenter by Calling Marian
+
+music.apple.com/us/album/los...
+
+#electronicmusic",-0.3182,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e698208916b9563f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/artist/is...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e7026ab2785daeb7,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Great song! I just gave it a listen on Apple Music. Thanks for sharing :3,0.9245,positive,features_ux,True,positive,gemini,gratitude,favour,none,,False,features_ux:positive
+bsky_e713ec71b85f1347,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Thank you Gossip Girl for this unexpected trip down memory lane 😭,-0.3182,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_eb153308346e81aa,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/hea...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ec3505036989701b,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,#NowPlaying music.apple.com/us/album/can...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ee30827bf4a38f4a,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,music.apple.com/us/album/ang...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_efb0d2a9ed456c77,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,Henry has started releasing music and while he still has a lot of growing to do I think he’s getting at something interesting so give the boy some streams music.apple.com/us/album/fie...,0.5267,positive,content_catalogue,True,positive,gemini,none,favour,recommend,,False,content_catalogue:positive
+bsky_f00c32e479d9e064,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕑 2:23 am
+
+🎵 Waiting For The Great Leap Forwards
+🧑‍🎤 Billy Bragg
+💿 Workers Playtime
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.6249,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f01de6629f7eee8f,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕣 8:37 pm
+
+🎵 3310
+🧑‍🎤 Jamie T
+💿 Ghosts (100 Days Of Morning)
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f0d4dcbb40da0052,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:53 pm
+
+🎵 Porchlight
+🧑‍🎤 Ruby Gill
+💿 Fishing is not about fishing
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music
+
+📝 Lyrics",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f4c109d5053efa06,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,I feel like I need to take a grad seminar to understand the feature layout of Apple Music on desktop. #applemusic #justbringbackthevisualizer,0.3612,positive,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_f6841a0bd52afd78,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕟 4:35 pm
+
+🎵 Can't Do Without You
+🧑‍🎤 Caribou
+💿 Our Love
+
+🎧 Apple Music / YouTube Music",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f8b0992e54d90894,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕞 3:40 am
+
+🎵 Other Way
+🧑‍🎤 jayteehazard
+
+🌱 Triple J Unearthed
+
+🎧 Apple Music / YouTube Music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ff5a4e66f1d208f9,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"#NowPlaying
+🕐 1:25 pm
+
+🎵 Bowl Of Berries
+🧑‍🎤 Lost Animal
+💿 Give Some Get Some
+
+🎧 Apple Music / YouTube Music",-0.3182,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ffbad49dab34e3c6,Apple Music,bluesky,bluesky,apple music,2026-12-13,False,"🎁 🔗 
+A transcript of an episode of “The Opinions.” We recommend listening to it in its original form for the full effect. You can do so using the player above or on the NYTimes app, Apple, Spotify, Amazon Music, YouTube, iHeartRadio or wherever you get your podcasts.
+
+www.nytimes.com/2026/12/12/o...",0.8126,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_352a8f0674e0f4bb,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,"Como usuario de android, troquei para a apple music por conta da organização, os albuns, artistas etc é muito bem organizado e pratico de achar, a qualidade de musica é bem superior. Esses pontos de retrospectiva e etc não ligo, acompanho mais pelo last fm. E esteticamente o apple é mais bonito mesmo.",0.5423,positive,features_ux,True,positive,gemini,joy,favour,buy_or_try,android,False,features_ux:positive;product_quality:positive
+yt_62a95bfa31f746d9,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,"Essa questão do botão do Apple Music no Shazam é porque a Apple comprou o Shazam já tem uns anos. Inclusive achei que a qualidade do Shazam caiu muito depois dessa compra; não sei se é porque uso Android e a Apple está dando alguma prioridade para iPhones, mas para mim a qualidade caiu muito: quase nunca ele acha as músicas que quero descobrir e, antes, sempre achava muito rápido.",-0.296,negative,product_quality,True,negative,gemini,disappointment,against,none,Android,False,product_quality:negative
+yt_6a6049eb6f21d233,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,Uso bitchord😂,0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_6d84a16d802d9ef6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,O melhor é o YouTube music pq já vem “de graça” com o YouTube premium,0.0,neutral,pricing,True,positive,gemini,joy,favour,recommend,YouTube music,False,pricing:positive
+yt_8080d50ba03c7cd6,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,"No Apple Music tem muita diferença com o Dolby Atmos e eu percebo usando o fone de ouvido mesmo. Uma recomendação pra vc ouvir é o HIT ME HARD AND SOFT da Billie Eilish que da pra notar bastante diferença, porém é claro que tem muitas com poucas mudanças.",-0.516,negative,product_quality,True,positive,gemini,joy,favour,recommend,,False,product_quality:positive
+yt_8fd448f9409698d8,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,"Esse ano eu usei Apple Music esse ano e me decepcionou horrores com essa retrospectiva.
+Eu sou a maior fã de Apple Music eles são simplesmente icônicos na beleza dentro do app, mas ainda tem muita coisa pra melhorar.
+Voltei a usar o spotify novamente pq ganhei 3 meses grátis kkkkk e tô gostando atualmente (mesmo sendo a maior apreciadora do Apple Music)",0.0,neutral,features_ux,True,negative,gemini,disappointment,favour,switch,spotify,False,features_ux:negative;features_ux:positive
+yt_a9c0cd04535482a3,Apple Music,youtube,youtube,apple music vs spotify,2026-12-13,False,Usei o Spotify por 4 anos e estou usando o Apple music há 1 ano e meio. E a coisa que eu mais sinto falta do Spotify é o fato de poder controlar pelo celular a música que está tocando no meu PC. Com o AM isso já não é possível. Só não volto por questão de comodidade mesmo e porque eles me deram acesso ao Apple TV de graça,-0.296,negative,features_ux,True,neutral,gemini,none,favour,none,Spotify,False,features_ux:negative;pricing:positive
