@@ -118,5 +118,61 @@
   ],
   "week_start": "2026-12-07",
   "until": "2026-12-10"
+ },
+ "Spotify|2026-12-14": {
+  "headline": "Spotify Wrapped dominates discussions, sparking mixed reactions on features and corporate ethics.",
+  "bullets": [
+   "Users shared their annual Spotify Wrapped stats, leading to playful jokes and nostalgia alongside frustration over recurring shuffle and playback issues.",
+   "Criticism over artist payouts, corporate ethics, and platform features prompted some users to switch to alternatives like Tidal, Qobuz, or Bandcamp.",
+   "The rollout of Wrapped-style year-in-review summaries by other apps annoyed some users who felt fatigued by the trend."
+  ],
+  "emerging": [
+   {
+    "name": "Wrapped trend fatigue",
+    "why": "Users expressed annoyance as non-music apps like Discord and booking platforms adopted the Spotify Wrapped year-in-review format."
+   }
+  ],
+  "week_start": "2026-12-14",
+  "until": "2026-12-14"
+ },
+ "Netflix|2026-12-14": {
+  "headline": "Viewers express frustration over pricing and AI use while praising specific content.",
+  "bullets": [
+   "Users voiced ongoing complaints about subscription price hikes combined with ads and dwindling libraries.",
+   "Several posts criticized Netflix for utilizing artificial intelligence in recent films and adaptations.",
+   "Viewers continued to share enthusiastic recommendations for specific shows like anime releases and dramas."
+  ],
+  "emerging": [
+   {
+    "name": "World Cup Rights",
+    "why": "Users are discussing Netflix acquiring broadcasting rights for the 2030 and 2034 FIFA Men's World Cup."
+   },
+   {
+    "name": "AI Usage Concerns",
+    "why": "Posts highlight growing frustration over the use of artificial intelligence in Netflix productions and actor de-aging."
+   }
+  ],
+  "week_start": "2026-12-14",
+  "until": "2026-12-14"
+ },
+ "Apple Music|2026-12-14": {
+  "headline": "Apple Music users praise catalog depth and high-resolution album covers.",
+  "bullets": [
+   "Users expressed strong appreciation for the platform's extensive music catalog, high-resolution album art, and joyful discovery of deep-cut tracks.",
+   "Negative sentiment was driven by app bugs, issues with downloaded music streaming incorrectly, and frustration over annual listening recaps.",
+   "Listeners frequently highlighted seamless playback for niche or rare albums alongside positive experiences with human-curated playlists."
+  ],
+  "emerging": [
+   {
+    "name": "Listening Recap Anxiety",
+    "why": "Users are expressing new anxiety and annoyance over annual listening data tracking their repetitive or unexpected music habits."
+   },
+   {
+    "name": "Windows App Performance",
+    "why": "Several users noted poor client stability and bugs specifically when using Apple Music on Windows systems."
+   }
+  ],
+  "week_start": "2026-12-14",
+  "until": "2026-12-14"
  }
 }
