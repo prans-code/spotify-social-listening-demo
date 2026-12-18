@@ -4,7 +4,9 @@ What people feel about any topic on Bluesky and YouTube, how it changes, and whi
 
 **Research question:** does public sentiment on social media track real-world events, and can cheap sentiment tools be trusted to measure it?
 
-**Main page:** https://prans-code.github.io/spotify-social-listening-demo/ · **Technical view:** https://prans-code.github.io/spotify-social-listening-demo/technical.html
+**Main page:** https://spotify-social-listening-demo.vercel.app/ · **Technical view:** https://spotify-social-listening-demo.vercel.app/technical.html
+
+The Vercel site adds a **Right now on Bluesky** panel with the newest posts, fetched when you open it. Mirror without the live panel: [GitHub Pages](https://prans-code.github.io/spotify-social-listening-demo/). The live panels run as small Vercel functions (in `docs/api/`), so they only appear on the Vercel site; on GitHub Pages or a local copy the rest of the page works and those panels stay hidden.
 
 ![Dashboard screenshot](docs/screenshot.png)
 
