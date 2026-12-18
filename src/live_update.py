@@ -132,6 +132,13 @@ class QuotaExhausted(Exception):
     pass
 
 
+class GeminiBusy(Exception):
+    """Gemini is overloaded for now (503 "high demand"): skip this batch, try the next."""
+
+
+MAX_BUSY_IN_A_ROW = 6   # give up for this run only after this many batches in a row are refused
+
+
 class Labeller:
     def __init__(self, max_requests: int) -> None:
         from google import genai
@@ -183,7 +190,7 @@ class Labeller:
                     time.sleep(min(60, 10 * 2 ** attempt))
                     continue
                 raise
-        raise QuotaExhausted("Gemini kept refusing requests")
+        raise GeminiBusy("Gemini kept refusing requests")
 
 
 def load_cache() -> pd.DataFrame:
@@ -208,13 +215,21 @@ def label_pending(samples: dict[str, pd.DataFrame], max_requests: int,
                 jobs.append((day, brand, g.iloc[start:start + batch_size]))
     jobs.sort(key=lambda j: j[0], reverse=True)
     lab = Labeller(max_requests)
-    done, note = 0, "all labelled"
+    done, note, busy_in_a_row, skipped = 0, "all labelled", 0, 0
     try:
         for _day, brand, batch in jobs:
             payload = json.dumps([{"id": r.id, "text": str(r.text)[:MAX_CHARS]} for r in batch.itertuples()],
                                  ensure_ascii=False)
-            resp = lab.call(PROMPT.format(brand=brand, aspects=", ".join(ASPECTS), emotions=", ".join(EMOTIONS),
-                                          stances=", ".join(STANCES), posts=payload))
+            try:
+                resp = lab.call(PROMPT.format(brand=brand, aspects=", ".join(ASPECTS), emotions=", ".join(EMOTIONS),
+                                              stances=", ".join(STANCES), posts=payload))
+            except GeminiBusy:
+                busy_in_a_row += 1
+                skipped += 1
+                if busy_in_a_row >= MAX_BUSY_IN_A_ROW:
+                    raise QuotaExhausted(f"Gemini was overloaded for {busy_in_a_row} batches in a row")
+                continue
+            busy_in_a_row = 0
             try:
                 items = json.loads(resp.text)
             except (json.JSONDecodeError, TypeError):
@@ -237,7 +252,9 @@ def label_pending(samples: dict[str, pd.DataFrame], max_requests: int,
                 CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
                 out.to_csv(CACHE_PATH, mode="a", header=not CACHE_PATH.exists(), index=False)
                 done += len(out)
-        print(f"  labelling done: {lab.requests} requests")
+        if skipped:
+            note = f"{skipped} batches skipped because Gemini was busy; they wait for the next run"
+        print(f"  labelling done: {lab.requests} requests, {skipped} batches skipped because Gemini was busy")
     except QuotaExhausted as e:
         note = f"stopped early: {e}; the rest wait for the next run"
         print(f"  {note}")
