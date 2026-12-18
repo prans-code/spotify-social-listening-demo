@@ -47,6 +47,7 @@ MEDIA = LIVE_DIR / "media.json"
 BRIEF_CACHE = LIVE_DIR / "brief_cache.json"
 TEMPLATE = ROOT / "src" / "monitor_template.html"
 OUT = ROOT / "docs" / "index.html"
+LIVE_BRANDS = ROOT / "docs" / "api" / "_brands.json"   # topics the live-posts function may search
 DATA_RE = re.compile(r'(<script type="application/json" id="data">)(.*?)(</script>)', re.S)
 REPO_URL = "https://github.com/prans-code/spotify-social-listening-demo"
 USER_AGENT = "public-sentiment-monitor/1.0 (student research project)"
@@ -323,6 +324,9 @@ def main() -> None:
                   "method": "method.html", "archive": "archive.html", "repo": REPO_URL},
         "topics": topics,
     }
+    LIVE_BRANDS.parent.mkdir(parents=True, exist_ok=True)
+    LIVE_BRANDS.write_text(json.dumps({b["name"]: {"q": b.get("bluesky_queries", []), "x": b.get("exclude_terms", [])}
+                                       for b in cfg}, indent=2) + "\n", encoding="utf-8", newline="\n")
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = TEMPLATE.read_text(encoding="utf-8")
     if not DATA_RE.search(page):

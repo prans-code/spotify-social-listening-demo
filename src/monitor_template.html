@@ -150,6 +150,10 @@ details.tv th:first-child, details.tv td:first-child { text-align: left; }
 .stance i { display: block; height: 100%; }
 
 /* quotes */
+.quote.live { border-top: 4px solid var(--line); }
+.livedot { background: var(--pos); animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .livedot { animation: none; } }
 .quotes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
 .quote { position: relative; padding: 18px 18px 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .quote::before { content: "\201C"; position: absolute; top: -8px; left: 12px; font: 800 3.4rem/1 Fraunces, Georgia, serif; color: var(--ink); }
@@ -265,6 +269,13 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
     </div>
     <div class="visual" id="visual"></div>
   </div>
+
+  <section class="block reveal" id="liveSec" aria-labelledby="hLive" hidden>
+    <div class="sechead"><div><div class="kicker"><i class="dot livedot"></i> Live</div><h2 id="hLive">Right now on Bluesky</h2></div>
+      <span class="small muted" id="liveWhen" aria-live="polite"></span></div>
+    <div class="quotes" id="liveList"></div>
+    <p class="small muted">The newest public posts, fetched when you open the page and every two minutes after. Usernames, links and insults are filtered out. These are not labelled by the AI yet; the charts above use the daily labelled sample.</p>
+  </section>
 
   <section class="block reveal" aria-labelledby="hMood">
     <div class="sechead"><div><div class="kicker">Over time</div><h2 id="hMood">How the mood moved</h2></div>
@@ -662,8 +673,28 @@ function render() {
   $('moodNote').hidden = !waiting;
   $('moodNote').textContent = waiting ? `${waiting} of these days have posts that are not labelled yet, so no mood line is drawn for them. The AI labels them on later daily runs, oldest days last.` : '';
   subjects(A); emotions(A); actions(T, A); calendar(rows, events); quoteCards(T); eventList(events); brief(T);
+  if (LIVE.brand !== T.name) { LIVE.brand = T.name; loadLive(); }
   writeHash();
 }
+
+// live posts: only where the page is served with its api/ function (Vercel); hidden elsewhere
+const LIVE = { brand: null, shown: false };
+const ago = iso => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`; };
+async function loadLive() {
+  const name = LIVE.brand;
+  try {
+    const r = await fetch(`api/live?brand=${encodeURIComponent(name)}`);
+    if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) throw new Error('no live data');
+    const j = await r.json();
+    if (j.brand !== LIVE.brand) return;
+    $('liveList').innerHTML = j.posts.length ? j.posts.map(p => `<figure class="quote live" style="margin:0"><p>${esc(p.text)}</p><footer><i class="dot livedot"></i>${ago(p.created_utc)}</footer></figure>`).join('') : '<p class="empty">No suitable new posts just now.</p>';
+    $('liveWhen').textContent = `Checked at ${new Date(j.fetched_utc).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}`;
+    $('liveSec').hidden = false; LIVE.shown = true;
+  } catch (e) {
+    if (LIVE.shown) $('liveWhen').textContent = 'Could not refresh; trying again shortly';
+  }
+}
+setInterval(() => { if (LIVE.brand && !document.hidden) loadLive(); }, 120000);
 
 $('pills').addEventListener('click', e => { const p = e.target.closest('.pill'); if (!p) return; const old = TOPICS[S.t]; S.t = +p.dataset.i; const b = bounds(TOPICS[S.t]); if (S.to > b.max || S.to === bounds(old).max) S.to = b.max; if (S.from < b.min) S.from = b.min; S.qseed = 0; render(); });
 $('topicSearch').addEventListener('change', e => { const i = TOPICS.findIndex(t => t.name.toLowerCase() === e.target.value.trim().toLowerCase()); if (i >= 0) { S.t = i; pills(); render(); e.target.value = ''; } });
