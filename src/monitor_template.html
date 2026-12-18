@@ -167,6 +167,9 @@ details.tv th:first-child, details.tv td:first-child { text-align: left; }
 @media (max-width: 640px) { .event { grid-template-columns: 1fr; gap: 6px; } }
 .event .when { font-weight: 800; font-size: 1.1rem; line-height: 1.2; }
 .event .when small { display: block; font-weight: 500; font-size: .8rem; color: var(--ink-2); }
+.event.quiet { background: transparent; box-shadow: none; border: 1px dashed var(--line); padding: 12px 20px; color: var(--ink-2); }
+.event.quiet .when { font-size: .92rem; font-weight: 600; } .event.quiet p { margin: 0; font-size: .9rem; }
+.event.quiet b { color: var(--ink-2); font-weight: 700; }
 .event h3 { font-family: Fraunces, Georgia, serif; font-size: 1.35rem; margin: 6px 0 6px; line-height: 1.2; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge { font-size: .75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: var(--lime); color: var(--on-lime); border: 1.5px solid var(--ink); }
@@ -323,7 +326,7 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
   <section class="block reveal" id="events" aria-labelledby="hEvents">
     <div class="sechead"><div><div class="kicker">Why it changed</div><h2 id="hEvents">Moments that moved the mood</h2></div></div>
     <div class="events" id="evList"></div>
-    <p class="small muted">An event is a day when the number of Bluesky posts, or the share of negative or positive opinions, was far above the 14 days before it. The AI explains each one from that day's posts and news headlines: likely causes, not proof.</p>
+    <p class="small muted">An event is a day when the number of Bluesky posts, or the share of negative or positive opinions, was far above the 14 days before it. The AI explains each one from that day's posts and news headlines: likely causes, not proof. The days in between are grouped into quiet stretches, shown in grey.</p>
   </section>
 
   <section class="block reveal" id="briefSec" aria-labelledby="hBrief"></section>
@@ -618,10 +621,30 @@ function newsCard(a) {
   const fav = `https://icons.duckduckgo.com/ip3/${encodeURIComponent(host)}.ico`;
   return `<a class="newscard" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer"><div class="thumb">${a.image ? `<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<img class=&quot;fav&quot; src=&quot;${fav}&quot; alt=&quot;&quot;>'">` : `<img class="fav" src="${fav}" alt="" loading="lazy">`}</div><div><b>${esc(a.title)}</b><span>${esc(host)}</span></div></a>`;
 }
-function eventList(events) {
-  if (!events.length) { $('evList').innerHTML = '<div class="card"><p class="empty" style="margin:0">No unusual days in this period. Try a longer period.</p></div>'; return; }
+// a run of ordinary days between events, shown small and muted so the events stay the focus
+function quietCard(days) {
+  const A = sum(days), first = days[days.length - 1].d, last = days[0].d, n = days.length;
+  const [y, mo, d] = first.split('-'), [, mo2, d2] = last.split('-');
+  const span = n === 1 ? `${+d} ${MONTHS[+mo - 1]}` : mo === mo2 ? `${+d}–${+d2} ${MONTHS[+mo - 1]}` : `${+d} ${MONTHS[+mo - 1]} – ${+d2} ${MONTHS[+mo2 - 1]}`;
+  const net = A.o >= 30 ? Math.round(pct(A.sent[0] - A.sent[2], A.o)) : null;
+  const top = Object.entries(A.asp).filter(([k]) => k !== 'other').sort((a, b) => (b[1][0] + b[1][1] + b[1][2]) - (a[1][0] + a[1][1] + a[1][2]))[0];
+  const bits = [`about ${fmt(A.v / n)} posts a day`, net === null ? 'mood not labelled yet' : `net mood ${net > 0 ? '+' : ''}${net}`];
+  if (top) bits.push(`most talked about: ${esc((D.aspects || {})[top[0]] || top[0])}`);
+  return `<article class="card event quiet"><div class="when">${span}<small>${n === 1 ? '1 day' : n + ' days'}</small></div><div><p><b>Quiet ${n === 1 ? 'day' : 'stretch'}.</b> Nothing unusual: ${bits.join(' · ')}.</p></div></article>`;
+}
+function eventList(events, rows = []) {
+  if (!events.length && !rows.length) { $('evList').innerHTML = '<div class="card"><p class="empty" style="margin:0">No unusual days in this period. Try a longer period.</p></div>'; return; }
   const sig = s => s.type === 'volume' ? `${SIG.volume}: ${fmt(s.value)} posts (usually ${fmt(s.usual)})` : `${SIG[s.type]}: ${Math.round(100 * s.value)}% (usually ${Math.round(100 * s.usual)}%)`;
-  $('evList').innerHTML = [...events].sort((a, b) => b.date.localeCompare(a.date)).map(e => {
+  const evDates = new Set(events.map(e => e.date)), items = [];
+  let run = [];
+  for (const r of [...rows].sort((a, b) => b.d.localeCompare(a.d))) {
+    if (evDates.has(r.d)) { if (run.length) items.push({ quiet: run }); run = []; items.push(events.find(e => e.date === r.d)); }
+    else run.push(r);
+  }
+  if (run.length) items.push({ quiet: run });
+  for (const e of events) if (!items.includes(e)) items.push(e);   // an event outside the day rows
+  $('evList').innerHTML = items.map(e => {
+    if (e.quiet) return quietCard(e.quiet);
     const x = e.explanation, nm = new Set(e.news_match || []), news = e.news || [];
     const match = x ? news.filter((_, i) => nm.has(i)) : [], other = x ? news.filter((_, i) => !nm.has(i)) : news;
     const [y, mo, d] = e.date.split('-');
@@ -672,7 +695,7 @@ function render() {
   const waiting = rows.filter(r => r.v > 0 && r.s === 0).length;
   $('moodNote').hidden = !waiting;
   $('moodNote').textContent = waiting ? `${waiting} of these days have posts that are not labelled yet, so no mood line is drawn for them. The AI labels them on later daily runs, oldest days last.` : '';
-  subjects(A); emotions(A); actions(T, A); calendar(rows, events); quoteCards(T); eventList(events); brief(T);
+  subjects(A); emotions(A); actions(T, A); calendar(rows, events); quoteCards(T); eventList(events, rows); brief(T);
   if (LIVE.brand !== T.name) { LIVE.brand = T.name; loadLive(); }
   writeHash();
 }
