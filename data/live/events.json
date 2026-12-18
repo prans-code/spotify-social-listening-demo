@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T11:22:05Z",
+ "generated_utc": "2026-12-18T21:45:10Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -350,26 +350,26 @@
     {
      "date": "2026-12-16",
      "volume": 907,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 69,
+     "positive": 28,
+     "neutral": 19,
+     "negative": 22
     },
     {
      "date": "2026-12-17",
      "volume": 881,
-     "opinions": 4,
-     "positive": 2,
-     "neutral": 1,
-     "negative": 1
+     "opinions": 68,
+     "positive": 18,
+     "neutral": 20,
+     "negative": 30
     },
     {
      "date": "2026-12-18",
-     "volume": 288,
-     "opinions": 52,
-     "positive": 14,
-     "neutral": 15,
-     "negative": 23
+     "volume": 775,
+     "opinions": 66,
+     "positive": 17,
+     "neutral": 18,
+     "negative": 31
     }
    ],
    "events": [
@@ -1025,26 +1025,26 @@
     {
      "date": "2026-12-16",
      "volume": 1254,
-     "opinions": 1,
-     "positive": 1,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 100,
+     "positive": 21,
+     "neutral": 45,
+     "negative": 34
     },
     {
      "date": "2026-12-17",
      "volume": 990,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 75,
+     "positive": 26,
+     "neutral": 22,
+     "negative": 27
     },
     {
      "date": "2026-12-18",
-     "volume": 409,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "volume": 881,
+     "opinions": 79,
+     "positive": 22,
+     "neutral": 26,
+     "negative": 31
     }
    ],
    "events": [
@@ -1700,26 +1700,26 @@
     {
      "date": "2026-12-16",
      "volume": 852,
-     "opinions": 2,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 2
+     "opinions": 29,
+     "positive": 15,
+     "neutral": 9,
+     "negative": 5
     },
     {
      "date": "2026-12-17",
      "volume": 787,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "opinions": 24,
+     "positive": 16,
+     "neutral": 5,
+     "negative": 3
     },
     {
      "date": "2026-12-18",
-     "volume": 344,
-     "opinions": 0,
-     "positive": 0,
-     "neutral": 0,
-     "negative": 0
+     "volume": 741,
+     "opinions": 33,
+     "positive": 21,
+     "neutral": 7,
+     "negative": 5
     }
    ],
    "events": [
