@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T20:34:33Z",
+ "generated_utc": "2026-12-20T10:53:29Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -373,11 +373,19 @@
     },
     {
      "date": "2026-12-19",
-     "volume": 537,
-     "opinions": 56,
-     "positive": 26,
-     "neutral": 15,
+     "volume": 633,
+     "opinions": 58,
+     "positive": 24,
+     "neutral": 19,
      "negative": 15
+    },
+    {
+     "date": "2026-12-20",
+     "volume": 190,
+     "opinions": 64,
+     "positive": 17,
+     "neutral": 18,
+     "negative": 29
     }
    ],
    "events": [
@@ -1056,11 +1064,19 @@
     },
     {
      "date": "2026-12-19",
-     "volume": 674,
-     "opinions": 115,
+     "volume": 823,
+     "opinions": 118,
      "positive": 49,
-     "neutral": 29,
+     "neutral": 32,
      "negative": 37
+    },
+    {
+     "date": "2026-12-20",
+     "volume": 313,
+     "opinions": 118,
+     "positive": 52,
+     "neutral": 30,
+     "negative": 36
     }
    ],
    "events": [
@@ -1739,11 +1755,19 @@
     },
     {
      "date": "2026-12-19",
-     "volume": 655,
-     "opinions": 21,
-     "positive": 17,
+     "volume": 772,
+     "opinions": 17,
+     "positive": 12,
      "neutral": 0,
-     "negative": 4
+     "negative": 5
+    },
+    {
+     "date": "2026-12-20",
+     "volume": 331,
+     "opinions": 11,
+     "positive": 8,
+     "neutral": 0,
+     "negative": 3
     }
    ],
    "events": [
