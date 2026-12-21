@@ -1060,1081 +1060,1078 @@
    ]
   }
  ],
- "live|summary|Apple Music|reliability|v1|577e909064": {
-  "headline": "Users report reliability concerns regarding outages, regional song availability, and unexpected app behaviour on Apple Music.",
-  "points": [
-   "Customers experience frustrating outages that disrupt music streaming and cause service downtime.",
-   "Downloaded songs frequently display as unavailable or regionally locked without clear reason.",
-   "Transitioning from legacy iTunes to Apple Music occasionally results in lost playlists or account issues.",
-   "Windows and older Apple TV clients present performance lags and stability problems."
-  ],
-  "praise": [
-   "Reliable playback volume",
-   "Service recovery confirmed",
-   "Quality streaming experience"
-  ],
-  "complaints": [
-   "Songs randomly grayed out",
-   "App crashes and outages",
-   "Poor Windows client performance"
-  ]
- },
- "live|topics|Spotify|k2|v1|f6d86b8cf9": [
+ "live|topics|Spotify|k2|v1|123c2f1d8f": [
   {
-   "label": "General music discussion",
-   "summary": "Users share varied thoughts, links, and annual review statistics related to music streaming platforms."
+   "label": "Spotify annual review",
+   "summary": "Users share reactions and jokes regarding their yearly music streaming summaries and wrapped statistics."
   },
   {
    "label": "Album link sharing",
-   "summary": "Users share direct links to specific music albums currently being listened to."
+   "summary": "Users share direct platform links to various music albums for others to listen to."
   }
  ],
- "live|topics|Spotify|k3|v1|fa37f17f3e": [
+ "live|topics|Spotify|k3|v1|679fec8630": [
   {
-   "label": "General platform discussion",
-   "summary": "Users discuss platform changes, service switching, and share links related to music streaming."
+   "label": "Music and playlists",
+   "summary": "Users discuss various songs, albums, and Spotify Wrapped features, sharing links and personal reactions to music selections."
   },
   {
-   "label": "Podcast episode sharing",
-   "summary": "Posts share links to new podcast episodes available across multiple streaming platforms."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct links to various music albums available on the streaming service."
-  }
- ],
- "live|topics|Spotify|k4|v1|9ec06b0851": [
-  {
-   "label": "General music discussion",
-   "summary": "Users discuss platform features, new releases, and share casual thoughts about music and services."
-  },
-  {
-   "label": "Spotify Wrapped sharing",
-   "summary": "People share and discuss their annual listening summaries, sometimes joking about unusual artists."
-  },
-  {
-   "label": "Podcast episode links",
-   "summary": "Creators and listeners share links to specific podcast episodes across Spotify, Apple, and YouTube."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users post direct links to various music albums available on the streaming platform."
-  }
- ],
- "live|topics|Spotify|k5|v1|10705eadec": [
-  {
-   "label": "Music platform alternatives",
-   "summary": "Users discuss alternative music services and share links or opinions regarding Spotify usage."
-  },
-  {
-   "label": "Annual listening summaries",
-   "summary": "Users share and discuss their yearly music listening statistics and personalised wrap-up reports."
-  },
-  {
-   "label": "Podcast episode links",
-   "summary": "Creators and listeners share links to specific podcast episodes across multiple streaming platforms."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct links to specific music albums and seasonal playlists available on the platform."
-  },
-  {
-   "label": "Top artist highlights",
-   "summary": "Users share details and names of their favourite musicians and most played recording artists."
-  }
- ],
- "live|topics|Spotify|k6|v1|accf0b45ee": [
-  {
-   "label": "Music streaming preferences",
-   "summary": "Users discuss app features, local files, and frustration with non-musical content like podcasts."
-  },
-  {
-   "label": "Cross-platform music links",
-   "summary": "Posts share links to tracks and albums across multiple streaming services including Spotify and Apple Music."
-  },
-  {
-   "label": "Annual listening summaries",
-   "summary": "Users share and discuss their yearly music listening statistics and wrapped data."
-  },
-  {
-   "label": "Podcast episode sharing",
-   "summary": "Posts share links to individual podcast episodes across various streaming platforms like YouTube and Apple."
-  },
-  {
-   "label": "Direct album sharing",
-   "summary": "Users share direct links to specific albums and releases available on Spotify."
-  },
-  {
-   "label": "Festival playlist promotion",
-   "summary": "Posts promote newly created playlists and lineups for upcoming summer music festivals."
-  }
- ],
- "live|topics|Spotify|k7|v1|d5c2d59769": [
-  {
-   "label": "General music discussion",
-   "summary": "Users share random thoughts, complaints about shuffle features, and brief music updates."
-  },
-  {
-   "label": "Music platform comparisons",
-   "summary": "Posts compare track availability and listening stats across Spotify, Apple Music, and YouTube."
-  },
-  {
-   "label": "Spotify Wrapped stats",
-   "summary": "Users share and discuss their annual listening summaries and personalised statistics."
-  },
-  {
-   "label": "Podcast episode shares",
-   "summary": "Posts promote new podcast episodes by sharing direct links to Spotify, Apple, and YouTube."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct links to specific music albums on Spotify."
-  },
-  {
-   "label": "Playlist creation",
-   "summary": "Users share links to custom music playlists they have created."
-  },
-  {
-   "label": "Festival playlists",
-   "summary": "Posts announce new festival playlists and share links for upcoming music events."
-  }
- ],
- "live|topics|Spotify|k8|v1|ce3b928862": [
-  {
-   "label": "General music sharing",
-   "summary": "Users share direct links and brief remarks about songs and albums available on Spotify."
-  },
-  {
-   "label": "Cross-platform music links",
-   "summary": "Posts compare track and album availability across Spotify, Apple Music, YouTube, and other services."
-  },
-  {
-   "label": "Annual listening statistics",
-   "summary": "Users discuss and share their yearly Spotify Wrapped music consumption summaries."
-  },
-  {
-   "label": "Podcast episode announcements",
-   "summary": "Creators share links to new podcast episodes available on Spotify, Apple, and YouTube."
-  },
-  {
-   "label": "Album and release links",
-   "summary": "Posts provide direct open links to various music albums on the platform."
-  },
-  {
-   "label": "Top artist mentions",
-   "summary": "Users list and discuss their favourite or top-played musical artists on the service."
-  },
-  {
-   "label": "Festival playlist promotions",
-   "summary": "Accounts advertise newly created playlists for upcoming music festivals alongside ticket information."
-  },
-  {
-   "label": "Spotify twin discussions",
-   "summary": "Users joke and share light-hearted comments about finding their musical counterpart via Spotify twin features."
-  }
- ],
- "live|topics|Spotify|k9|v1|48c5eaf7fb": [
-  {
-   "label": "General music discussion",
-   "summary": "Posts feature brief comments, reactions, and mixed remarks regarding music listening and streaming."
-  },
-  {
-   "label": "Cross platform sharing",
-   "summary": "Users share links to songs and albums across multiple platforms including Spotify, Apple Music, and YouTube."
-  },
-  {
-   "label": "Spotify wrapped reviews",
-   "summary": "Individuals discuss, share, or joke about their annual Spotify Wrapped listening summaries."
-  },
-  {
-   "label": "Podcast episode links",
-   "summary": "Posts share links to new podcast episodes available across various streaming services like Spotify and Apple."
-  },
-  {
-   "label": "Album recommendations",
-   "summary": "Users share links and opinions about full albums they are listening to or discovering."
-  },
-  {
-   "label": "Custom music playlists",
-   "summary": "People share and discuss newly created Spotify playlists tailored for specific events or moods."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Users share direct links to specific album pages they are currently enjoying."
-  },
-  {
-   "label": "Single track sharing",
-   "summary": "Posts promote and share links to individual music tracks for streaming and chilling."
-  },
-  {
-   "label": "Festival playlist promotions",
-   "summary": "Promotional posts share newly created playlists and ticket information for various upcoming music festivals."
-  }
- ],
- "live|topics|Spotify|k10|v1|bfdcd947f6": [
-  {
-   "label": "Music streaming and company updates",
-   "summary": "Users discuss general streaming preferences, company layoffs, and frustration with extra features like podcasts and social lists."
-  },
-  {
-   "label": "Cross platform music links",
-   "summary": "Posts share links to individual songs and albums across multiple music streaming platforms including Spotify, Apple Music, and YouTube."
-  },
-  {
-   "label": "Spotify Wrapped teasers",
-   "summary": "Users discuss and anticipate the release of the annual Spotify Wrapped feature and share their preferred artists."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Posts consist primarily of direct links to various music albums available on Spotify."
-  },
-  {
-   "label": "Podcast episode sharing",
-   "summary": "Users share direct links to specific podcast episodes available across Spotify, Apple Podcasts, and YouTube."
-  },
-  {
-   "label": "Listening age statistics",
-   "summary": "Users share and react to the listening age metrics provided by their Spotify Wrapped summaries."
-  },
-  {
-   "label": "Podcast episode links",
-   "summary": "Posts share direct links pointing to various podcast episodes available on Spotify."
-  },
-  {
-   "label": "Top artist mentions",
-   "summary": "Users share the names of their top featured music artists."
-  },
-  {
-   "label": "Festival playlist promotions",
-   "summary": "Posts advertise newly created festival playlists and ticket links for various music events and summer festivals."
-  },
-  {
-   "label": "Spotify twin discussions",
-   "summary": "Users share humorous remarks and locations regarding their assigned Spotify twins from annual summaries."
-  }
- ],
- "live|summary|Spotify|overall|v1|4bac3b38c4": {
-  "headline": "Public sentiment regarding Spotify highlights strong engagement with features like Wrapped alongside severe criticism over low artist payouts and AI content.",
-  "points": [
-   "Users frequently discuss and compare their annual Spotify Wrapped results, with mixed feelings ranging from amusement to fatigue over the trend.",
-   "Major concerns are raised about low royalty rates paid to musicians, with competitors like Tidal cited as more generous alternatives.",
-   "The presence of AI-generated music and automated tracks on the platform is heavily criticised by listeners and creators alike.",
-   "Some subscribers choose to cancel their accounts or migrate to rival streaming services due to ethical concerns and platform changes."
-  ],
-  "praise": [
-   "Discovering great music",
-   "Enjoying Spotify Wrapped",
-   "Finding listening twins"
-  ],
-  "complaints": [
-   "Abysmal artist payouts",
-   "Too much AI garbage",
-   "Poor user experience"
-  ]
- },
- "live|summary|Spotify|pricing|v1|425cd7a764": {
-  "headline": "Users voice growing frustration over Spotify pricing increases, low artist payouts, and an overwhelming volume of targeted ads.",
-  "points": [
-   "Many users feel Spotify subscription costs are rising while perceived value declines compared to alternatives.",
-   "Artist compensation per stream is widely criticised as being significantly lower than competitor platforms like Tidal and Qobuz.",
-   "Free tier listeners report experiencing excessive, repetitive, and irrelevant ad interruptions during music playback.",
-   "Several former subscribers have cancelled their plans, opting instead for physical media, local storage, or platform migration."
-  ],
-  "praise": [
-   "good alternative apps available",
-   "free trials appreciated",
-   "useful playlist discovery features"
-  ],
-  "complaints": [
-   "poor artist payouts",
-   "excessive ad breaks",
-   "rising subscription costs"
-  ]
- },
- "live|summary|Spotify|product|v1|6c95e691ed": {
-  "headline": "Public feedback highlights Spotify for its strong music discovery algorithm and popular year-end Wrapped feature.",
-  "points": [
-   "Users praise Spotify's recommendation algorithm and ability to seed new music discovery effectively.",
-   "The annual Spotify Wrapped feature drives high user engagement and widespread social sharing.",
-   "Critics express frustration over the rising presence of AI-generated content and slop on the platform.",
-   "Some users report dissatisfaction with playlist mixing and podcast pushing over music."
-  ],
-  "praise": [
-   "strong discovery algorithm",
-   "popular annual wrapped",
-   "extensive catalog access"
-  ],
-  "complaints": [
-   "ai generated content",
-   "poor playlist mixing",
-   "excessive podcast pushing"
-  ]
- },
- "live|summary|Spotify|reliability|v1|e35396e4b7": {
-  "headline": "Users report multiple reliability and service issues with Spotify, including offline playback failures and app lag.",
-  "points": [
-   "Users experience frequent problems with downloaded content disappearing or failing to play offline.",
-   "Performance issues such as slow UI loading times and high RAM usage are widely reported.",
-   "Playback glitches include random pausing, incorrect track remapping, and shuffle errors.",
-   "Service outages and connectivity problems prevent users from accessing accounts and streaming media."
-  ],
-  "praise": [
-   "Works fine sometimes",
-   "Better than alternatives",
-   "Good app integration"
-  ],
-  "complaints": [
-   "Randomly deletes downloads",
-   "High RAM usage",
-   "Fails offline playback"
-  ]
- },
- "live|qa|Spotify|all|v1|4cdebf54cd": [
-  {
-   "answer": "The most common complaints focus on low pay for artists, the promotion of artificial intelligence content and spam, intrusive advertising, and data privacy or storage concerns.",
-   "evidence": [
-    "Spotify severely underpays artists on its platform",
-    "Spotify promotes AI music so they don’t have to pay real artists",
-    "not listening to 4-5 straight fucking ads"
-   ]
-  },
-  {
-   "answer": "Users most frequently praise the vast music catalogue, playlist curation features like Discover Weekly, offline support, and the API reliability.",
-   "evidence": [
-    "listen to literally ANYTHING ever recorded",
-    "Discover Weekly on Spotify is usually a hit or miss. This week…it really hitting on all cylinders",
-    "only one that has not let me down is Spotify"
-   ]
-  },
-  {
-   "answer": "Feelings about pricing and value are mixed, with some noting the cost of subscriptions while others debate whether the service provides fair value given its ethical issues.",
-   "evidence": [
-    "It's us regular people who pay $11 a month fueling this",
-    "signed us up for a month of duo",
-    "I don't have a paid account so I'm just sitting in their servers costing them money"
-   ]
-  },
-  {
-   "answer": "Technical and reliability issues include app crashes caused by poor network handling, shuffle feature glitches, and hidden storage bloat.",
-   "evidence": [
-    "a spotty 5g just kills the app",
-    "SPOTIFY SHUFFLE IS THE WHORE OF THE WORLD",
-    "hidden Spotify setting can secretly eat up 70GB of space"
-   ]
-  },
-  {
-   "answer": "Competitors mentioned include Tidal, Qobuz, Apple Music, and Bandcamp. Users note that alternatives like Tidal and Qobuz offer better artist payouts and sound quality, though Spotify often retains a larger catalogue and better recommendation algorithms.",
-   "evidence": [
-    "I switched from Spotify to tidal a while ago and it’s strictly better",
-    "Qobuz pays even more than both",
-    "catalogue of music is smaller than what's on spotify"
-   ]
-  },
-  {
-   "answer": "The brand team should look first at addressing artist compensation concerns, reducing reliance on AI-generated spam, fixing persistent technical and storage bugs, and improving ad load frequency.",
-   "evidence": [
-    "Spotify severely underpays artists on its platform",
-    "Spotify promotes AI music so they don’t have to pay real artists",
-    "hidden Spotify setting can secretly eat up 70GB of space"
-   ]
-  }
- ],
- "live|topics|Netflix|k2|v1|c70198f65d": [
-  {
-   "label": "Series and movies",
-   "summary": "Users discuss various television series, movies, and specific scenes on streaming platforms."
-  },
-  {
-   "label": "YouTube video links",
-   "summary": "Comments consist mainly of shared video links and brief reactions to trailers."
-  }
- ],
- "live|topics|Netflix|k3|v1|e3a160c70f": [
-  {
-   "label": "General viewing reactions",
-   "summary": "Users share brief comments, celebrations and mentions of specific shows or movies they are watching on Netflix."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "Contributors discuss the BBC licence fee, expressing frustration over funding models and perceived double taxation regarding streaming services like Netflix."
-  },
-  {
-   "label": "YouTube link sharing",
-   "summary": "Posts consist primarily of shared YouTube URLs and short reactions to video trailers or content."
-  }
- ],
- "live|topics|Netflix|k4|v1|8986745992": [
-  {
-   "label": "General streaming content",
-   "summary": "Users discuss various shows, series, and links related to watching content on Netflix."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "People debate the BBC licence fee, taxation, and payments for streaming services."
-  },
-  {
-   "label": "Christmas and movies",
-   "summary": "Participants talk about watching upcoming festive films, novelisations, and Netflix movie releases."
-  },
-  {
-   "label": "YouTube video links",
-   "summary": "Posts share various YouTube links and trailers without further text discussion."
-  }
- ],
- "live|topics|Netflix|k5|v1|f49699e9bd": [
-  {
-   "label": "General streaming discussions",
-   "summary": "Users share random links, AI recommendation articles, and casual remarks about watching series and movies."
-  },
-  {
-   "label": "Past viewing memories",
-   "summary": "People discuss shows and films they watched years ago, alongside brief mentions of leaving the platform."
-  },
-  {
-   "label": "YouTube video links",
-   "summary": "Posts consist almost entirely of shared YouTube video links with very little accompanying text."
-  },
-  {
-   "label": "Pride and Prejudice",
-   "summary": "Users express mixed opinions, excitement, and disappointment regarding the Netflix adaptation of Pride and Prejudice."
-  },
-  {
-   "label": "Video link sharing",
-   "summary": "This cluster contains various short video links shared alongside brief exclamatory remarks."
-  }
- ],
- "live|topics|Netflix|k6|v1|17ba71f98f": [
-  {
-   "label": "General video content",
-   "summary": "Users mention various videos, documentaries, and shows available on streaming platforms like Netflix."
-  },
-  {
-   "label": "Series and movies",
-   "summary": "Discussions focus on the availability and adaptation of various Netflix series and films."
-  },
-  {
-   "label": "Streaming preferences",
-   "summary": "Viewers share what they are currently watching and finding on the streaming service."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "Comments debate the funding models, licence fees, and taxes related to public broadcasters and streaming services."
-  },
-  {
-   "label": "Viewing habits",
-   "summary": "Users comment on their current viewing habits and the shows they have started or finished."
-  },
-  {
-   "label": "YouTube links",
-   "summary": "Posts consist primarily of shared YouTube links and trailers related to online video content."
-  }
- ],
- "live|topics|Netflix|k7|v1|161b3596b8": [
-  {
-   "label": "Show and movie releases",
-   "summary": "Users discuss various shows, series, movies, documentaries, and release dates available on Netflix."
-  },
-  {
-   "label": "Streaming viewing habits",
-   "summary": "Contributors share personal viewing experiences, favourite shows, and recommendations for content streamed on Netflix."
-  },
-  {
-   "label": "BBC licence fee debate",
-   "summary": "Discussions focus on the BBC licence fee, taxation, and potential charges for Netflix subscribers accessing public broadcaster content."
-  },
-  {
-   "label": "General watching updates",
-   "summary": "Posts feature casual remarks, links, and updates about currently watching or browsing various series and movies."
-  },
-  {
-   "label": "YouTube video links",
-   "summary": "Users share YouTube links, trailers, and video clips related to entertainment content."
-  },
-  {
-   "label": "Pride and prejudice",
-   "summary": "Contributors share mixed opinions, reactions, and questions regarding a Pride and Prejudice adaptation on Netflix."
-  },
-  {
-   "label": "Awards and nominations",
-   "summary": "Posts list various film awards, categories, podcasts, and nominees connected to blog content."
-  }
- ],
- "live|topics|Netflix|k8|v1|0a64a01e61": [
-  {
-   "label": "General viewing discussions",
-   "summary": "Users discuss various shows, platform availability, and personal viewing experiences on streaming services."
-  },
-  {
-   "label": "Pride and prejudice",
-   "summary": "People discuss the adaptation of Pride and Prejudice as a Netflix series, sharing mixed views on its style."
-  },
-  {
-   "label": "Films and stories",
-   "summary": "Users share recommendations and thoughts about films, books, and documentaries available on streaming platforms."
-  },
-  {
-   "label": "Movies and releases",
-   "summary": "Posts discuss upcoming and current Christmas movies, novelisations, and theatrical or streaming releases."
-  },
-  {
-   "label": "BBC and streaming",
-   "summary": "Users debate funding models, the BBC licence fee, and comparisons between public broadcasters and commercial streaming services."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "People express frustration over paying the BBC licence fee and debate public versus private subscription models."
-  },
-  {
-   "label": "YouTube links",
-   "summary": "Posts consist primarily of shared YouTube links and brief comments about video trailers."
-  },
-  {
-   "label": "Video links shared",
-   "summary": "Users share various video links with short remarks and reactions."
-  }
- ],
- "live|topics|Netflix|k9|v1|c96235bd77": [
-  {
-   "label": "General streaming availability",
-   "summary": "Users discuss whether various films and shows are available to watch on Netflix."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "Posts compare the cost of Netflix to the BBC licence fee and taxation models."
-  },
-  {
-   "label": "Series and episodes",
-   "summary": "People talk about discovering and watching specific multi-part series on Netflix."
-  },
-  {
-   "label": "Current viewing habits",
-   "summary": "Users share what they are currently watching or finishing up on the platform."
-  },
-  {
-   "label": "Platform releases",
-   "summary": "Comments mention shows, films, and documentaries currently streaming on Netflix UK and other regions."
-  },
-  {
-   "label": "Documentary recommendations",
-   "summary": "Individuals discuss and recommend various factual documentaries available to watch on Netflix."
-  },
-  {
-   "label": "YouTube links",
-   "summary": "Posts share external YouTube video links and trailers related to the topics."
-  },
-  {
-   "label": "End of series",
-   "summary": "Users comment on how specific shows and documentaries conclude or what happens at the end."
-  },
-  {
-   "label": "Video links shared",
-   "summary": "Messages primarily consist of shared video links and brief remarks."
-  }
- ],
- "live|topics|Netflix|k10|v1|9b994a43b6": [
-  {
-   "label": "General watching habits",
-   "summary": "Users share casual mentions and emojis about watching various films, shows, and documentaries on Netflix."
-  },
-  {
-   "label": "Licence fee debate",
-   "summary": "Discussions focus on criticisms of the BBC licence fee, claims of double taxation, and funding models involving streaming services."
-  },
-  {
-   "label": "Watching shows",
-   "summary": "Viewers comment on specific titles they are currently watching or whether they would watch certain programmes without a subscription."
-  },
-  {
-   "label": "Netflix series",
-   "summary": "Posts highlight discussions about discovering and enjoying various multi-part series available on the platform."
-  },
-  {
-   "label": "Streaming platforms",
-   "summary": "Users discuss anime releases, documentaries, and general thoughts on the viability of streaming services."
-  },
-  {
-   "label": "Film discussions",
-   "summary": "Commenters share recommendations and thoughts on specific films available on Netflix, including adaptations and new releases."
-  },
-  {
-   "label": "YouTube links shared",
-   "summary": "Posts consist primarily of shared YouTube links and video references related to various content."
-  },
-  {
-   "label": "Awards and nominations",
-   "summary": "Listings and discussions detail upcoming Golden Globes categories and nominees for films, series, and podcasts."
-  },
-  {
-   "label": "Ray gunn release",
-   "summary": "Users share excitement, posters, and recommendations for the release of Brad Bird's animated feature Ray Gunn on Netflix."
-  },
-  {
-   "label": "Video links",
-   "summary": "Posts contain various YouTube links and brief user remarks."
-  }
- ],
- "live|summary|Netflix|overall|v1|67273d2763": {
-  "headline": "Public reactions to Netflix vary widely, highlighting frustrations with rising costs and adaptation choices alongside praise for specific documentaries and holiday films.",
-  "points": [
-   "Users frequently express frustration over rising subscription costs, potential streaming taxes, and bundling with other fees.",
-   "Several adaptations and original films receive mixed or negative feedback for casting, script choices, and perceived lack of quality.",
-   "Documentaries and true-crime series attract substantial attention, sparking mixed discussions about ethics and production choices.",
-   "Holiday movies and comfort watches receive positive mentions for being entertaining and family-friendly."
-  ],
-  "praise": [
-   "Engaging documentaries",
-   "Charming holiday movies",
-   "Strong lead performances"
-  ],
-  "complaints": [
-   "Rising subscription costs",
-   "Disappointing adaptations",
-   "Poor user interfaces"
-  ]
- },
- "live|summary|Netflix|pricing|v1|fa55f35603": {
-  "headline": "Users express frustration over rising Netflix subscription costs and the introduction of mandatory advertisements.",
-  "points": [
-   "Many users report frequent price hikes for Netflix subscriptions over time.",
-   "The inclusion of ads on subscription tiers has generated widespread annoyance.",
-   "Viewers mention cancelling accounts due to perceived poor value and rising fees.",
-   "Discussions highlight concerns over paying multiple streaming subscriptions alongside potential new taxes."
-  ],
-  "praise": [
-   "Enjoying specific shows",
-   "Finding cheaper workarounds",
-   "Appreciating offline content"
-  ],
-  "complaints": [
-   "Prices increasing continuously",
-   "Ads interrupting viewing",
-   "Value for money declining"
-  ]
- },
- "live|summary|Netflix|product|v1|d4c993d43e": {
-  "headline": "Public reactions to Netflix content and library changes highlight mixed viewer experiences across regions.",
-  "points": [
-   "Viewers discuss various new and returning adaptations available on the platform, including Pride and Prejudice.",
-   "Concerns are raised regarding regional content availability and sudden title removals.",
-   "Commenters debate the pacing and episode counts of several streaming series.",
-   "Positive feedback focuses on specific documentaries, comedy specials, and licensed films."
-  ],
-  "praise": [
-   "Great visual style",
-   "Engaging documentaries",
-   "Strong cast performances"
-  ],
-  "complaints": [
-   "Annoying background music",
-   "Disappointing series endings",
-   "Regional content limitations"
-  ]
- },
- "live|summary|Netflix|reliability|v1|b6de3d1e77": {
-  "headline": "Public feedback highlights ongoing issues with Netflix reliability, video compression, and audio synchronization during streaming.",
-  "points": [
-   "Users report frequent streaming glitches, connectivity problems, and unexpected outages during live events.",
-   "Multiple complaints focus on poor video compression, inaccurate colours, and low-resolution playback quality.",
-   "Audio issues such as low volume, crackling sounds, and synchronization delays are frequently mentioned.",
-   "Interface bugs include incorrect episode ordering and continuation errors in the watch history."
-  ],
-  "praise": [
-   "Useful at scale",
-   "Engaging subtitles",
-   "Appreciated content"
-  ],
-  "complaints": [
-   "Poor video compression",
-   "Live stream glitches",
-   "Audio sync issues"
-  ]
- },
- "live|qa|Netflix|all|v1|8b327450b7": [
-  {
-   "answer": "Common complaints involve series cancellations, perceived poor writing or half-hearted adaptations, and concerns over future price hikes.",
-   "evidence": [
-    "cancelled my not so \"smart\" Vizio TV because it was deemed not \"Smart\" enough",
-    "half-arse the writing",
-    "raising its prices to $40 a month"
-   ]
-  },
-  {
-   "answer": "People frequently praise specific documentaries, films, and series available on the platform, highlighting good casting, emotional impact, and engaging storytelling.",
-   "evidence": [
-    "Watching Fool Night on Netflix and DAMN!! Beautiful, poignant",
-    "watched a really good doc on photographer Richard Avedon",
-    "Episode 1 of The Glory on Netflix and im already hooked."
-   ]
-  },
-  {
-   "answer": "Opinions on price and value vary, with some expressing frustration over subscription costs, ads, and potential new levies, while others manage to find bundled value.",
-   "evidence": [
-    "paying a secondary premium rate in order to remove ads",
-    "not even worth a single pound",
-    "benchmark is £50 pm for broadband superfast and TV"
-   ]
-  },
-  {
-   "answer": "Technical issues mentioned include slow broadband speeds and network congestion experienced while streaming.",
-   "evidence": [
-    "broadband slow when streaming netflix: The Impact of Network Congestion"
-   ]
-  },
-  {
-   "answer": "Competitors like the BBC, Amazon, Disney, HBO, and YouTube are mentioned, often in discussions about content rights, streaming models, or licensing fees.",
-   "evidence": [
-    "HBO passed. Also it's a very HBO story",
-    "BBC is netflix it's not water",
-    "cancelled netflix, hbo, hulu etc"
-   ]
-  },
-  {
-   "answer": "The brand team should look into subscriber feedback regarding perceived declines in production quality, adaptation choices, and billing or pricing concerns.",
-   "evidence": [
-    "half-arse the writing",
-    "Netflix for me is because they’re locking art behind infinite paywalls.",
-    "Netflix is going to lose a lot of subscribers"
-   ]
-  }
- ],
- "live|topics|Apple Music|k2|v1|a1ea3aa59d": [
-  {
-   "label": "Music sharing and reactions",
-   "summary": "Users share short expressions of enjoyment, preferences for streaming platforms, and general enthusiasm for songs."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Posts consist primarily of direct links to specific albums available on the Apple Music platform."
-  }
- ],
- "live|topics|Apple Music|k3|v1|540b2c3273": [
-  {
-   "label": "Music streaming discussion",
-   "summary": "Users discuss finding tracks, artists, and sharing playlists on streaming platforms."
-  },
-  {
-   "label": "Current track shares",
-   "summary": "Posts share currently playing songs, artists, and albums alongside lyrics across platforms."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct web links to specific albums available on the streaming service."
-  }
- ],
- "live|topics|Apple Music|k4|v1|1d2f753452": [
-  {
-   "label": "Music listening habits",
-   "summary": "Users share general reactions, preferences, and thoughts regarding their music streaming experiences and artist selections."
-  },
-  {
-   "label": "Now playing updates",
-   "summary": "Posts feature automated or manual track shares detailing currently playing songs, artists, albums, and lyrics across platforms."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct URLs pointing to specific music albums available on the platform."
-  },
-  {
-   "label": "Song link sharing",
-   "summary": "Users post direct URLs and mentions of individual songs they like or listen to."
-  }
- ],
- "live|topics|Apple Music|k5|v1|6002e2f6d2": [
-  {
-   "label": "Music listening updates",
-   "summary": "Users share brief notes and reactions regarding older albums and individual songs they are currently listening to."
-  },
-  {
-   "label": "Now playing logs",
-   "summary": "Posts display automated or regular updates showing currently played tracks, artists, albums, and available lyrics."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Shared posts contain direct links to various music albums available on the platform."
-  },
-  {
-   "label": "Cross platform sharing",
-   "summary": "Users share music links, new playlists, and release announcements that reference multiple streaming services like Spotify and Apple Music."
-  },
-  {
-   "label": "Artist track promotion",
-   "summary": "Promotional posts share specific track and album links for a particular artist across different streaming services."
-  }
- ],
- "live|topics|Apple Music|k6|v1|7668839a98": [
-  {
-   "label": "Music listening updates",
-   "summary": "Users share short reactions, links, and updates about currently played albums and songs."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Automated or user posts sharing currently playing songs with links to Apple Music and lyrics."
-  },
-  {
-   "label": "Album link shares",
-   "summary": "Users share direct links to specific album pages on the Apple Music platform."
-  },
-  {
-   "label": "Playlist recommendations",
-   "summary": "Users share links to various curated playlists available on Apple Music."
-  },
-  {
-   "label": "Independent artist links",
-   "summary": "Posts featuring direct links to independent artist profile pages on Apple Music."
-  },
-  {
-   "label": "Hidden track discussions",
-   "summary": "Users discuss hidden tracks and playback settings related to music streaming apps."
-  }
- ],
- "live|topics|Apple Music|k7|v1|7c9bcc6347": [
-  {
-   "label": "Music listening updates",
-   "summary": "Users share short comments, emojis and tags about listening to various songs and albums."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Automated posts share currently playing songs with artist and platform details."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Posts consist primarily of shared links to albums on Apple Music."
-  },
-  {
-   "label": "Cross platform sharing",
-   "summary": "Users share links comparing music availability across Apple Music, Spotify and YouTube."
-  },
-  {
-   "label": "Triple j unearthed",
-   "summary": "Automated updates highlight independent Australian tracks featured on Triple J Unearthed."
-  },
-  {
-   "label": "Song link sharing",
-   "summary": "Posts share direct Apple Music links to specific individual songs."
-  },
-  {
-   "label": "Repeated track posts",
-   "summary": "Multiple automated posts share the same track by Nabihah Iqbal repeatedly."
-  }
- ],
- "live|topics|Apple Music|k8|v1|cafa170c9c": [
-  {
-   "label": "General music listening",
-   "summary": "Users share short comments, emojis, and general thoughts about listening to music on Apple Music."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Posts display automated or manual now playing updates featuring songs, artists, albums, and lyrics across platforms."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Users share direct links to specific albums available on Apple Music."
-  },
-  {
-   "label": "Cross platform sharing",
-   "summary": "Posts compare or share links across multiple streaming services including Apple Music and Spotify."
-  },
-  {
-   "label": "Triple J unearthed",
-   "summary": "Updates highlight independent tracks discovered through the Triple J Unearthed platform alongside music links."
-  },
-  {
-   "label": "Yearly listening summaries",
-   "summary": "Users discuss their annual music listening statistics, yearly replays, and end of year traditions."
-  },
-  {
-   "label": "Artist profile links",
-   "summary": "Posts share direct links to independent artist pages on Apple Music."
-  },
-  {
-   "label": "Featured independent tracks",
-   "summary": "Automated updates showcase specific tracks and albums from independent artists discovered via Triple J Unearthed."
-  }
- ],
- "live|topics|Apple Music|k9|v1|7f8bc9dd91": [
-  {
-   "label": "General music reactions",
-   "summary": "Users share short comments, emojis, and brief reactions regarding albums and songs they listen to."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Automated or user posts sharing currently playing songs with timestamps, artist details, and lyrics links."
-  },
-  {
-   "label": "Album link sharing",
-   "summary": "Posts sharing direct Apple Music album links for various musical releases."
-  },
-  {
-   "label": "Cross platform sharing",
-   "summary": "Users share music links referencing both Apple Music and other streaming services like Spotify."
-  },
-  {
-   "label": "Unearthed track logs",
-   "summary": "Track logs highlighting independent and emerging Australian music from Triple J Unearthed."
-  },
-  {
-   "label": "Shared song links",
-   "summary": "Direct links to specific songs available on Apple Music across different regions."
-  },
-  {
-   "label": "Annual replay summaries",
-   "summary": "Users sharing their yearly listening statistics and Apple Music Replay summaries."
-  },
-  {
-   "label": "Artist profile links",
-   "summary": "Direct links pointing to specific independent artist profiles on Apple Music."
-  },
-  {
-   "label": "Hot chip broadcasts",
-   "summary": "Repeated now playing status updates featuring tracks by the band Hot Chip."
-  }
- ],
- "live|topics|Apple Music|k10|v1|814c4470d9": [
-  {
-   "label": "Music listening updates",
-   "summary": "Users share short reactions and updates about the music tracks and albums they are currently listening to."
-  },
-  {
-   "label": "Now playing tracks",
-   "summary": "Automated and manual posts detailing currently playing songs, artists, and albums with lyric availability."
+   "label": "Podcast episodes",
+   "summary": "Posts share links to podcast episodes available across multiple platforms including Spotify, Apple Podcasts, and YouTube."
   },
   {
    "label": "Album links",
-   "summary": "Shared links directing users to specific album pages on the platform."
+   "summary": "Users share direct links to music albums for people to listen to on Spotify today."
+  }
+ ],
+ "live|topics|Spotify|k4|v1|9874032c23": [
+  {
+   "label": "Music streaming preferences",
+   "summary": "Users discuss listening to music, adding local files, and expressing frustration with non-music features like podcasts."
+  },
+  {
+   "label": "Annual listening summaries",
+   "summary": "Posts share statistics, minutes listened, and reactions to yearly review features and custom summaries."
+  },
+  {
+   "label": "Podcast episode links",
+   "summary": "Shared links direct listeners to specific podcast episodes available across various streaming platforms."
+  },
+  {
+   "label": "Shared album links",
+   "summary": "Users share direct links to specific music albums available on the streaming platform."
+  }
+ ],
+ "live|topics|Spotify|k5|v1|846150ca37": [
+  {
+   "label": "Music streaming links",
+   "summary": "Users share individual songs and video links from various streaming platforms including Spotify and YouTube."
+  },
+  {
+   "label": "Album and playlist sharing",
+   "summary": "Posts feature links to specific albums, festive tracks, and curated playlists available on Spotify."
+  },
+  {
+   "label": "Spotify wrapped summaries",
+   "summary": "Individuals discuss, anticipate, or share their annual Spotify Wrapped listening statistics and related memes."
+  },
+  {
+   "label": "Podcast episode links",
+   "summary": "Accounts share links to specific podcast episodes across multiple platforms like Apple, Spotify, and YouTube."
+  },
+  {
+   "label": "Now playing albums",
+   "summary": "Users post direct links to music albums they are currently listening to on Spotify."
+  }
+ ],
+ "live|topics|Spotify|k6|v1|1badded233": [
+  {
+   "label": "Song and artist shares",
+   "summary": "Users share links and mentions of specific songs, albums, and top artists on the platform."
+  },
+  {
+   "label": "Cross platform music",
+   "summary": "Posts compare or share links pointing to music available across multiple services like Spotify, Apple Music, and YouTube."
+  },
+  {
+   "label": "Annual listening summaries",
+   "summary": "Users discuss and share their yearly listening statistics and personalised wrapped summaries."
+  },
+  {
+   "label": "Podcast episode links",
+   "summary": "Posts share links to specific podcast episodes available on Spotify alongside other platforms like Apple and YouTube."
+  },
+  {
+   "label": "Album link shares",
+   "summary": "Users share direct links to music albums hosted on the streaming service."
+  },
+  {
+   "label": "Playlist and festival collections",
+   "summary": "Posts highlight custom music playlists, festival lineups, and related listening collections."
+  }
+ ],
+ "live|topics|Spotify|k7|v1|73e76546da": [
+  {
+   "label": "Music streaming links",
+   "summary": "Users share direct links and discuss listening to specific songs and albums on various platforms."
+  },
+  {
+   "label": "Multiplatform music sharing",
+   "summary": "Posts compare track availability and share links across Spotify, Apple Music, and YouTube."
+  },
+  {
+   "label": "Annual wrapped summaries",
+   "summary": "People discuss, anticipate, or share their yearly listening statistics summaries."
+  },
+  {
+   "label": "Podcast episode links",
+   "summary": "Users share links to specific podcast episodes available on Spotify, Apple, and YouTube."
+  },
+  {
+   "label": "Album links shared",
+   "summary": "Posts consist primarily of shared links to various music albums on the platform."
+  },
+  {
+   "label": "Playlist creation and sharing",
+   "summary": "Users discuss, request, or share custom music playlists for events and themes."
+  },
+  {
+   "label": "Top artist mentions",
+   "summary": "People share their most listened to musical artists based on their stats."
+  }
+ ],
+ "live|topics|Spotify|k8|v1|610b23d75b": [
+  {
+   "label": "Music and artists",
+   "summary": "Users discuss various songs, artists, and music tracks shared via Spotify and YouTube links."
+  },
+  {
+   "label": "Album recommendations",
+   "summary": "Listeners share links and thoughts on specific music albums for daily activities."
+  },
+  {
+   "label": "Podcast episodes",
+   "summary": "Posts share links to podcast episodes across multiple platforms including Spotify, Apple, and YouTube."
+  },
+  {
+   "label": "Spotify wrapped anticipation",
+   "summary": "Users react with excitement and anxiety to their yearly listening statistics and generated age metrics."
   },
   {
    "label": "Playlist sharing",
-   "summary": "Users share custom playlists and links across multiple streaming platforms including Apple Music and Spotify."
+   "summary": "People share curated music playlists and individual track links for different occasions."
+  },
+  {
+   "label": "Wrapped reactions",
+   "summary": "Users discuss and share their annual listening summaries and statistics."
+  },
+  {
+   "label": "Now playing albums",
+   "summary": "Listeners share direct links to albums they are currently enjoying."
+  },
+  {
+   "label": "Festival playlists",
+   "summary": "Promotional posts share new music playlists and ticket information for various upcoming summer festivals."
+  }
+ ],
+ "live|topics|Spotify|k9|v1|55d2aeda73": [
+  {
+   "label": "Song and album links",
+   "summary": "Users share links to songs and albums on Spotify alongside other platforms."
+  },
+  {
+   "label": "Cross platform music",
+   "summary": "Posts compare or share links across Spotify, Apple Music, and YouTube."
+  },
+  {
+   "label": "Spotify wrapped stats",
+   "summary": "Users discuss and share their annual listening statistics and Wrapped features."
+  },
+  {
+   "label": "Album and discography sharing",
+   "summary": "Several posts share direct links to specific albums and music releases."
+  },
+  {
+   "label": "Playlist sharing and creation",
+   "summary": "Users share custom playlists and discuss music collections for various occasions."
+  },
+  {
+   "label": "Podcast episode links",
+   "summary": "Posts share links to podcast episodes available on Spotify, Apple, and YouTube."
+  },
+  {
+   "label": "Top artist mentions",
+   "summary": "Users list their top artists based on their listening habits."
+  },
+  {
+   "label": "Podcast episode references",
+   "summary": "Various posts point listeners toward specific podcast episodes on Spotify."
+  },
+  {
+   "label": "Festival playlist promotion",
+   "summary": "Promotional posts share new festival playlists and ticket information."
+  }
+ ],
+ "live|topics|Spotify|k10|v1|59f4e4bbdf": [
+  {
+   "label": "General music sharing",
+   "summary": "Users share favourite songs and artists, occasionally debating whether to keep using the platform."
+  },
+  {
+   "label": "Podcast cross-promotion",
+   "summary": "Posts share links to podcast episodes available across multiple platforms including Spotify and YouTube."
+  },
+  {
+   "label": "Multi-platform music",
+   "summary": "Tracks and albums are shared alongside links to alternative streaming services like Apple Music and YouTube Music."
+  },
+  {
+   "label": "Annual listening summaries",
+   "summary": "Users discuss and share their yearly listening statistics and automated summaries."
+  },
+  {
+   "label": "Custom playlists",
+   "summary": "Users share curated music playlists for various themes, stories, and seasonal events."
+  },
+  {
+   "label": "Album links",
+   "summary": "Direct links to specific music albums are shared for listeners to access."
+  },
+  {
+   "label": "Top artists",
+   "summary": "Users share their most played musical artists and performers of the year."
+  },
+  {
+   "label": "Podcast episodes",
+   "summary": "Links are shared pointing listeners to specific audio podcast episodes and shows."
+  },
+  {
+   "label": "Podcast links",
+   "summary": "Short posts provide direct Spotify links to individual podcast episodes."
+  },
+  {
+   "label": "Festival playlists",
+   "summary": "New music playlists are advertised alongside line-ups and ticket information for upcoming music festivals."
+  }
+ ],
+ "live|summary|Spotify|overall|v1|3668a45087": {
+  "headline": "Users share mixed reviews about Spotify features like Wrapped alongside criticisms of creator payouts and platform changes.",
+  "points": [
+   "Many users enjoy Spotify Wrapped and discovering music or connecting with sound twins.",
+   "Several people are cancelling subscriptions or switching to competitors like Tidal due to ethical concerns.",
+   "Ad loads and app performance draw frequent criticism from unhappy listeners.",
+   "Some users prefer physical media or alternative platforms to better support independent artists."
+  ],
+  "praise": [
+   "Fun playlist discovery",
+   "Engaging annual wrapped",
+   "Convenient cross-device control"
+  ],
+  "complaints": [
+   "Poor artist payouts",
+   "Intrusive advertising",
+   "Clunky app updates"
+  ]
+ },
+ "live|summary|Spotify|pricing|v1|3f83a427ca": {
+  "headline": "Users express frustration over rising Spotify subscription costs and intrusive, repetitive advertisements.",
+  "points": [
+   "Many users report switching to alternatives like Tidal or Qobuz due to low artist payouts and pricing.",
+   "Free users complain about excessive, annoying ads interrupting music playback.",
+   "Some customers note that subscription prices continue to increase without a clear justification.",
+   "Independent artists highlight that stream thresholds and low payouts make Spotify financially unviable."
+  ],
+  "praise": [
+   "Good music discovery",
+   "Useful playlist features",
+   "Convenient family plans"
+  ],
+  "complaints": [
+   "Too many intrusive ads",
+   "Poor artist payouts",
+   "Rising subscription costs"
+  ]
+ },
+ "live|summary|Spotify|product|v1|901d6086b4": {
+  "headline": "Public reactions to Spotify highlight mixed feelings about its Wrapped feature, audio quality, and content availability.",
+  "points": [
+   "Users frequently discuss and share reactions to their annual Spotify Wrapped statistics and listening twins.",
+   "Some listeners note noticeable differences in audio quality compared to alternative streaming platforms like Tidal.",
+   "People often use Spotify for a mix of music, podcasts, and audiobooks, sometimes leading to eclectic listening profiles.",
+   "Content availability issues, such as missing tracks or removed albums, cause frustration among users."
+  ],
+  "praise": [
+   "Great for discovering new music",
+   "Engaging annual Wrapped feature",
+   "Extensive playlist variety"
+  ],
+  "complaints": [
+   "Poor audio quality",
+   "Inconsistent shuffle controls",
+   "Missing tracks and albums"
+  ]
+ },
+ "live|summary|Spotify|reliability|v1|8ce06f6244": {
+  "headline": "Users report multiple technical issues with Spotify reliability and playback.",
+  "points": [
+   "Users report major problems with offline downloads disappearing without warning.",
+   "Performance issues include high memory usage and slow loading times.",
+   "Playback glitches involve random pausing, song shuffling errors, and incorrect track mapping.",
+   "Podcast availability and episode syncing issues are frequently mentioned."
+  ],
+  "praise": [
+   "App works fine sometimes",
+   "Good for discovering music",
+   "Useful playlist sharing features"
+  ],
+  "complaints": [
+   "High storage usage",
+   "Frequent app crashes",
+   "Poor offline mode"
+  ]
+ },
+ "live|qa|Spotify|all|v1|12473279ff": [
+  {
+   "answer": "The most common complaints involve poor artist pay, the inclusion of AI-generated content or slop, annoying ads, and the yearly Wrapped feature.",
+   "evidence": [
+    "Spotify pays musicians jack shit",
+    "fed me AI slop",
+    "give you 5 thirty second ads"
+   ]
+  },
+  {
+   "answer": "Users frequently praise the discovery of new music, radios and mixes, the Wrapped feature, and seamless device control.",
+   "evidence": [
+    "best part of Spotify is its Radios and Mixes",
+    "I like the Wrapped thingys",
+    "very convenient time for this to come on the queue"
+   ]
+  },
+  {
+   "answer": "Opinions on price and value vary, with some noting cheaper subscription alternatives or questioning the worth, while others appreciate the service.",
+   "evidence": [
+    "slightly-buggier, slightly-cheaper Spotify clone",
+    "please tell me how I'm spending my money and if it's a subscription/service worth continuing"
+   ]
+  },
+  {
+   "answer": "Technical and reliability issues include server connection drops, login failures, app problems, and trouble loading offline music when traveling.",
+   "evidence": [
+    "Login, App, Server Connection",
+    "dårlig dekning så greier ikkje spotify å starte"
+   ]
+  },
+  {
+   "answer": "Competitors mentioned include Tidal, YouTube Music, Qobuz, Lyra, Soundcloud, and vinyl. Users state alternatives often pay artists better or ban AI music.",
+   "evidence": [
+    "I picked Tidal because Spotify kept doing awful things",
+    "YouTube Music has a tool to transfer over your existing playlists",
+    "I switched to Qobuz because they pay artists better"
+   ]
+  },
+  {
+   "answer": "The brand team should look at addressing user dissatisfaction regarding fair artist compensation, the reduction of AI content, and app reliability.",
+   "evidence": [
+    "Spotify pays musicians jack shit",
+    "fed me AI slop",
+    "Login, App, Server Connection"
+   ]
+  }
+ ],
+ "live|topics|Netflix|k2|v1|c6be5771de": [
+  {
+   "label": "Netflix content discussion",
+   "summary": "Users discuss various shows, release dates, and streaming availability on the platform."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts primarily consist of shared YouTube video URLs and trailers related to media content."
+  }
+ ],
+ "live|topics|Netflix|k3|v1|f18b3c85a2": [
+  {
+   "label": "General viewing discussions",
+   "summary": "Users discuss various shows, movies, and recommendations available on streaming platforms using mixed reactions."
+  },
+  {
+   "label": "Licence fee debates",
+   "summary": "Contributors debate television licensing costs, public broadcaster funding, and potential streaming service taxes."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts consist primarily of shared links to external video content and trailers."
+  }
+ ],
+ "live|topics|Netflix|k4|v1|7944c54bc4": [
+  {
+   "label": "General streaming discussions",
+   "summary": "Users share random thoughts, links, and reactions related to watching films and series on streaming platforms."
+  },
+  {
+   "label": "BBC licence fee",
+   "summary": "Contributors debate the BBC licence fee, potential taxes on streaming services like Netflix, and perceived double taxation."
+  },
+  {
+   "label": "Christmas and films",
+   "summary": "People discuss various films, novelisations, and holiday movie viewings available on Netflix and other platforms."
+  },
+  {
+   "label": "Shared video links",
+   "summary": "Posts consist primarily of shared video links without substantial accompanying text or discussion."
+  }
+ ],
+ "live|topics|Netflix|k5|v1|f5dfbff8d1": [
+  {
+   "label": "General streaming content",
+   "summary": "Users discuss various shows, movies, and links related to Netflix and YouTube."
+  },
+  {
+   "label": "BBC licence fee",
+   "summary": "Comments debate the fairness of the BBC licence fee and its relation to streaming services like Netflix."
+  },
+  {
+   "label": "Current viewing habits",
+   "summary": "Viewers share what series and films they are currently watching or have finished on Netflix."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts consist mostly of shared YouTube links and short reactions."
+  },
+  {
+   "label": "Pride and prejudice",
+   "summary": "Users express mixed opinions about the Netflix adaptation of Pride and Prejudice."
+  }
+ ],
+ "live|topics|Netflix|k6|v1|104afedc5d": [
+  {
+   "label": "General streaming content",
+   "summary": "Users share brief reactions, emojis, and general comments about watching series and movies on streaming platforms."
+  },
+  {
+   "label": "Licence fee debate",
+   "summary": "Contributors discuss the funding models for public broadcasters, comparing subscription costs and potential taxation for streaming services."
+  },
+  {
+   "label": "Viewing habits and quality",
+   "summary": "People discuss specific shows they rewatch, viewing preferences, and occasional complaints regarding poor streaming signal quality."
+  },
+  {
+   "label": "Series seasons and episodes",
+   "summary": "Posts focus on specific seasons, episode releases, show progression, and thoughts on the varying quality across multiple seasons."
+  },
+  {
+   "label": "YouTube links and trailers",
+   "summary": "Comments consist largely of shared video links and references to online clips or promotional material."
+  },
+  {
+   "label": "Adaptations and opinions",
+   "summary": "Viewers express mixed reactions and ask for opinions regarding a recent literary adaptation released on the platform."
+  }
+ ],
+ "live|topics|Netflix|k7|v1|0bf22002b2": [
+  {
+   "label": "General streaming content",
+   "summary": "Users discuss various shows, movies, and links available on the platform."
+  },
+  {
+   "label": "Licence fee debate",
+   "summary": "Contributors debate the BBC licence fee, taxes, and funding models related to streaming services."
+  },
+  {
+   "label": "Series and documentaries",
+   "summary": "Viewers talk about specific seasons and documentaries available to watch."
+  },
+  {
+   "label": "Current viewing habits",
+   "summary": "People share what they are currently watching and give brief viewing feedback."
+  },
+  {
+   "label": "Christmas films",
+   "summary": "Users discuss holiday movies, festive specials, and seasonal viewing choices."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts contain shared video links and trailers from YouTube."
+  },
+  {
+   "label": "World Cup rights",
+   "summary": "Discussions focus on Netflix securing the broadcast rights for upcoming FIFA World Cup tournaments."
+  }
+ ],
+ "live|topics|Netflix|k8|v1|7932bcb281": [
+  {
+   "label": "General streaming updates",
+   "summary": "Posts discuss global streaming rights, new releases, and general viewing recommendations on Netflix."
+  },
+  {
+   "label": "Series and shows",
+   "summary": "Users discuss various television series and multi-part shows currently available on the platform."
+  },
+  {
+   "label": "Licence fee debate",
+   "summary": "Conversations focus on public broadcasting funding, taxation, and comparisons between the BBC and streaming services."
+  },
+  {
+   "label": "Viewing experiences",
+   "summary": "Users share personal viewing habits, opinions on specific titles, and reactions to ongoing shows."
+  },
+  {
+   "label": "Daily streaming content",
+   "summary": "Discussions cover daily updates, digital memberships, and specific films or events watched throughout the day."
+  },
+  {
+   "label": "Video link sharing",
+   "summary": "Users share external video links and trailers related to various online content."
+  },
+  {
+   "label": "Popular franchise references",
+   "summary": "Posts reference characters and storylines from major franchises like Star Wars, One Piece, and various streaming adaptations."
+  },
+  {
+   "label": "Shared video links",
+   "summary": "This cluster consists primarily of shared video links and brief commentary."
+  }
+ ],
+ "live|topics|Netflix|k9|v1|7d5a1a267f": [
+  {
+   "label": "General viewing comments",
+   "summary": "Users share random remarks, links, and questions regarding various shows and films available on streaming platforms."
+  },
+  {
+   "label": "Series and episodes",
+   "summary": "Discussants mention discovering, watching, and discussing multi-part television series and spy shows on the platform."
+  },
+  {
+   "label": "Watching experiences",
+   "summary": "People comment on what they are currently viewing, ranging from documentaries to specific shows, often sharing recommendations."
+  },
+  {
+   "label": "Daily streaming content",
+   "summary": "Users discuss holiday viewing, digital memberships, and specific titles like Pride and Prejudice available to stream throughout the day."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts consist primarily of shared YouTube links and brief reactions to video content."
+  },
+  {
+   "label": "Affection and subscriptions",
+   "summary": "Users express their fondness for particular actors and shows while considering whether to sign up for subscriptions."
+  },
+  {
+   "label": "Pride and Prejudice",
+   "summary": "Viewers share mixed opinions, questions, and reactions regarding the new adaptation of Pride and Prejudice on the service."
+  },
+  {
+   "label": "Ray Gunn release",
+   "summary": "Commenters discuss the release, posters, and anticipation for the animated feature Ray Gunn coming to the platform."
+  },
+  {
+   "label": "YouTube links and shares",
+   "summary": "The posts contain various YouTube links shared by users alongside brief remarks."
+  }
+ ],
+ "live|topics|Netflix|k10|v1|5b99928fa5": [
+  {
+   "label": "Documentary and film reactions",
+   "summary": "Users share negative and critical responses to specific documentaries and films available on the platform."
+  },
+  {
+   "label": "Licence fee and tax",
+   "summary": "Discussions focus on debates regarding public broadcasting fees, taxation models, and financial contributions linked to streaming services."
+  },
+  {
+   "label": "Christmas and book adaptations",
+   "summary": "Viewers discuss festive holiday films, book adaptations, and personal habits regarding re-watching favourite shows."
+  },
+  {
+   "label": "Casual viewing and recommendations",
+   "summary": "Users casually discuss what they are currently watching or share recommendations for shows and films."
+  },
+  {
+   "label": "Series and seasonal releases",
+   "summary": "Posts mention multi-part series, upcoming seasons, and regional availability of drama and spy shows."
+  },
+  {
+   "label": "Streaming availability and platforms",
+   "summary": "Conversations centre on platform availability, titles returning to streaming services, and alternative viewing options."
+  },
+  {
+   "label": "Movie nights and cinema",
+   "summary": "Viewers share experiences about watching films at home versus going to the cinema."
+  },
+  {
+   "label": "YouTube video links",
+   "summary": "Posts consist primarily of shared YouTube links and trailers related to various topics."
+  },
+  {
+   "label": "Franchises and major titles",
+   "summary": "Users reference characters and plots from popular fantasy and science fiction franchises alongside platform adaptations."
+  },
+  {
+   "label": "External video links",
+   "summary": "This cluster contains short posts sharing various external video links without additional commentary."
+  }
+ ],
+ "live|summary|Netflix|overall|v1|05a520036d": {
+  "headline": "Public reactions to Netflix vary widely, spanning debates on licensing fees, service disruptions, and popular series reviews.",
+  "points": [
+   "Users frequently debate the crossover between TV licensing fees and streaming services like Netflix.",
+   "Several comments discuss specific shows and films available on the platform, including adaptations and documentaries.",
+   "Technical issues and pricing concerns receive notable negative feedback from subscribers.",
+   "Many viewers share positive experiences regarding comedy specials, comfort movies, and binge-worthy series."
+  ],
+  "praise": [
+   "Enjoyable Christmas movie selections",
+   "Engaging series adaptations",
+   "High quality standup specials"
+  ],
+  "complaints": [
+   "Service outages and glitches",
+   "Frustration over subscription pricing",
+   "Disappointing quality in some content"
+  ]
+ },
+ "live|summary|Netflix|pricing|v1|64e8c7d1a2": {
+  "headline": "Users express frustration over rising subscription costs, intrusive advertisements, and proposed taxes on Netflix and streaming services.",
+  "points": [
+   "Many viewers are considering cancelling their Netflix subscriptions due to increasing monthly fees and added costs.",
+   "People are annoyed by frequent ads appearing on Netflix despite already paying for the service.",
+   "Proposed government fees linking Netflix usage to funding the BBC have drawn widespread public anger.",
+   "The acquisition of live sports rights, such as the World Cup, behind a Netflix paywall has disappointed many fans."
+  ],
+  "praise": [
+   "Good value sometimes",
+   "Decent content library",
+   "Easy to use"
+  ],
+  "complaints": [
+   "Rising monthly fees",
+   "Too many advertisements",
+   "Unfair extra charges"
+  ]
+ },
+ "live|summary|Netflix|product|v1|a008d9d745": {
+  "headline": "Viewers share mixed feedback on Netflix content, pointing out standout shows alongside disappointments in recent adaptations.",
+  "points": [
+   "Several users discussed the new adaptation of Pride and Prejudice, noting varied responses to casting and creative choices.",
+   "Viewers praised several documentary films and series on the platform, such as 14th and The Mosquito Bowl.",
+   "Concerns were raised regarding audio mixing and technical accuracy in certain original dramas like Trinity.",
+   "Subscribers expressed frustration over the removal of favorite shows and lack of physical media releases."
+  ],
+  "praise": [
+   "Engaging documentaries",
+   "Strong lead performances",
+   "Visually impressive animation"
+  ],
+  "complaints": [
+   "Poor audio quality",
+   "Disappointing adaptations",
+   "Removed favorite shows"
+  ]
+ },
+ "live|summary|Netflix|reliability|v1|19d325ea41": {
+  "headline": "Users report multiple technical issues with Netflix, focusing on streaming reliability, audio sync, and video quality.",
+  "points": [
+   "Users frequently experience severe audio sync problems and low volume levels during broadcasts.",
+   "Multiple complaints highlight poor video compression, incorrect color saturation, and low-resolution streams.",
+   "Playback errors, random ordering of episodes, and freezing issues disrupt the viewing experience.",
+   "Outage reports and streaming glitches during live events indicate ongoing reliability concerns."
+  ],
+  "praise": [
+   "Subtitles provide amusing moments",
+   "Scaling architecture handles complexity",
+   "Appreciated content availability"
+  ],
+  "complaints": [
+   "Poor audio sync",
+   "Video compression issues",
+   "Live streaming glitches"
+  ]
+ },
+ "live|qa|Netflix|all|v1|2b031cd508": [
+  {
+   "answer": "Common complaints include ads, price rises, content quality, and unhelpful interface features such as auto-skipping credits and intrusive pop-ups.",
+   "evidence": [
+    "I got ads on Netflix and Amazon, and it's absolutely dogshit.",
+    "I had forgotten Netflix started running ads on top of upping subscription prices",
+    "Auto skipping credits especially I hate how Max Engagement Brained this fucking service is"
+   ]
+  },
+  {
+   "answer": "People frequently praise specific original series, documentaries, and lead performances, highlighting shows like North of North, The Diplomat, and 14th.",
+   "evidence": [
+    "NorthOfNorth on @[user] is amazing.",
+    "The Diplomat on Netflix.",
+    "I watched Ava DuVernay’s 14th on Netflix. Brilliant!"
+   ]
+  },
+  {
+   "answer": "Opinions on price and value vary, with some feeling subscriptions cost too much for what is offered, while others are fine with the monthly fee.",
+   "evidence": [
+    "Netflix, for example, costs more pcm for their top tier package",
+    "I have Netflix and I'm fine if I have to pay $18 a month",
+    "where does all that money go?"
+   ]
+  },
+  {
+   "answer": "Technical issues mentioned include streaming restrictions such as being unable to cast from phones to airplay devices.",
+   "evidence": [
+    "Netflix not letting people stream from their phone to an airplay device is beyond ridiculous"
+   ]
+  },
+  {
+   "answer": "Competitors like Amazon Prime Video, Disney+, Apple TV, and the BBC are mentioned, with some noting that Netflix compares unfavourably on cost or features.",
+   "evidence": [
+    "Spotify is £12 pm, Netflix £15. Nearly double the BBC",
+    "Watching Silo on the apple's not-netflix"
+   ]
+  },
+  {
+   "answer": "The brand team should look into user interface annoyances like auto-skipping credits, ad integration, and the rising subscription pricing.",
+   "evidence": [
+    "Auto skipping credits especially I hate how Max Engagement Brained this fucking service is",
+    "I got ads on Netflix and Amazon",
+    "Netflix started running ads on top of upping subscription prices"
+   ]
+  }
+ ],
+ "live|topics|Apple Music|k2|v1|a17e038571": [
+  {
+   "label": "Music streaming complaints",
+   "summary": "Users discuss song selections, lyrics, and compare Apple Music unfavourably with other platforms."
+  },
+  {
+   "label": "Album link sharing",
+   "summary": "Posts consist entirely of shared web links to specific music albums."
+  }
+ ],
+ "live|topics|Apple Music|k3|v1|2a13019d28": [
+  {
+   "label": "Music listening reactions",
+   "summary": "Users share brief expressions of enjoyment and emotional reactions to various songs and albums."
+  },
+  {
+   "label": "Current track shares",
+   "summary": "Automated or user posts share currently playing songs across streaming platforms alongside lyrics."
+  },
+  {
+   "label": "Direct album links",
+   "summary": "Posts consist entirely of direct web links to specific music albums on the streaming platform."
+  }
+ ],
+ "live|topics|Apple Music|k4|v1|f80fbb6ecd": [
+  {
+   "label": "General music discussion",
+   "summary": "Users share brief thoughts, reactions, and light remarks about various songs and artists."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Users post automated updates of currently playing songs, artists, albums, and lyrics across streaming services."
+  },
+  {
+   "label": "Shared album links",
+   "summary": "Users share direct URLs pointing to specific music albums available on the streaming platform."
+  },
+  {
+   "label": "Unearthed track logs",
+   "summary": "Users share automated logs of independent and emerging tracks discovered through radio broadcasts and streaming platforms."
+  }
+ ],
+ "live|topics|Apple Music|k5|v1|941e1bec4e": [
+  {
+   "label": "General music discussion",
+   "summary": "Users share brief reactions, news links, and commentary mentioning various streaming platforms and albums."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Posts display currently playing songs and artists, often alongside lyrics and links to multiple music services."
+  },
+  {
+   "label": "Shared album links",
+   "summary": "Users share direct links to specific music albums available on the platform across different regions."
+  },
+  {
+   "label": "Individual song links",
+   "summary": "The posts consist of direct web links to specific individual songs available on the service."
+  },
+  {
+   "label": "Featured artist links",
+   "summary": "Posts share direct profile links to various musical artists available on the streaming platform."
+  }
+ ],
+ "live|topics|Apple Music|k6|v1|86102a9866": [
+  {
+   "label": "General music reactions",
+   "summary": "Users share short, informal reactions and exclamations about currently playing songs and albums."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Automated or routine posts share details of currently playing songs, artists, and albums."
+  },
+  {
+   "label": "Album link shares",
+   "summary": "Users share direct URL links pointing to specific albums on the music streaming platform."
+  },
+  {
+   "label": "Cross platform sharing",
+   "summary": "Posts compare or share links across multiple streaming services including Spotify and Apple Music."
+  },
+  {
+   "label": "Unearthed track logs",
+   "summary": "Frequent automated posts log newly discovered tracks originating from radio station features."
+  },
+  {
+   "label": "Playlist sharing",
+   "summary": "Users share links to custom music playlists they have created or discovered."
+  }
+ ],
+ "live|topics|Apple Music|k7|v1|801e9c3054": [
+  {
+   "label": "Music listening reactions",
+   "summary": "Users share short comments and reactions about various songs and albums."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Posts list currently playing songs with links to Apple Music and YouTube Music."
+  },
+  {
+   "label": "Album link shares",
+   "summary": "Users share direct links to specific albums on Apple Music."
+  },
+  {
+   "label": "Streaming service comparisons",
+   "summary": "Posts compare Apple Music with Spotify and other streaming platforms."
+  },
+  {
+   "label": "Unearthed track updates",
+   "summary": "Automated or user posts share now playing tracks from Triple J Unearthed."
+  },
+  {
+   "label": "Velvet theory streams",
+   "summary": "Posts promote tracks by Velvet Theory with Apple Music and Deezer links."
+  },
+  {
+   "label": "Album release links",
+   "summary": "Users share various album links with brief introductory comments."
+  }
+ ],
+ "live|topics|Apple Music|k8|v1|f0b575a378": [
+  {
+   "label": "General music sharing",
+   "summary": "Users share random thoughts alongside links to albums and songs."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Automated posts share currently playing songs with lyrics and platform links."
+  },
+  {
+   "label": "Album link sharing",
+   "summary": "Posts consist primarily of direct links to albums across different regions."
   },
   {
    "label": "Unearthed track highlights",
-   "summary": "Regular posts highlighting new independent tracks featured on Triple J Unearthed."
+   "summary": "Automated updates showcase tracks featured on Triple J Unearthed."
   },
   {
-   "label": "Song links",
-   "summary": "Direct links to individual songs available on the streaming service."
+   "label": "Song link sharing",
+   "summary": "Users share direct links to individual songs on Apple Music."
   },
   {
-   "label": "Streaming service discussions",
-   "summary": "Conversations about streaming subscriptions, platform availability, promotions, and listening habits."
+   "label": "Let and album links",
+   "summary": "Posts combine brief phrases containing let with various album links."
   },
   {
-   "label": "Annual music recaps",
-   "summary": "Excitement and announcements regarding the release of annual Apple Music Replay summaries."
+   "label": "Artist link sharing",
+   "summary": "Posts consist of direct links to artist profile pages on Apple Music."
   },
   {
-   "label": "General reactions",
-   "summary": "Short enthusiastic responses, album shares, and complaints about app behaviour."
-  },
-  {
-   "label": "Diverse music thoughts",
-   "summary": "Random thoughts on song writing, seasonal moods, special playlists, and listening statistics."
+   "label": "Repeated track updates",
+   "summary": "Automated logs repeatedly share the same track details and lyrics."
   }
  ],
- "live|summary|Apple Music|overall|v1|5a978dba82": {
-  "headline": "Users share mixed feedback on Apple Music, praising audio quality and curation while highlighting interface and regional availability issues.",
+ "live|topics|Apple Music|k9|v1|75657d1dbf": [
+  {
+   "label": "General music sharing",
+   "summary": "Users share short comments, emojis and general reactions to tracks and playlists."
+  },
+  {
+   "label": "Automated song logs",
+   "summary": "Posts featuring automated now playing status updates with song details and lyrics."
+  },
+  {
+   "label": "Album link sharing",
+   "summary": "Shared links pointing directly to specific album pages on Apple Music."
+  },
+  {
+   "label": "Triple J tracking",
+   "summary": "Automated song shares featuring tracks discovered through Triple J Unearthed."
+  },
+  {
+   "label": "Love song posts",
+   "summary": "Track shares focused specifically on love songs alongside general expressions of affection."
+  },
+  {
+   "label": "Annual listening reflections",
+   "summary": "Users reflect on their yearly listening habits and traditions surrounding music consumption."
+  },
+  {
+   "label": "Release link sharing",
+   "summary": "Posts containing links to various music albums and releases with brief introductory remarks."
+  },
+  {
+   "label": "Replay feature announcements",
+   "summary": "Users share excitement regarding the release of their annual Apple Music Replay statistics."
+  },
+  {
+   "label": "Artist link sharing",
+   "summary": "Direct links to specific artist profile pages on the platform."
+  }
+ ],
+ "live|topics|Apple Music|k10|v1|9c12729a2c": [
+  {
+   "label": "General music discussion",
+   "summary": "Users share short thoughts, reactions, and links related to listening to music across platforms."
+  },
+  {
+   "label": "Now playing tracks",
+   "summary": "Automated or user posts sharing currently playing songs with artist and track details."
+  },
+  {
+   "label": "Album link shares",
+   "summary": "Direct links to specific music albums hosted on the streaming service."
+  },
+  {
+   "label": "Triple J Unearthed",
+   "summary": "Track announcements featuring independent Australian artists from the Unearthed platform."
+  },
+  {
+   "label": "Song link shares",
+   "summary": "Direct links to individual songs available on the platform."
+  },
+  {
+   "label": "Yearly music reviews",
+   "summary": "Discussions and reflections on annual listening habits and year-end music round-ups."
+  },
+  {
+   "label": "Love themed tracks",
+   "summary": "Shared lists of currently playing songs that feature love-related titles or themes."
+  },
+  {
+   "label": "Album release shares",
+   "summary": "Posts featuring links to newly available albums and related phrases."
+  },
+  {
+   "label": "Apple Music Replay",
+   "summary": "Reactions and announcements regarding the release of annual listener statistics."
+  },
+  {
+   "label": "Artist page links",
+   "summary": "Direct links to specific artist profiles on the music platform."
+  }
+ ],
+ "live|summary|Apple Music|overall|v1|b20d83df95": {
+  "headline": "Users shared mixed views on Apple Music features, praising audio quality while noting interface and replay frustrations.",
   "points": [
-   "Listeners frequently highlight the excellent sound quality, including Dolby Atmos support and superior mixing compared to other streaming services.",
-   "The yearly recap features, such as Apple Music Replay, receive widespread attention and humorous reactions regarding listening habits.",
-   "Some users report frustration with app design changes, particularly regarding icon color updates and year-in-review formatting.",
-   "Regional catalog restrictions and missing tracks continue to cause occasional annoyance for subscribers trying to access specific albums."
+   "Many users praised the high audio quality and lossless tier on Apple Music compared to other platforms.",
+   "The integration of local files and cloud uploads from sources like Bandcamp received positive feedback.",
+   "Several complaints focused on buggy UI elements, annoying animated album covers, and missing tracking data for Replay.",
+   "Users noted difficulties with regional availability, scrobbling, and specific client apps on Windows and older hardware."
   ],
   "praise": [
-   "Superior sound mixing",
-   "Breathtaking playlist range",
-   "Seamless ecosystem integration"
+   "Fantastic audio quality",
+   "Great curated playlists",
+   "Easy local file uploads"
   ],
   "complaints": [
-   "App icon redesigns",
-   "Regional album grey-outs",
-   "Inconvenient autoplay behavior"
+   "Unreliable replay stats",
+   "Clunky user interface",
+   "Regional song availability"
   ]
  },
- "live|summary|Apple Music|pricing|v1|d9061efb9e": {
-  "headline": "Public reactions to Apple Music highlight ongoing concerns regarding subscription pricing, perceived high costs, and unwanted promotional pop-ups.",
+ "live|summary|Apple Music|pricing|v1|f550d6d9bc": {
+  "headline": "Users express mixed views on Apple Music pricing, subscription models, and promotional pop-ups.",
   "points": [
-   "Users frequently debate whether streaming subscriptions like Apple Music offer better long-term value than buying physical media such as CDs.",
-   "Some people express frustration over recurring monthly subscription costs, comparing Apple Music unfavourably to free alternatives or bundled services.",
-   "Promotional ads and pop-ups within Apple's ecosystem are highlighted as an irritating experience for users trying to manage settings.",
-   "Free trial offers are appreciated by new users testing out features before committing to paid monthly tiers."
+   "Several users consider Apple Music too expensive and prefer alternative ways to own music, such as collecting CDs.",
+   "Some commenters highlight that YouTube Music offers better value because it comes bundled with YouTube Premium.",
+   "A few users complain about intrusive promotional pop-ups and subscription charges that catch them off guard.",
+   "Others appreciate free trial periods or find the monthly fee worthwhile for continuous access to new music."
   ],
   "praise": [
-   "Free trial offers",
-   "Great bundled perks",
-   "Access to new music"
+   "free trial periods",
+   "good value bundles",
+   "access to new music"
   ],
   "complaints": [
-   "High subscription costs",
-   "Unwanted promotional ads",
-   "Renting instead of owning"
+   "too expensive",
+   "intrusive pop-ups",
+   "subscription confusion"
   ]
  },
- "live|summary|Apple Music|product|v1|c0225f1ba6": {
-  "headline": "Users share mixed reviews on Apple Music features, audio quality, and catalog consistency.",
+ "live|summary|Apple Music|product|v1|a9510241d2": {
+  "headline": "Users share mixed views on Apple Music features, audio quality, and yearly recap statistics.",
   "points": [
-   "Users appreciate the Lossless audio and Dolby Atmos support, noting the fidelity compared to competitors.",
-   "The Replay feature is popular, though some find stats inaccurate due to imported local files.",
-   "Desktop layout and features like station algorithms receive criticism for being difficult to navigate.",
-   "Some users report missing tracks, unorganized playlists, and regional catalog limitations."
+   "Listeners praise Apple Music for superior audio mixing, lossless quality, and high-resolution album artwork.",
+   "Many users highlight the wide range and quality of official platform playlists and deep catalog availability.",
+   "The annual Replay recap draws criticism for skipping months, arriving too early, and poor formatting.",
+   "Some subscribers report frustrating interface quirks, library management issues, and platform crossover friction."
   ],
   "praise": [
-   "Lossless audio quality",
-   "Engaging Replay features",
-   "Seamless CarPlay integration"
+   "Superior audio mixing",
+   "High resolution covers",
+   "Great official playlists"
   ],
   "complaints": [
-   "Clunky desktop layout",
-   "Missing catalog tracks",
-   "Uninspiring visual design"
+   "Awkward yearly recaps",
+   "UI and icon changes",
+   "Missing regional holiday tracks"
   ]
  },
- "live|qa|Apple Music|all|v1|c090bb841c": [
+ "live|summary|Apple Music|reliability|v1|80e7633174": {
+  "headline": "Users report ongoing reliability issues with Apple Music, including playback failures, regional locking, and unexpected app launches.",
+  "points": [
+   "Users frequently experience service outages and connectivity failures affecting playback.",
+   "Downloaded songs and albums are often unexpectedly grayed out or marked as regionally unavailable.",
+   "Unwanted app behavior includes spontaneous background launches and forced album pushes.",
+   "Integration issues with external hardware and ecosystem devices cause noticeable lag and audio drops."
+  ],
+  "praise": [
+   "Service recovery noted",
+   "High audio output",
+   "Avoids AI slop"
+  ],
+  "complaints": [
+   "Random song graying",
+   "Spontaneous app launches",
+   "Playback and sync errors"
+  ]
+ },
+ "live|qa|Apple Music|all|v1|b256b30ea7": [
   {
-   "answer": "Users frequently complain about unexpected algorithm recommendations, missing tracks or regional unavailability, and issues with app design changes such as icon updates.",
+   "answer": "The most common complaints include uninteresting year-end recap visuals, poor value for money regarding subscription costs, missing tracks or clean versions instead of explicit ones, and frustrating user interface limitations such as failing to save replay playlists easily.",
    "evidence": [
-    "severely fucking up my algorithm",
-    "unavailable in my region",
-    "NO ONE asked you to change the color"
+    "Now Apple Music has these uninteresting visuals. mostly a bland slideshow presentation.",
+    "I dropped Spotify a few years ago cause I thought Apple Music would be cheaper. Nope!",
+    "AND THANKS TO APPLE MUSIC, IT WAS THE FUCKING CLEAN VERSION!!!"
    ]
   },
   {
-   "answer": "People mostly praise the music discovery features, curated playlists, high audio quality options like lossless, and the overall listening experience.",
+   "answer": "Users frequently praise Apple Music for its brilliant curation, intelligent and fitting song suggestions, superior audio quality, high-resolution album art, and well-organized artist libraries.",
    "evidence": [
-    "Apple Music has their own lossless quality tier",
-    "generated a fun playlist for me",
-    "good job than Spotify"
+    "aplle has a brilliant curation, far more intelligent and fitting suggestions",
+    "Everything I heard about the superior mixing was true",
+    "Apple Music I've noticed generally use incredibly high resolution covers"
    ]
   },
   {
-   "answer": "Opinions on price and value are mixed, with some noting trial offers and bundled perks, while others mention the burden of paying full individual subscription prices.",
+   "answer": "Opinions on price and value are mixed. While some users feel the service is too expensive or not cheaper than alternatives, others appreciate the bundled perks like free access to Apple TV.",
    "evidence": [
-    "three free months of Apple Music",
-    "apple TV of grace",
-    "paying the plan individual"
+    "I dropped Spotify a few years ago cause I thought Apple Music would be cheaper. Nope!",
+    "usando amazon music pra testar porque to achando apple music muito caro",
+    "Só não volto por questão de comodidade mesmo e porque eles me deram acesso ao Apple TV de graça"
    ]
   },
   {
-   "answer": "Technical issues include lag and unresponsiveness on older devices, playback streaming errors for downloaded content, and difficulties managing algorithms with specific playlists.",
+   "answer": "Technical and reliability issues involve outages affecting the app and iCloud, music failing to output to HomePods or main hi-fi systems after switching, sync errors with locally stored files, and confusing cross-device playback behaviors.",
    "evidence": [
-    "almost unusable at times due to the lag",
-    "stream songs that I 100% have fully downloaded",
-    "severely fucking up my algorithm"
+    "Your iPhone apps stopped working last night — and Apple just admitted why. iCloud, the App Store, Music and more went dark for hours.",
+    "Switching merely made music stop coming out anywhere. It didn't appear at my HomePod Mini",
+    "all the files i’ve put into music are erroring."
    ]
   },
   {
-   "answer": "Competitors like Spotify and Tidal are frequently mentioned. Some users prefer Apple Music for better catalog availability or less annoyance, while others miss specific cross-device controls or features found on rival platforms.",
+   "answer": "Competitors like Spotify, Tidal, Deezer, Amazon Music, and Bandcamp are mentioned. Apple Music is often preferred over Spotify due to better curation, higher audio quality, and fewer ads or AI-generated spam.",
    "evidence": [
-    "missing in Japanese music I wanted to stream",
-    "srim do not possible",
-    "Tidal also has lossless audio playback"
+    "spotify is universally trash. it has bullshit suggestions... aplle has a brilliant curation",
+    "I switched from Spotify to Apple Music late last year",
+    "I am very close to ditching Apple music for Tidal"
    ]
   },
   {
-   "answer": "The brand team should look at addressing persistent playback bugs, improving algorithm controls for specific listening habits, and refining app design choices based on user feedback.",
+   "answer": "The brand team should look first at improving year-end recap features to make them more engaging, resolving cross-device playback bugs, and addressing user frustrations with missing explicit tracks and playlist saving.",
    "evidence": [
-    "stream songs that I 100% have fully downloaded",
-    "severely fucking up my algorithm",
-    "NO ONE asked you to change the color"
+    "Now Apple Music has these uninteresting visuals. mostly a bland slideshow presentation.",
+    "Switching merely made music stop coming out anywhere.",
+    "Check out all the Replay sections and a list of songs, but no save."
    ]
   }
  ]
