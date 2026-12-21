@@ -190,5 +190,41 @@
   ],
   "week_start": "2026-12-21",
   "until": "2026-12-21"
+ },
+ "Netflix|2026-12-21": {
+  "headline": "Viewers express intense backlash against Netflix over new adaptations and rising costs.",
+  "bullets": [
+   "Subscribers heavily criticized Netflix's new adaptation choices, specifically mocking character designs and creative directions for upcoming releases.",
+   "Concerns over rising subscription prices and potential new fees led many users to threaten canceling their accounts.",
+   "Despite the criticism, several users praised specific movies, documentaries, and global series currently available on the platform."
+  ],
+  "emerging": [
+   {
+    "name": "Narnia Adaptation Backlash",
+    "why": "Users expressed widespread anger and disappointment over creative changes, casting, and design choices in the upcoming Narnia project."
+   },
+   {
+    "name": "World Cup Streaming Concerns",
+    "why": "Frustration emerged regarding Netflix securing exclusive rights to major sports tournaments, pushing live events behind a subscription paywall."
+   }
+  ],
+  "week_start": "2026-12-21",
+  "until": "2026-12-21"
+ },
+ "Apple Music|2026-12-21": {
+  "headline": "Apple Music praised for rich catalogs, while app UX and library management frustrate users.",
+  "bullets": [
+   "Users love discovering and sharing holiday playlists, rare tracks, and album deep dives on Apple Music.",
+   "Frustrations persist around clunky library management, mixing local files with streaming, and missing audiobooks.",
+   "Some users are turning back toward physical media like CDs and older iPods to truly own their music."
+  ],
+  "emerging": [
+   {
+    "name": "Nostalgia for dedicated iPods",
+    "why": "Users expressed a strong desire for new standalone portable music devices without internet subscriptions."
+   }
+  ],
+  "week_start": "2026-12-21",
+  "until": "2026-12-21"
  }
 }
