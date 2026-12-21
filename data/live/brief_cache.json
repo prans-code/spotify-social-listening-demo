@@ -174,5 +174,21 @@
   ],
   "week_start": "2026-12-14",
   "until": "2026-12-14"
+ },
+ "Spotify|2026-12-21": {
+  "headline": "Users express growing frustration over AI music, ads, and platform ethics.",
+  "bullets": [
+   "Several users complained about unwanted AI-generated or misattributed songs appearing in their recommendation playlists.",
+   "Concerns about advertising, pricing, and overall platform ethics continue to drive negative sentiment.",
+   "Many listeners praise the discovery features, playlists, and algorithmic autoplay despite wider criticisms."
+  ],
+  "emerging": [
+   {
+    "name": "AI music and scraper backlash",
+    "why": "Users are increasingly criticizing the platform for pushing AI-generated songs and being linked to broader data-scraping controversies."
+   }
+  ],
+  "week_start": "2026-12-21",
+  "until": "2026-12-21"
  }
 }
