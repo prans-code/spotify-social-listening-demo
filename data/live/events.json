@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T12:31:28Z",
+ "generated_utc": "2026-12-24T22:15:17Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -413,11 +413,11 @@
     },
     {
      "date": "2026-12-24",
-     "volume": 313,
-     "opinions": 73,
-     "positive": 18,
-     "neutral": 23,
-     "negative": 32
+     "volume": 671,
+     "opinions": 63,
+     "positive": 19,
+     "neutral": 15,
+     "negative": 29
     }
    ],
    "events": [
@@ -1129,18 +1129,18 @@
     {
      "date": "2026-12-23",
      "volume": 966,
-     "opinions": 104,
+     "opinions": 103,
      "positive": 50,
-     "neutral": 29,
+     "neutral": 28,
      "negative": 25
     },
     {
      "date": "2026-12-24",
-     "volume": 421,
-     "opinions": 131,
-     "positive": 48,
-     "neutral": 43,
-     "negative": 40
+     "volume": 952,
+     "opinions": 109,
+     "positive": 49,
+     "neutral": 18,
+     "negative": 42
     }
    ],
    "events": [
@@ -1452,6 +1452,92 @@
       9,
       10
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "signals": [
+      {
+       "type": "positive",
+       "z": 3.1,
+       "value": 0.485,
+       "usual": 0.337,
+       "n": 103
+      }
+     ],
+     "score": 3.1,
+     "news": [
+      {
+       "title": "‘Full marks from me!’ It’s your top TV of 2026",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+       "source": "theguardian.com",
+       "date": "20261222",
+       "image": "https://media.guim.co.uk/48522bfbd726f21466939a192370ac84885d3fdb/529_0_5293_4234/500.jpg"
+      },
+      {
+       "title": "Emily in Paris final season review – watching this is an absolute chore",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+       "source": "theguardian.com",
+       "date": "20261224",
+       "image": "https://media.guim.co.uk/1e1d47e50ac3c93d72af6977cbaed73ded9736c6/115_0_3000_2400/500.jpg"
+      },
+      {
+       "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+       "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+       "source": "theguardian.com",
+       "date": "20261224",
+       "image": "https://media.guim.co.uk/4f70b2b1955e439ef5b255471e2b4d857fe5d789/1118_14_1500_1201/500.jpg"
+      },
+      {
+       "title": "Christmas turkeys: the 11 worst films released in 2026",
+       "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+       "source": "theguardian.com",
+       "date": "20261223",
+       "image": "https://media.guim.co.uk/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/500.jpg"
+      },
+      {
+       "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position ",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+       "source": "theguardian.com",
+       "date": "20261224",
+       "image": "https://media.guim.co.uk/3577445036fa409c6651ce9e8048055a3488820e/0_0_3000_2400/500.jpg"
+      },
+      {
+       "title": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+       "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+       "source": "theguardian.com",
+       "date": "20261222",
+       "image": "https://media.guim.co.uk/324225049d7a5ecfa0a6b4b9637684219aa788d7/794_0_5533_4424/500.jpg"
+      },
+      {
+       "title": "Woman arrested after two alleged bleach attacks on New York subway",
+       "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+       "source": "theguardian.com",
+       "date": "20261223",
+       "image": "https://media.guim.co.uk/e2dfc914d3983ba8045f338b12b39a66e7277cbe/14_0_3412_2731/500.jpg"
+      },
+      {
+       "title": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
+       "source": "theguardian.com",
+       "date": "20261223",
+       "image": "https://media.guim.co.uk/e2a92376b6b786129d018a0a1e412aaecb6e9f06/216_310_1784_1427/500.jpg"
+      },
+      {
+       "title": "Forget the Muppets: here are six winter sports movies to save your Christmas | Emma John",
+       "url": "https://www.theguardian.com/sport/2026/dec/24/forget-the-muppets-here-are-six-winter-sports-movies-to-save-your-christmas",
+       "source": "theguardian.com",
+       "date": "20261224",
+       "image": "https://media.guim.co.uk/432da3d9a028b14ab961e14fbf7979c21fae4d0f/0_0_5000_4000/500.jpg"
+      }
+     ],
+     "news_source": "The Guardian",
+     "explanation": {
+      "headline": "Netflix discussion rises due to diverse positive reviews and holiday releases",
+      "summary": "Users expressed high praise for various shows, holiday titles, and films streaming on Netflix, driving up positive sentiment. The spike stands out because the platform was discussed across an unusually wide variety of specific entertainment titles.",
+      "trigger": "unclear",
+      "confidence": "low"
+     },
+     "news_match": []
     }
    ]
   },
@@ -1859,11 +1945,11 @@
     },
     {
      "date": "2026-12-24",
-     "volume": 432,
-     "opinions": 25,
-     "positive": 17,
-     "neutral": 1,
-     "negative": 7
+     "volume": 853,
+     "opinions": 26,
+     "positive": 20,
+     "neutral": 3,
+     "negative": 3
     }
    ],
    "events": [
