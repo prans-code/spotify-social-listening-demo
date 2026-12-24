@@ -80,7 +80,7 @@ Each sampled post is sent to Gemini (`gemini-3.5-flash-lite`, free tier), 20 pos
 
 ## Run locally
 
-Requires Python 3.11 or later.
+Requires Python 3.12 or later.
 
 ```bash
 python -m venv .venv
