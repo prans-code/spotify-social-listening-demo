@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-26T21:08:36Z",
-  "labelled_this_run": 320,
+  "updated_utc": "2026-12-27T11:49:20Z",
+  "labelled_this_run": 659,
   "labelling_note": "all labelled",
   "brands": {
     "Spotify": {
-      "sampled": 10600,
+      "sampled": 10791,
       "pending": 0,
-      "opinions": 3903,
-      "collected": 53472
+      "opinions": 3950,
+      "collected": 53738
     },
     "Netflix": {
-      "sampled": 10600,
+      "sampled": 10800,
       "pending": 0,
-      "opinions": 6615,
-      "collected": 53749
+      "opinions": 6750,
+      "collected": 54300
     },
     "Apple Music": {
-      "sampled": 10600,
+      "sampled": 10800,
       "pending": 0,
-      "opinions": 1954,
-      "collected": 43897
+      "opinions": 1983,
+      "collected": 44337
     }
   }
 }
