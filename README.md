@@ -12,8 +12,6 @@ The Vercel site adds a **Right now on Bluesky** panel with the newest posts, fet
 
 The brands are examples chosen because they attract a lot of public discussion. This project has no connection with them.
 
-> **Archive only:** an earlier version of this project, a Streamlit app, is still online at https://spotify-social-listening-demo-n7nv2yqjzfxfc92cnqtk4n.streamlit.app. It is no longer updated. Use the main page above for current data.
-
 ## What it does
 
 - **Collects** public Bluesky posts and YouTube comments about each brand once a day (GitHub Actions).
