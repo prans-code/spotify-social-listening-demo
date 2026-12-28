@@ -226,5 +226,45 @@
   ],
   "week_start": "2026-12-21",
   "until": "2026-12-21"
+ },
+ "Netflix|2026-12-28": {
+  "headline": "Holiday sports streaming and rising costs drive widespread viewer frustration this week.",
+  "bullets": [
+   "Users expressed frustration over Netflix streaming live NFL games on Christmas, citing availability and broadcast quality issues.",
+   "Many subscribers voiced anger regarding continuous price hikes, comparing current subscription rates to past costs.",
+   "Viewers praised several movies, documentaries, and series available on the platform while criticizing canceled shows."
+  ],
+  "emerging": [
+   {
+    "name": "Christmas NFL Streaming Backlash",
+    "why": "A significant number of users complained about watching holiday football games exclusively on Netflix."
+   },
+   {
+    "name": "AI Content and Advertising Fatigue",
+    "why": "Viewers expressed annoyance with AI-related documentaries and the presence of ads during live events."
+   }
+  ],
+  "week_start": "2026-12-28",
+  "until": "2026-12-28"
+ },
+ "Apple Music|2026-12-28": {
+  "headline": "Users share strong enthusiasm for music discovery and end-of-year recaps while facing minor app issues.",
+  "bullets": [
+   "Listeners frequently shared song discoveries, playlists, and holiday tracks available on the platform.",
+   "Several users expressed frustration with login errors, desktop app design choices, and syncing local files.",
+   "End-of-year music summaries and curated streaming mixes received positive engagement across social posts."
+  ],
+  "emerging": [
+   {
+    "name": "End-of-year recap appreciation",
+    "why": "Users frequently discussed and praised their annual listening wrap-ups and discovery roundups this week."
+   },
+   {
+    "name": "Desktop app and UI complaints",
+    "why": "Fresh grievances emerged regarding unchangeable interface colors, sign-in bugs, and Windows app performance."
+   }
+  ],
+  "week_start": "2026-12-28",
+  "until": "2026-12-28"
  }
 }
