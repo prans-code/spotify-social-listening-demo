@@ -266,5 +266,25 @@
   ],
   "week_start": "2026-12-28",
   "until": "2026-12-28"
+ },
+ "Spotify|2026-12-28": {
+  "headline": "Users express mixed feelings on Spotify features, with ongoing concerns over ethics and pricing.",
+  "bullets": [
+   "Several listeners discussed moving to competitors like YouTube Music or Tidal due to playback issues, pricing, or a desire to quit streaming entirely.",
+   "Conversations frequently touched on Spotify Wrapped recaps, algorithmic recommendations, and the presence of unwanted ads or interruptions.",
+   "Independent creators and artists shared frustrations regarding low payouts per stream and long upload processes on the platform."
+  ],
+  "emerging": [
+   {
+    "name": "Monopoly and Regulation Debate",
+    "why": "Users are newly questioning why Spotify is not strictly regulated under digital market acts despite having a dominant market share."
+   },
+   {
+    "name": "Physical Media Shift",
+    "why": "Some listeners are sharing their decisions to ditch music streaming services completely in favor of investing in physical media and older devices like CD players."
+   }
+  ],
+  "week_start": "2026-12-28",
+  "until": "2026-12-29"
  }
 }
