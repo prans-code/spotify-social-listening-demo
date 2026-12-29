@@ -23194,122 +23194,436 @@ yt_a362e6ebc8584491,Netflix,youtube,youtube,netflix subscription,2026-12-28,Fals
 yt_a6d58456cdf62f5b,Netflix,youtube,youtube,netflix subscription,2026-12-28,False,,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 yt_af0d2f6c62b1878a,Netflix,youtube,youtube,netflix subscription,2026-12-28,False,,0.7156,positive,pricing,True,negative,gemini,anger,against,none,,False,pricing:negative
 yt_cd80a72f84d1f915,Netflix,youtube,youtube,netflix app,2026-12-28,False,,0.0258,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_07c697981db97c53,Netflix,bluesky,bluesky,netflix,2026-12-29,False,It's actually an embarrassment scrolling through Netflix now,-0.4404,negative,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
-bsky_080994628ecdc094,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Hotel when they have to pay for an expensive ass cable subscription: 😃
+bsky_0018be7a3634f9dc,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Rolling Stone: “Netflix Hasn't Offered a Free Option in Six Years, but We Found Two Ways to Get It Without Paying”
+Movies and TV · World · 1 report
+Read: Rolling Stone
+#MoviesNow #Unusuals",-0.2146,negative,pricing,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_00366dbf1385ded5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Or maybe they’ve stopped their Netflix subscription because it shows live content. Ever thought of that?,-0.2263,negative,content_catalogue,True,neutral,gemini,none,neutral,cancel,,False,content_catalogue:neutral
+bsky_02e32c0bdae5d2d8,Netflix,bluesky,bluesky,netflix,2026-12-29,False,AMANDALAND on Netflix- I have ***the biggest*** crush on Lucy Punch.,-0.1531,negative,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_0469b2805f9e024f,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"TonyLeung
+Any 2ndchar(char want to be slap again)pull out knife&say would of kill them if didnt help them&char say worth dying in Netflix ATLA, Marvel, DC, Disney, Witcher, GoT, Wednesday, Star Wars, Sanji(One Piece)?
+2ndChar:If hadnt help me just now,I'd have kill you with 1 blow
+Char:Also worth it",-0.9004,negative,content_catalogue,True,neutral,gemini,none,favour,none,Disney,False,content_catalogue:neutral
+bsky_063eb9260607d2cb,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I’m spoiled for choice, really. I subscribe to Apple, my grousemate subscribes to Netflix, so we both have access to 2 two streaming services. 
 
-Hotel when a visitor wants to log into their own goddamn Netflix account on the TV: 🤬",-0.6705,negative,policy_regulation,True,negative,gemini,anger,against,none,,False,policy_regulation:negative
+Let alone all the good stuff on SBS.",0.2263,positive,content_catalogue,True,positive,gemini,joy,favour,none,Apple,False,content_catalogue:positive
+bsky_07ebfa81c3170ca0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"🎬 New Year's Day, one screen — which Netflix pick first? 👇
+A) The Twin — Jamie Dornan as identical twins, 1 Jan
+B) Frankenstein: The Reborn Cut — del Toro's extended cut, 1 Jan
+Vote A or B!
+glamworldnewsdaily.blogspot.com
+📸 Netflix
+#TheTwin #Frankenstein #Netflix",-0.5411,negative,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_0a92369437be3032,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Enero 2027 viene cargado de anime: One-Punch Man T3 Parte 2 llega el 9 de enero a Crunchyroll, Netflix y Disney+ en Latinoamérica, y Sekiro: No Defeat debuta el 6. También vuelven MASHLE, Shangri-La Frontier y Sakamoto Days. ¿Cuál esperas más? Sigue a Tras Kamaras. #TrasKamaras #Anime #OnePunchMan",0.357,positive,content_catalogue,False,neutral,gemini,none,neutral,none,Crunchyroll,False,
 bsky_0d8bd41d7615a26a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,youtube.com/shorts/r-mBj...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_11d3bd01f6fb9f5c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,www.digitaltrends.com/computing/ne...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_1349fdd8cc088135,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"It's 'post a random anime from your collection' Monday.
+bsky_0f03314959b7d05c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Watched a no-CC talk last night—jumping captions wore me out. In Subasee we keep an 8s sync buffer to lock full sentences to the video clock (does not support DRM/Netflix).
 
-Hunter X Hunter is such a great series. Still ongoing of course, but I remember watching it on Netflix and reruns on Toonami. I still have quite of the manga too! #HunterXHunter #animesky",0.4295,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+https://subasee.com/en/guide/no-subtitles/?utm_source=bluesky&utm_medium=social&utm_campaign=launch_202612&utm_content=h3_1",-0.2635,negative,reliability_bugs,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0ffbffe14f870e9e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix's Business Quality score: 3.9 out of 5, with growth, margins, returns, cash flow and balance sheet weighted equally (weights adjustable). $NFLX
+
+stockoscope.com/s/NFLX/score...",0.3818,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1057a31d0133f44d,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Like it’s a new Netflix series pilot episode? These people have lost their effing minds,0.0516,positive,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
+bsky_11db92d4e4a7cf07,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"im sure we could sit doooown, watch some netflix. then one of us miiiight get a bit hungry :3",0.6808,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_124c050e85ee6602,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The Epstein files are not in Cuba.
++
+America's integrity falls into the minus figures.
++
+Everyone's at home watching Netflix.
++
+Aren't precision attacks, well, just attacks? Do they really need an adjective?",0.166,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_12947a599e02cf5f,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"finished fool night on netflix, I NEED MORE NEOWWW! i’ll probably have to pickup the manga",-0.4926,negative,content_catalogue,True,positive,gemini,excitement,favour,buy_or_try,,False,content_catalogue:positive
+bsky_1550ebb652ebe25e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"How bad is it, on a scale of, ""hmm it's okay if you suspend all critical judgement"" to have-to-watch-from-between-your-fingers?
+
+(I did, out of morbid curiosity, look to see if our Netflix has it, but I guess they've decided South African audiences aren't interested.)",-0.7173,negative,content_catalogue,True,negative,gemini,disappointment,against,none,,False,content_catalogue:negative
+bsky_15ade860656fe58a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Guilermo Del Toro's Pinocchio.,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_15da4059698e3b4a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"youtube.com/shorts/r-mBj...
 
 #fucktrump #fuckmaga #handsoffcuba",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_2bd3e1f3119f5de3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Why would someone pay Netflix to watch this when Robot Jox is free because nobody wants to admit they did it, and has a robot with a chainsaw cock? They're really pushing their luck here, do they even HAVE Robot Jox on Netflix?! I think they dont know what they're doing.",0.7915,positive,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
-bsky_2e1b750cbce361b7,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"""If I delete an app, does that cancel the subscription?"" No: Apple, Google Play and Netflix all say so on their help pages.
+bsky_18ce8c4fa9f29a33,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Realized I can actually binge Castlevania now (they have netflix),0.0,neutral,content_catalogue,True,positive,gemini,excitement,favour,buy_or_try,,False,content_catalogue:positive
+bsky_1af0dab67110a7c1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"見れるぞ
 
-I write down questions like this while building my app, Keptly. This one needs no app: just open the subscriptions list on your phone. #personalfinance #frugal",0.5667,positive,pricing,True,neutral,gemini,none,neutral,none,,False,pricing:neutral
+ray gunn
+netflix
+www.netflix.com/browse?jbv=8...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1c3c3a22fd8899f1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Yea i logged into prime to check if it had Muppets Christmas Carol as Netflix doesn't and was immediately hit with a full page ad for it. Not today Joanne!,0.0,neutral,content_catalogue,True,negative,gemini,frustration,against,none,Prime,False,content_catalogue:negative;ads:negative
+bsky_1c49c895fe4e23e5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Tubi was interested prior to Ellison. Netflix passed on the first round of negotiations from what i heard. Amazon was sort of interested but quickly exited the convo once it was clear Ellison was going to end up with the property.,0.7433,positive,other,False,neutral,gemini,none,not_applicable,none,Amazon,False,
+bsky_222a8208d92aaeaa,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"ibtimes.com.au: “Cliff Booth on Netflix: 10 Fun Facts About Brad Pitt's No. 1 Movie, From Its Missing Star to a Changed Scene”
+Famous people · World · 1 report
+Read: ibtimes.com.au
+#FamousNow #Unusuals",0.2732,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_22ef04b2c972bce3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Any queen(king want to kill royal(future king&be punish by general))say royal deserve punishment&cause it themselves so royal should suffer&cut to royal fainted&woken up by general water in Netflix ATLA, Witcher, GoT, Shogun, Star Wars, One Piece?
+Queen:Something he cause himself.Let him suffer.",-0.9423,negative,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_2625b8c621508b13,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"thefederalist.com: “Why Douglas Gresham Is Letting Netflix Destroy Narnia”
+Movies and TV · World · 1 report
+Read: thefederalist.com
+#MoviesNow #Unusuals",-0.5423,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_27732e77770623dd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Collider: “7 Netflix Detective Shows That Are Almost Better Than 'Sherlock'”
+Movies and TV · World · 1 report
+Read: Collider
+#MoviesNow #Unusuals",0.3832,positive,news_events,False,neutral,gemini,none,not_applicable,none,Sherlock,False,
+bsky_27928b881af9d3d2,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix's relative quality score: 4.3 out of 5 against 27 US large-cap communication services sector peers, with all five pillars weighted equally (weights adjustable). $NFLX
+
+stockoscope.com/s/NFLX/peers...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_27fbe78e97a85775,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"genuinely curious, does the theater actually change how the film lands for you, or is half the thrill knowing Netflix would rather you watched it alone on a couch? i keep thinking audiences are defending the room as much as the movie itself",0.4215,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_288dbe62cbc6d0b5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"*Gurgle, glorp, squelch, slosh*
+Buuurrrp...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_295ae90e36dab30c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"January 2027: nine K-dramas. Portraits of Delusion (Disney+, Jan 6), Excitatio (SBS, Jan 15), My Ghostly Running Mate (tvN, Netflix, Jan 16), Gold Digger (JTBC).
+
+#KDrama #Netflix #DisneyPlus
+https://issuepick.com/en/kdrama-january-2027-premiere-calendar-where-to-watch-2027/",0.0,neutral,news_events,False,neutral,gemini,none,not_applicable,none,Disney+,False,
+bsky_2b544db9a78219cb,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Not quite, but Uncle Andrew (Daniel Craig) in The Magician’s Nephew wears a bow tie…
+
+#Narnia",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_2bd3e1f3119f5de3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Why would someone pay Netflix to watch this when Robot Jox is free because nobody wants to admit they did it, and has a robot with a chainsaw cock? They're really pushing their luck here, do they even HAVE Robot Jox on Netflix?! I think they dont know what they're doing.",0.7915,positive,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
+bsky_2f2e596795a223fe,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I am, for less than one second, on a Netflix special
+and I find that really fucking funny",0.7328,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_2f39d62be1a4d296,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Now on Netflix after $2.54B 🕷️ Spider-Man: Brand New Day extended cut lands today. Full story 👇
+https://hollywooduncovered.42web.io/spider-man-brand-new-day-netflix-extended-cut-254-billion/",-0.2732,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3034f68264d7182e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Variants (because I'll eat anyone, of course). uωu",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_30f3115f29aefa3a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"como pode a netflix só fazer merda juro tudo o que eu assisto deles é contra minha vontade e eles ainda entregam menos do que eu espero
+
+boxd.it/i9OMdn",0.0,neutral,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
+bsky_30f59b4795530611,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"WHEN NUMBERS GET SERIOUS: As Pomona's #December TV mop up approaches the final leg, we consider the #Netflix #cryptocurrency #drama #TheAltruists & the #Christmas episode of #Ludwig on #BBC1.. loveitinpomona.blogspot.com/2026/12/when... #AnthonyBoyle #JuliaGarner #DavidMitchell #AnnaMaxwellMartin",-0.2577,negative,news_events,False,neutral,gemini,none,not_applicable,none,BBC1,False,
 bsky_3141dc8da3f5e94e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix: Are you still watching?
 
 Me:
 🎨 by the late @[user]",0.0,neutral,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_31d6973767268b6e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,This is one of those key moments in a Netflix doc when things take a turn…,0.0,neutral,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
 bsky_3202f8f25e033d26,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"www.masalaymaiz.com
 
 I have heard really good things about them. Netflix has done some shows about the owner/chefs.",0.4927,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_32a76dcf57326297,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"If you are looking for something to watch to take your mind off things, try Tantara on Netflix. It's so engrossing, I binged all 22 episodes in 3 days. Truly excellent.",0.765,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
-bsky_338ce66a4f6439fb,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Polygon: “Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now”
-Movies and TV · World · 1 report
-Read: Polygon
-#MoviesNow #Unusuals",0.0,neutral,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_347634131a17758d,Netflix,bluesky,bluesky,netflix,2026-12-29,False,The fact that they're having to repurpose years old Netflix shows because they currently have no content is one of the most depressing things I've seen in a while,-0.624,negative,content_catalogue,True,negative,gemini,sadness,against,none,,False,content_catalogue:negative
 bsky_34e411112a68318c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"72 years of Denzel Washington, and he is still leading the movie. Which Denzel performance is the greatest of all time for you?
 trendpalse.blogspot.com/2026/12/denz...
 #DenzelWashington #Hollywood #TheTake",0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_45aee49ab49506a5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"All 32 episodes of Billy Bob Thornton's hit legal drama Goliath are now streaming on Netflix, quickly climbing the charts as fans binge the entire four season run. #Goliath #Netflix",0.128,positive,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
-bsky_45bb9f9cbbe9d5ba,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"playground by Bea Miller
+bsky_358824c6be41fa0b,Netflix,bluesky,bluesky,netflix,2026-12-29,False,This is better than Netflix~🤤,0.4404,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_35ca1353a7a715c9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"#Hamburg   #Netflix   #Wohlstand
+🌐 www.newsmart.ch",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_366f52263445e697,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"There’s a reason LD spent all year criticizing the youth setups in America. Because like you, he gets it. There’s a reason the MLS isn’t chasing linear programming and is likely to end up on Netflix. 
 
-This was in the Arcane show on Netflix! Loved it!",0.6688,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
-bsky_49e0775ffa07b908,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Bruh Gavin Newsom’s endorsements are so funny.,0.5777,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+It’s all about the youth.",0.0,neutral,news_events,True,neutral,gemini,none,neutral,none,,False,news_events:neutral
+bsky_370a36a84abb5e46,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Bro won't let me remove netflix from my phone or the 1 GB facebook app I haven't used ever.,0.0,neutral,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_37adfeb4e0711c30,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"⭐ Anna Cathcart Reflects on 'XO, Kitty' Cancellation: A Tribute to the Beloved Netflix Series
+
+The actress shares her heartfelt thoughts on the cancellation of 'XO, Kitty' after three seasons, as reported by Variety.
+
+#BreakingNews #Entertainment",0.8957,positive,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_37ee4ef2c6f473dc,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Stream Hubie Halloween on Netflix,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_37fe87571c9965f0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Collider: “'Landman' Star Billy Bob Thornton's 4-Part Legal Thriller Is Officially a Netflix Hit”
+Thrillers and crime drama · World · 1 report
+Read: Collider
+#ThrillerNow #Unusuals",-0.3612,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_39bccd3e8c8c5316,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Birthday treat watching Gameboys with @[user] The pandemic was crap but it did gift me my lovely Mally and many good Filipino dramas. 
+Treat yourself to Gameboys if you never have, leaves European Netflix today, six years old now and it’s still a treat.",0.9684,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_3d49bc1b38f86f92,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The 10 most-pirated TV shows of 2026:
+
+• ‘HOUSE OF THE DRAGON’
+• ‘FALLOUT’
+• ‘A KNIGHT OF THE SEVEN KINGDOMS’
+• ‘MOBLAND’
+• ‘THE RINGS OF POWER’
+• ‘VISIONQUEST’
+• ‘DEXTER: RESURRECTION’
+• ‘THE BOYS’
+• ‘TULSA KING’
+• ‘SILO’
+
+Netflix drops out of the top 10.
+
+#Netflix #HouseOfTheDragon",0.2023,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3ea888c40b547034,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix, in its effort to promote BND Extended cut, also spoils who shows up in the movie for those who held off watching Spider-man in theatres. 
+
+Classy.",0.5267,positive,content_catalogue,True,negative,gemini,frustration,against,none,,True,content_catalogue:negative
+bsky_3fa7362ccc049623,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"alert:
+जनवरी में Netflix पर होगा एंटरटेनमेंट का धमाका, रिलीज होंगी ये फिल्में और सीरीज https://globalincidenttracker.com/incident/netflix-715267",0.296,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_3febddf9fc5fb126,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Every film to cross $1B at the global box office since the Netflix CEO called theaters an 'outdated concept',0.0,neutral,people_leadership,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4140181c886e2d66,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I miss video rental stores 📼 Blockbuster, Video Warehouse, Netflix DVDs in the mail, candy at the counter. Picking on TV just isn't the same.
+www.brogansblog.com/2026/12/i-mi...",0.5106,positive,content_catalogue,True,neutral,gemini,sadness,neutral,none,,False,content_catalogue:neutral
+bsky_41ca07ae5df63d37,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Really enjoying Ray Gunn on Netflix 🔫,0.5709,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_429d8240979ffb1a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"And why, he’s dead so couldn’t sue… seems a weirdly conservative omission. Bloody Netflix.",-0.8555,negative,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
+bsky_437ca8d01bb28f29,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"That was LITERALLY how I reacted when I witnessed that moment on Netflix when I was in high school.
+
+Yeah, you read that part correctly, in HIGH SCHOOL.",0.296,positive,content_catalogue,True,neutral,gemini,surprise,neutral,none,,False,
+bsky_445d93a6743360ea,Netflix,bluesky,bluesky,netflix,2026-12-29,False,netflix and kill,-0.6908,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_44a2a6f27af659ed,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I'm not watching netflix anymore bruh you ate me,0.0,neutral,product_quality,True,negative,gemini,frustration,against,cancel,,False,product_quality:negative
+bsky_44f90484dcbe3f50,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Ginny & Georgia Season 4 premieres January 21, 2027, on Netflix. All 10 episode titles are out, and one of them is “Please Don’t Murder.” Here is what we know. #GinnyAndGeorgia #Netflix
+
+animenextseason.com/ginny-georgi...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_45aee49ab49506a5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"All 32 episodes of Billy Bob Thornton's hit legal drama Goliath are now streaming on Netflix, quickly climbing the charts as fans binge the entire four season run. #Goliath #Netflix",0.128,positive,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_45d7ff52f6984c93,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I wonder if there’s an issue that the BBC is a traditional broadcaster that pays creators royalties, and doesn’t do buy-outs. So negotiating international distribution rights would be punishingly tricky, in a way it isn’t for companies that buy out creators (Netflix etc).",-0.1531,negative,policy_regulation,True,neutral,gemini,none,neutral,none,BBC,False,policy_regulation:neutral
+bsky_46efb3a72312141b,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix's analyst sentiment score: 3.1 out of 5, with price targets, ratings, forecast growth, forecast changes and delivery record weighted equally (weights adjustable). $NFLX
+
+stockoscope.com/s/NFLX/analy...",0.3818,positive,pricing,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_48233fcaed489dcd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,youtu.be/sMmI8l59ljg?...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4ae3aa89c229d564,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"netflix not even cracking the top 10 in piracy, they're so cooked lol",0.5965,positive,product_quality,True,negative,gemini,joy,against,none,,False,product_quality:negative
+bsky_4aeacf6647f02e82,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I am more interested in how it fairs after it’s 10 days delay for ep 3. But also I know it’s weird but the always tagging JKR is weird no one talks about any other franchise that way. And I would like to know what views means but that’s cos Netflix ruined its meaning.,-0.7546,negative,product_quality,True,negative,gemini,frustration,against,none,,False,product_quality:negative
 bsky_4dded999c85e5d97,Netflix,bluesky,bluesky,netflix,2026-12-29,False,netflix cancelled xo kitty and am once again wanting netflix to stop cancelling great shows while continuing to fund shit shows and movies instead.,-0.5423,negative,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
-bsky_51e413a840ea6457,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I Think You Should Leave with Tim Robinson (Netflix 2019-2023),-0.0516,negative,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_4f09e7112c3d8fc9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"AFAIK putting out fake ratings is just a Netflix thing or at least isnt an hbo thing
+
+The show was always likely to be a success in s1, and maybe viewers drop off over the next few weeks but i think its probably not going to do poorly for another season or two",-0.0644,negative,product_quality,True,negative,gemini,frustration,against,none,HBO,False,product_quality:negative
+bsky_52fc6db83987e508,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Great series on Netflix. Goliath, with Billy Bob Thorton. Big fan.",0.7506,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_535df58c87f27921,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Has a very limited Japanese theatrical release and trying to get through a few movies I missed in this break… though I do need to make a proper list to work out a full list, and ill probably go back to Netflix for things like Possible Love
+
+But this was good!",0.6592,positive,content_catalogue,True,positive,gemini,none,favour,buy_or_try,,False,content_catalogue:positive
+bsky_53d536f6e329e1e1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Maybe the only other doc I reviewed this year was PHOENIX JONES: THE RISE AND FALL OF A REAL LIFE SUPERHERO. I saw it at SIFF but it recently came to Netflix, and it's way more legit and nuanced than you might expect from this topic.",0.0,neutral,content_catalogue,True,positive,gemini,none,favour,none,,False,content_catalogue:positive
+bsky_549abb6ca761cd01,Netflix,bluesky,bluesky,netflix,2026-12-29,False,You can't possibly satirize what's on Netflix. There was a documentary where a dude sobbed because he had to eat chicken every day. The documentary was just him eating chicken,-0.4404,negative,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
 bsky_55561f49b9aff052,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"There’s a Netflix ad that Kieran Culkin is in about how you should binge watch stuff for Christmas, and I can only assume it was written for his brother and they couldn’t get him",0.0,neutral,ads,True,neutral,gemini,none,neutral,none,,False,ads:neutral
+bsky_55a4a05e6019450a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Santa, we love you. you know this.
+What you don't know is what happened: She committed suicide due to anti trans bullying. Her ""friend"" Dave Chappelle then proceeded to bully all trans people in his Netflix special and in all his future sets. 
+She left behind a little girl, who gets to hear this:-(",-0.4019,negative,ethics_safety,True,negative,gemini,sadness,against,none,,False,ethics_safety:negative;content_catalogue:negative
+bsky_591f3c5a17824a78,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The Netflix-Doordash index is not in the red (enough) yet, as in both are still working.
+
+I suppose it's a good time to start getting comfortable with being uncomfortable.",0.5574,positive,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
 bsky_594b5849238a8cc9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"This was surprisingly good. If you like spy type evil ai nuclear sub thriller, give it a shot. 
 youtu.be/oMeVvhr7GZw?...",0.3818,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_59c91ff35e38d1a1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix are you still watching 
+
+Someone's planet: *gurgle*",0.0,neutral,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
+bsky_59d7fbc804e0552b,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Want to feel old?
+
+This guy made a TikTok about how outrageous it was for Netflix to act like this guy could listen to news in real time while running with a Sony Walkman in 1997 and the commenters had to tell him that Walkmans could get AM/FM radio.",-0.0516,negative,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
 bsky_5a45410907bd9607,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Pretty Little Liars is on Netflix?,0.024,neutral,content_catalogue,True,neutral,gemini,surprise,neutral,none,,False,content_catalogue:neutral
-bsky_5c1205191a9413a3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,We made a comic about sharing.,0.4215,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_5a585cd03648f815,Netflix,bluesky,bluesky,netflix,2026-12-29,False,More than just podcasts now. The druski guy is now all over Netflix with his YouTube shows.,0.0,neutral,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
 bsky_5ce9a5b9368eaeb8,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Watching #WWERAW On Netflix,0.0,neutral,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
-bsky_6cf09e0c8170ffd6,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"We've been watching the Jonbenet Ramsey show on Netflix. I was only like 14 when it happened so I don't remember much about it, and I haven't really looked into the details of it since. So I am learning a lot about this case for the first time.
+bsky_5f52575a350d8aba,Netflix,bluesky,bluesky,netflix,2026-12-29,False,You should watch the Korean cooking show “culinary class wars” (it’s on Netflix). There was a bbq expert on it this season and he did some crazy stuff to bbq within timelimits,-0.34,negative,content_catalogue,True,positive,gemini,none,favour,recommend,,False,content_catalogue:positive
+bsky_60838d4d0d0c292c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Didn't even know they made a sequel..
 
-I can't believe the police fucked it up so badly […]",-0.784,negative,content_catalogue,True,neutral,gemini,none,favour,none,,False,content_catalogue:positive
-bsky_70a6290940aefe8f,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (28 de dezembro a 3 de janeiro)",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,"Disney+, HBO Max, Prime Video",False,
+Doesn't look bad though.. but lacks the magic of the original..",0.596,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_60d4407b263a4123,Netflix,bluesky,bluesky,netflix,2026-12-29,False,The iPlayer tech was a proprietary catch up service - like an online recorder / timeshifter. It was branded as “Watch again / listen again”. It wasn’t thought of as a streamer. There kind of wasn’t such a thing (I heard a rumour Netflix reverse engineered the iPlayer to get their player).,0.3612,positive,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
+bsky_61604177d689b7a1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Netflix? Dat you?,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_62ad571130138999,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I watched the first episode of Unaccustomed Earth on Netflix tonight and it's so good!!,0.6514,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_62f1493392ea5bc4,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"This sounds like a good headline but the Harry Potter show had two episodes, so it's more like 23m per episode worldwide.
+
+For comparison Squid Game had 571m worldwide in it's first week.  63m an episod
+
+Harry Potter is doing the same numbers as My Oxford Year on Netflix
+
+variety.com/2026/tv/news...",0.7773,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_649371aaf1fa2c70,Netflix,bluesky,bluesky,netflix,2026-12-29,False,MTV was run by Racist fools out of touch with the country. Ed Sullivan had been promoting black acts for years every Sunday. people.com/a-racist-spo...,-0.6908,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_662e0d0fc6a2f1a5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Please put Melissa McCarthy‘s “Spy”movie back on Netflix. Many friends have not seen it and it’s excellent! Great fun too. ￼,0.9501,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_664ddee31429b796,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"...
+
+ew.com/netflix-alte...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6696bc70cd5c938a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The Watcher Season 2 is confirmed for 2027 on Netflix. While filming Season 1, Naomi Watts and Bobby Cannavale each suspected their own character. Here is what we know. #TheWatcher #Netflix
+
+animenextseason.com/the-watcher-...",-0.2263,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_66a0fae36a8d74a1,Netflix,bluesky,bluesky,netflix,2026-12-29,False,See what happens when you Netflix your business….,0.0,neutral,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
+bsky_6aa237fa64201ee8,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Major platforms like Netflix, Hulu, Prime Video, and Apple TV are packed with new movies and shows to watch right now. #Streaming #Movies",0.4173,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6d4abc5ad84a5501,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Looking for something fresh on Netflix, Disney+ or Prime Video this week? Check out the top new releases streaming right now across all major platforms.",0.4767,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6ef73499cf75b152,Netflix,bluesky,bluesky,netflix,2026-12-29,False,The Netflix show had me at full-frontal nudity.,0.0,neutral,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_70d52369fe2cfa9a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"atvtoday.co.uk: “The Later Daters returns to Netflix for second run of episodes”
+Movies and TV · World · 1 report
+Read: atvtoday.co.uk
+#MoviesNow #Unusuals",0.0,neutral,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_74e99f3f3850d617,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"A third of my feed is Indian films!!! 
+Neeeeeever watched one. EVER… on Netflix 
+I’ve seen Gamgs of wasapor 1+2, the Oldboy ripoff/remake and a few others.
+And I can never get that time back",0.0,neutral,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
 bsky_7670dc2a195ca381,Netflix,bluesky,bluesky,netflix,2026-12-29,False,'The Further Mis-Adventures of Cliff Booth' Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’ - Variety- apple.news/ACPOfY-RdR0a...,-0.5574,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_770a3acc2c8e18bb,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Highly recommend “The 14th” on Netflix - very well done history of the 14th amendment and reconstruction. 
+
+Must watch.",0.6353,positive,content_catalogue,True,positive,gemini,gratitude,favour,recommend,,False,content_catalogue:positive
 bsky_78771e1bb2d4c1ad,Netflix,bluesky,bluesky,netflix,2026-12-29,False,10/10 would Netflix and chill with,0.0,neutral,other,True,positive,gemini,excitement,favour,buy_or_try,,False,other:positive
+bsky_79d09d0f147894b0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I just saw the first episode of GROTESQQQUE on Netflix and I'm going to be thinking about that one for a while. 
+
+It talks about the foreigner experience of living in Japan almost directly and I thought it was handled really well.",0.3384,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_7a013586d1d54100,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Thank you, I'll take another look. Agreed that their choices are pretty good (leaving aside the current slew of Christmas films) - I'm probably more likely to watch a film from C4 or ITVX than Netflix.",0.8658,positive,content_catalogue,True,negative,gemini,disappointment,against,switch,ITVX,False,content_catalogue:negative
 bsky_7b2fd76f342dfb86,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Because Amazon still shows up at the front door and ""Breaking Bad"" is still on Netflix",-0.4215,negative,content_catalogue,True,positive,gemini,none,favour,none,Amazon,False,content_catalogue:positive
+bsky_7b4fa69822a8b1d0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Seriously I don’t know how I could even pretend that influencers are independent or whatever when Hallmark and Netflix have them wrapped around their finger, like if there’s a reason Disney is like that now it’s because they want in",0.4939,positive,ethics_safety,True,negative,gemini,frustration,against,none,Disney,False,ethics_safety:negative
 bsky_7d030ad5e0ab352a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Me when I'm watching Netflix ""you know what this could really use? IM.""",0.0,neutral,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
-bsky_7ee854c61325dbb4,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I Am Watching WWE Monday Night Raw #WWEMondayNightRaw On Netflix #Netflix With My Sister @[user],0.0,neutral,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
+bsky_7e3268f0c796eb20,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Observation: I noticed with my mobile hotspot, Netflix had buffering issues at times, but DIRECTV is running smoothly. My guess is DIRECTV uses a lower bitrate. At the end, this would be moot if my home internet was fixed",-0.4215,negative,reliability_bugs,True,negative,gemini,frustration,against,none,DIRECTV,False,reliability_bugs:negative
 bsky_80e80c06b18f7191,Netflix,bluesky,bluesky,netflix,2026-12-29,False,All thirty two episodes of Billy Bob Thornton's legal thriller Goliath are now streaming on Netflix as a major hit. #Goliath #Netflix,0.2263,positive,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
-bsky_81f48ea5d0fb60db,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale",0.4767,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_825aea2b9d61ecb6,Netflix,bluesky,bluesky,netflix,2026-12-29,False,and to think netflix has even less appreciation for writers than i do,0.4601,positive,ethics_safety,True,negative,gemini,disappointment,against,none,,False,ethics_safety:negative
-bsky_8ad7937c25cc987c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"READY TO RUMBLE (Ethan Page)
+bsky_827a878d480c7d09,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The reference is in regards to how Netflix, if not interacted with in a while, Netflix will pause whatever show is on to ask if the watcher is still around.
 
-🆚 Joe Hendry
-📺 Netflix
+So when in a vore context, it usually is to teased that the watcher got ate by someone, so therefore isn't watching anymore.",-0.296,negative,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
+bsky_82956c69d24639ae,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Spider-Man's extended cut swings onto Netflix this week with new footage and Claire Temple's return after theatrical run.,-0.2732,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_841cdac51f303bd2,Netflix,bluesky,bluesky,netflix,2026-12-29,False,watching Unbelievable on netflix and i am already so fucking pissed. cops who don't believe rape victims should get instantly exploded.,0.1849,positive,content_catalogue,True,negative,gemini,anger,against,none,,False,content_catalogue:negative
+bsky_842841132ab99e06,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Watched CLIFF BOOTH with the parents. They both loved it as you would imagine. Mom: “That was good enough to play in a movie theater!” I’m sure Netflix is thrilled with her ringing endorsement,0.9432,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_842ac0807e0949fd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"“trying to pick a movie on Netflix takes longer than watching an entire Ken Burns…” The judge's ruling: “Choosing a Netflix flick takes forever—longer than a Ken Burns marathon, which itself is a 3‑hour…”
 
-#WWE #WWERaw",0.4995,positive,content_catalogue,False,neutral,gemini,none,neutral,none,,False,
-bsky_8b3b5135fbbcac80,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Just watched this on Netflix. Hilarious!!!
+Take the stand: https://hottakecourt.com/go/pu5cmbmy #Movies #TV",0.0,neutral,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_8722344b1c1e70cb,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"YouTube now takes twice as much of America's TV time as Netflix. Yet Netflix has never made more money from its business. Both can't last for ever. The deep dive: youtu.be/mXGNHEhKfJM
+Education only, not financial advice. I don't own any shares in Netflix.",-0.2235,negative,pricing,True,neutral,gemini,none,neutral,none,YouTube,False,pricing:neutral
+bsky_88f1efd03111ec00,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"TV Technica: Our picks for best 2026 shows
 
-www.netflix.com/title/81001524",0.5538,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
-bsky_93159650ce983420,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Streaming platforms like Netflix, Hulu, and Prime Video are offering ten new and classic movies and shows to watch this holiday weekend. #Streaming #Movies
+According to Ars Technica, Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.
 
-https://asiafilm.org/4/6a52b2f86dd6fccbfb7e20728012ac63",0.6833,positive,content_catalogue,False,neutral,gemini,none,neutral,none,"Hulu, Prime Video",False,
-bsky_a1a33c2cd8de0d86,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Sophie and the netflix thing
-#vore",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+Read on The Open Wire  #News",0.765,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_898790fe927154e5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"We just watched “Ray Gunn,” and more than anything I’m amused that Skydance and Netflix paid Brad Bird and John Lasseter to say FUCK AI with their *whole* chest. XX",-0.347,negative,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_8a40ab9cac23c30e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix or me?
+
+#Asiangirls #Thaigirls #asianbabe #asianbeauty #asianmodel",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8a6c0da8c0aa06c6,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Untold Raygun: Breaking Badly (2026)
+
+Netflix revisits Rachael “Raygun” Gunn’s Paris 2024 breaking performance and the fierce online controversy that followed.",-0.4767,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8ab8b149524163b3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"#Netflix is taking #Prime’s model of taking #Youtube podcasts… and streaming them as shows.
+It’s a great biz model.. costs them practically nothing 
+Too bad
+Every 
+Single 
+One
+Is stupid AF
+
+So… millions will probably watch as society seems to LOVE “stupid AF”",0.8585,positive,content_catalogue,True,negative,gemini,frustration,against,none,Prime,False,content_catalogue:negative
+bsky_8dd511b90e779861,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Sorry, I need to get a napkin. I just piddled 😱
+
+www.yahoo.com/entertainmen...",-0.7269,negative,other,False,neutral,gemini,surprise,not_applicable,none,,False,
+bsky_90cb58dffc4fa2fd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Probably both 🐈
+Lately Reality works like a netflix show during a writers strike",0.25,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_912e0992373d54b3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix: Sealook. 
+
+Anyone?
+I ❤️ watching it.
+
+#Summer #Tv #Sealook #happiness #joy #stories",0.8126,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_91b3f7f8d5074f33,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"dailypost.co.uk: “Martin Lewis tells Netflix, Spotify HBO Disney+ users of new rule change from Friday”
+Music charts · World · 7 reports
+Read: dailypost.co.uk · grimsbytelegraph.co.uk · plymouthherald.co.uk · walesonline.co.uk · coventrytelegraph.net · +2 more
+#MusicCharts #Unusuals",0.0,neutral,news_events,False,neutral,gemini,none,not_applicable,none,Disney+,False,
+bsky_92aa5981f15ef2d4,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Will Stancil would still be with us, if he had logged off, and turned on Netflix and chilled. 
+
+Twilight series is playing",0.2023,positive,other,True,neutral,gemini,none,neutral,none,,False,
+bsky_9378b0fc34553a0c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Charmed.,0.4588,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_94e8d40b9b1962fe,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"No problem on the intel :3
+
+And yeah, Netflix has that system in place, in the rare case that the viewer ended up falling asleep after a couple of autoplayed videos. Just so that the viewer doesn't end up ""watching"" an entire series, when they might've only watched the first few but fell asleep.",0.473,positive,features_ux,True,positive,gemini,none,favour,none,,False,features_ux:positive
+bsky_95234070014ef6a9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Francesca Bridgerton finally gets her turn. All eight episodes, May 13, 2027. No waiting between parts. Netflix is done making you come back for more.
+
+https://freemalta.com/go/50ae294566",-0.296,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_963e5f7ef3bfe56c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Oh, Inside Job! And just like that, the pain is back again! I really wish that Nickelodeon had more faith in Glitch Techs instead of just throwing it on Netflix like it didn't matter.",0.8072,positive,content_catalogue,True,negative,gemini,sadness,against,none,,False,content_catalogue:negative
+bsky_9888fa3d8632c6d9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"TikTok is currently trying some fun new things on my feed. I'm being sent to random Chinese restaurants around the world, nowhere close to me, who are speaking specifically to a Chinese audience. This one has 50 followers. I'm the only person seeing this
+
+I do not understand Chinese",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9be54850eb60cafc,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Thanks to @[user] for the rec, but there's a good documentary on Netflix* about Richard Avedon. It's leisurely, sharp, not a hagiography and obviously filled with beauty. 
+
+Am NOT usually a fan of their factual stuff, veers too trashy for me for I am very grand and fancy.",0.9325,positive,content_catalogue,True,positive,gemini,gratitude,favour,none,,False,content_catalogue:positive
+bsky_9d51e3c09b176318,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Any 3rdchar(3rdmom)say no need to make it so serious&want to ask char(son)&2ndchar(2ndmom)block path in Netflix ATLA,  GoT, Shogun, Star Wars, One Piece?
+3rdChar:2ndSis,there's no need to make it so serious&swear an oath.Prehaps I'd ask BitJing
+2ndChar:No need to make excuses.",-0.7906,negative,content_catalogue,True,neutral,gemini,none,neutral,none,Star Wars,False,content_catalogue:neutral
+bsky_9e5e653a5c5659f7,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Spider-Man: Brand New Day Extended Cut Hits Netflix Dec 29
+
+Extended cut streams Dec. 29.
+
+Read more: globaldailynews3.blogspot.com/2026/12/spid...
+
+#SpiderMan #Netflix",-0.4939,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9f5cde75786fec1b,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix ordered Narcos Season 4 in 2016 and released it in 2018 as Narcos: Mexico, without Pedro Pascal’s Javier Peña. No new season has been announced. Here is what we know. #Narcos #PedroPascal
+
+animenextseason.com/narcos-seaso...",-0.296,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a1a160b66e6ccdaa,Netflix,bluesky,bluesky,netflix,2026-12-29,False,www.instagram.com/[user]/DhgYX7W...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a288391330219149,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I can understand why these parties would not have liked to compete with Ellison in buying out the larger WB empire.
+
+Now that that's done, though, if Ellison is widely known not to want TCM, what's stopping Netflix or Amazon from buying it from him? It won't have Ellison in control if it's theirs.",0.0634,positive,news_events,True,neutral,gemini,none,neutral,none,Amazon,False,news_events:neutral
+bsky_a359b419989f40b5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,This applies to various media. The new Netflix Unaccustomed Earth is a good example.,0.4404,positive,content_catalogue,True,positive,gemini,none,favour,none,,False,content_catalogue:positive
+bsky_a35ee04a33b0a44c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I was told to not even bother, I tried looking for it on Netflix but it’s was apparently removed so I watched Stretch Armstrong and the flex fighters instead.",0.0562,positive,content_catalogue,True,negative,gemini,disappointment,against,none,,False,content_catalogue:negative
+bsky_a43c8ddbc65febed,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"the content needs to be half-listenable, multitask-friendly à la netflix or else ill cut my fingers trying to rewind back a minute every minute because i just got Too Into cutting onions for a bit and wasnt listening. id not retain a lick of e.g. marx during dinnermaking and household hours",-0.6597,negative,features_ux,True,positive,gemini,none,favour,none,,False,features_ux:positive
+bsky_a6806ff2662272fd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"It is very long at 2:35 mins. I paused & napped inbetween. 
+
+Took a while for my brain to follow to the story line. I think I have the jist of it now. Shame Netflix or Disney+ doesn’t have Part 2
+
+Anyone without cats want to invite me over to watch the 2nd one?",-0.4063,negative,content_catalogue,True,negative,gemini,disappointment,neutral,none,Disney+,False,content_catalogue:negative
+bsky_a71a8b8dd54b0588,Netflix,bluesky,bluesky,netflix,2026-12-29,False,the medieval commons was small town america but without netflix,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a82cfb01dcaa4883,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix just released an adult-animated cartoon called Living the Dream which is just a spiritual continuation of Apple and Onion, a children’s cartoon I really liked. Here’s all you need to know:",0.624,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_a920fd043ab7b7a5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The Subcommittee on Cinematic Stunts notes that Cliff Booth has returned to the top of Netflix. His parking space has been reinstated, effective immediately.",0.5994,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a926e26d64504996,Netflix,bluesky,bluesky,netflix,2026-12-29,False,watch netflix with me and lets just say heh.... im gonna make you watch all of jojo with me,-0.1531,negative,content_catalogue,True,positive,gemini,excitement,favour,buy_or_try,,False,content_catalogue:positive
+bsky_b2c64e65ba732341,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Currently watching Pantheon (AMC) on Netflix. It’s amazing.,0.5859,positive,content_catalogue,True,positive,gemini,joy,favour,none,AMC,False,content_catalogue:positive
+bsky_b3b55458b6c84654,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Just finished ""Cover-Up"", a 2025 documentary about Seymour Hersh. 
+
+Compelling, horrifying. Highly recommended. On Netflix.",-0.4417,negative,content_catalogue,True,positive,gemini,gratitude,favour,recommend,,False,content_catalogue:positive
 bsky_b4a79f247123f0f0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,it's on netflix I think.,0.0,neutral,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_b4b11a585b7cf730,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Everyone needs to watch FOURTEEN on Netflix about the 24th amendment and the danger we are in!! Please share,0.1739,positive,content_catalogue,True,positive,gemini,excitement,favour,recommend,,False,content_catalogue:positive
 bsky_b576709ad3733469,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Netflix and chill,0.0,neutral,other,True,neutral,gemini,none,favour,none,,False,other:neutral
-bsky_b62080ee643109ec,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Don’t think I’ve seen ppl mention The OA (Netflix). TW school shooting (and depending on how choose to view it, maybe suicide). Weird show, see why it ended, haven’t seen something quite like it. Also the Hulu DEVS series, 2010s capsule i might revisit in light of current vibe in silicon valley",-0.5279,negative,content_catalogue,True,positive,gemini,none,favour,none,Hulu,False,content_catalogue:positive
+bsky_b5880646e5040f98,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Looks like #toohottohandleGermany will release a third season on #Netflix this Wednesday and I'm trying to find cast pictures to see if there are any Black women in it. #streaming #realityTV,0.3612,positive,content_catalogue,True,neutral,gemini,none,neutral,buy_or_try,,False,content_catalogue:neutral
+bsky_b9ab702b1a7d920e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"There was a period of a few years when The CW had that sugar daddy deal with Netflix that allowed them to keep renewing every show they had, no matter what the ratings were like.
+
+This was the exception. Life Sentence was the only cancelled show that season and it must've felt embarrassing.",-0.2201,negative,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
 bsky_bc6c77630b7021ae,Netflix,bluesky,bluesky,netflix,2026-12-29,False,All four seasons of Billy Bob Thornton's legal drama Goliath are now streaming on Netflix. #Goliath #Netflix,0.128,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+bsky_bca5c6c74552bc46,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Back to the first world problems.. apparently turning off auto play on Netflix is merely a suggestion to the app,-0.0772,negative,features_ux,True,negative,gemini,frustration,against,none,,True,features_ux:negative
+bsky_be50235513d1fe94,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Couldn't take more than 45 minutes of this before bailing. This Tarantino drivel did not, under any circumstances, deserve a Fincher treatment. A starred chef can do a good pizza, sure, but why would you ask for that?",0.3818,positive,content_catalogue,True,negative,gemini,disappointment,against,none,,False,content_catalogue:negative
+bsky_bf01f00b6e6b7501,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"hillingdontimes.co.uk: “Netflix plans to release more full seasons at once”
+Movies and TV · World · 3 reports
+Read: hillingdontimes.co.uk · chelmsfordcitynews.co.uk · yourlocalguardian.co.uk
+#MoviesNow #Unusuals",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
 bsky_bf91c3f1dd10ad88,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I recently watched “A House of Dynamite” on Netflix. We have crazy people in charge as this at attack on Cuba shows. If a nuclear missile is picked up coming towards Chicago, as in the movie, how do we decide what to do in the 20 minutes or so before impact? Trump decides, right? End of world.",-0.7059,negative,content_catalogue,True,negative,gemini,fear,neutral,none,,False,content_catalogue:neutral
+bsky_c1ab7f66edb39400,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Watching @[user] Monday Night #RAW on @[user] @[user] @[user] #WWERAW #TheHeadOfTheTable #TheTribalChief #TheOTC #WorldHeavyweightChampion,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c1f59da7f6b54218,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"It's true, most Americans probably do not approve of this. 
 
 But most Americans will go right back to their Netflix movie or shopping on Amazon or whatever the hell they were doing before it happened. 
 
 The blue tsunami we voted for won't do a goddamn thing.",-0.2776,negative,other,True,negative,gemini,frustration,neutral,none,Amazon,False,other:neutral
+bsky_c4ca8063b5fa7e72,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Kairi Sane? From WWE Monday Night RAW on Netflix?,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+bsky_c5a930e270868d65,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"YMMV: Netflix One Piece LEGO Tony Tony Chopper for $15 at Costco!
+
+MSRP $69.99
+
+#OnePiece",0.0,neutral,pricing,False,neutral,gemini,none,not_applicable,buy_or_try,,False,pricing:positive
 bsky_ca2713c13deb96b0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The fact I can spot Arthur Frommer any time shows you how often I've watched Eurotrip. My go to "" & Chill"" before Netflix existed.",0.0,neutral,other,True,neutral,gemini,none,not_applicable,none,,False,
-bsky_cc0e38e52b18d237,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"If you were thinking about watching the new harry potter series, you should instead watch Mashle on Netflix and/or Crunchyroll, its basically the same thing but better",0.5927,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,Crunchyroll,False,content_catalogue:positive
+bsky_cea7c2b160a1c5e3,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Gianmarco Soresi - ""I have a plan for the Harry Potter franchise..."" 🤣
+youtube.com/shorts/Wzxfv...",0.4939,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d07eca819463bbea,Netflix,bluesky,bluesky,netflix,2026-12-29,False,I keep seeing the Netflix meme about digesting someone's son and what the hell? I'm someone's son! You could be doing that to me! T_T,-0.7339,negative,content_catalogue,True,neutral,gemini,surprise,neutral,none,,False,content_catalogue:neutral
+bsky_d1653a8ee8b8d9ff,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Anyone with strong Ultraman opinions who would argue whether I should watch the Ultraman doco or the two Ultraman movies recently dropped on Netflix first?
+
+(I've seen the first couple eps from the first season, most of precursor series ULTRA Q, and SHIN ULTRAMAN. Nothing else.)",0.2263,positive,content_catalogue,True,neutral,gemini,none,neutral,buy_or_try,,False,content_catalogue:neutral
 bsky_d1ba33ec784ffe81,Netflix,bluesky,bluesky,netflix,2026-12-29,False,The concept of getting notified of a new DM on Netflix mid-movie....that shit would have been ANNOYING 😭,-0.8788,negative,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_d1cc8e864b1b47f5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"All of our fun SciFi/Fantasy shows are on Netflix, only get 8 episodes, and get canceled after a season. The only shows that get any longevity are Serious Business shows that make you Feel Bad.",-0.128,negative,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
+bsky_d1ec03a890e066ce,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix: Are you still watching?
+Someone's Mom n' Pop store:",0.0,neutral,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
 bsky_d3ed1f5d4aeee1d5,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"ありがとうございます。
 気分転換にNetflixで日本のドラマを見始めました😂
 英題がThe Hot Spotというドラマですがホンワカしてて面白そうです。
 
 www.netflix.com/us/title/819...",0.4404,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_d6008178ded3e241,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Let’s hope the rogue AI doesn’t escape to Netflix and take inspiration from the art that was supposed to be the warning.,0.6808,positive,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
 bsky_d839b366416c1fc9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"⭐ Matt Groove Recalls Epic Brawl With Brad Pitt in 'The Further Mis-Adventures of Cliff Booth'
 
 The Netflix film's villain discusses his intense scene with Brad Pitt, which took three weeks to film.
 
 #BreakingNews #Entertainment",-0.128,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
-bsky_d844f3d3372e2cfa,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Just finished watching Bass X Machina and it was pretty fucking awesome. It's also animated by Studio Mir (Legend of Korra) which is an amazing choice since there's a lot of cool elemental powers at play in this. Check it out! Only 6 episodes, so it's a quick watch.
-
-youtu.be/jjr5mf9i42Q?...",0.9467,positive,content_catalogue,True,positive,gemini,excitement,favour,recommend,,False,content_catalogue:positive
+bsky_d8870b5dd2e0fd6c,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Some things are better than netflix >.>,0.4404,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_da1c4dd5faa91353,Netflix,bluesky,bluesky,netflix,2026-12-29,False,500 netflix memes,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_dd4effc9fc935606,Netflix,bluesky,bluesky,netflix,2026-12-29,False,youtube.com/shorts/Nl2bu...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_dda38cda1fd84794,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"My parents are apparently planning to watch the Netflix movie Cliff Booth tonight, which has AI sequences and edits.
 
 I expect they aren't aware of the AI usage and curious if they'll notice anything awry.",0.3182,positive,ethics_safety,True,neutral,gemini,none,neutral,none,,False,ethics_safety:negative
+bsky_defe50a00f8c039b,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Me neither, bro. Wanna come back for some netflix and chill?",0.0,neutral,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
+bsky_df55ecc2efb77429,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"If you want a cute uplifting movie, Vivo on Netflix is very positive about Cuba and Havana specifically, has Afro-Caribbean main characters, and has some of my favorite Lin-Manuel Miranda songs. Enjoy 💙",0.9558,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_e00ae6b14758c4b0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"What about the show Reboot? 
+
+Not the shitty one on Netflix tho.",0.4449,positive,content_catalogue,True,negative,gemini,frustration,against,none,,False,content_catalogue:negative
 bsky_e050d63144e73a00,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Billy Bob Thornton's four season legal drama has turned into an instant Netflix hit just one day after arriving on the platform. #BillyBobThornton #Netflix,0.128,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
-bsky_eadd04a8d51de28f,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Just watched and loved Star City now its cancelled 😭 still going to start Sugar. 
+bsky_e2feecb5ed82b9d8,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Nearly a decade after its cancellation, CBS's 2 Broke Girls is enjoying a major streaming resurgence on Netflix—cracking Nielsen's Top 10 and leading acquired series with 865 million minutes viewed after all six seasons hit the U.S. catalog.",0.34,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+bsky_e6697298a205c30e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"filme divertido, engraçado e despretensioso pra ver por esses dias: the gallerist, na netflix",0.0,neutral,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_eac089e0af3cd911,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Valuation summary for Netflix: the blend is $59 a share, a model estimate: 50% DCF ($53), 50% multiples ($64). That is at sector medians; its own medians ($153) set aside. The share price was $64.60 on Dec 28. $NFLX
 
-deadline.com/lists/stream...",-0.0516,negative,content_catalogue,True,positive,gemini,sadness,favour,buy_or_try,,False,content_catalogue:positive
-bsky_eb405d92eafdca04,Netflix,bluesky,bluesky,netflix,2026-12-29,False,www.huffpost.com/entry/2026-t...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_ebc326baa81d6ff0,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"We are going to binge two seasons of “The Gentlemen” on Netflix. Saw an interview of the male lead, Theo James, and would like to see more of him.",0.3612,positive,content_catalogue,True,positive,gemini,excitement,favour,buy_or_try,,False,content_catalogue:positive
-bsky_ec756e740133d4f9,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Netflix: Are you still watching?
+stockoscope.com/s/NFLX/summa...",0.5267,positive,pricing,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ec2d0c34c9f6594e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"I would watch this series in a heartbeat. Pitch it to Netflix. It only needs one season! (Or, each season focuses on a different billionaire.)",0.0,neutral,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
+bsky_ec8460e38d4d7f9a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Yes, before Netflix removed them because their licensing deal with DreamWorks Animation Television expired.",0.4019,positive,content_catalogue,True,negative,gemini,disappointment,against,none,DreamWorks Animation Television,False,content_catalogue:negative
+bsky_ef4b5c3ea026edfe,Netflix,bluesky,bluesky,netflix,2026-12-29,False,There’s a great documentary on SCTV on Netflix called SCTV: The Greatest Show You've Never Heard Of. SCTV and SNL were two of the best pipelines for comedic talent.,0.9584,positive,content_catalogue,True,positive,gemini,joy,favour,recommend,,False,content_catalogue:positive
+bsky_f108eb251062dc7a,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"And like I said to you, they do, but only streaming services, like Netflix, Prime, Disney+… 
 
-The sun:",0.0,neutral,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
-bsky_effc8720c578d677,Netflix,bluesky,bluesky,netflix,2026-12-29,False,There's a new one on Netflix called Fool Night. It's about a future where humans become plants to create oxygen.,-0.2023,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
-bsky_f3d981ec0932cb42,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"#Documentary on one of the #worst #genetic #condiotons
-#matteroftime
-#happyholidays
+I have to repeat myself for you to understand… 
 
-www.netflix.com/title/82184383",-0.6249,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
-bsky_f6e8c66f64f037c6,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Yah it'll be on Netflix maybe? I can't remember but they did manage to get a second but last season to wrap up storylines.,0.0,neutral,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky.app/profile/sldu...",0.6124,positive,content_catalogue,True,neutral,gemini,none,neutral,none,Prime,False,content_catalogue:neutral
+bsky_f265cf5ded4ea2ee,Netflix,bluesky,bluesky,netflix,2026-12-29,False,The Åre Murders / Åremorden (Season 1) on Netflix. app.trakt.tv/shows/the-ar...,-0.6124,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+bsky_f270c519c20da3f6,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Collider: “Marvel's Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage”
+Movies and TV · World · 1 report
+Read: Collider
+#MoviesNow #Unusuals",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f335901a28729b60,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"They have turned me into someone who looks for ""feel good"" hallmark movies on Netflix when I can't handle the news. That is a crime against humanity.",-0.1531,negative,content_catalogue,True,negative,gemini,frustration,against,none,,True,content_catalogue:negative
+bsky_f3d286c1a041654e,Netflix,bluesky,bluesky,netflix,2026-12-29,False,thank god we could use the 1.5-2x speed feature on netflix bc we were so bored by all the 🌈hetero relationship🌈,0.2165,positive,features_ux,True,positive,gemini,gratitude,favour,none,,False,features_ux:positive;content_catalogue:negative
+bsky_f52a520081a182fd,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"youtube.com/shorts/r-mBj...
+It’s time people, it’s fucking time.",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f54951f036376b86,Netflix,bluesky,bluesky,netflix,2026-12-29,False,There’s an entire TV series about that on Netflix :) Does rely on providing the bunker service though :),0.7184,positive,content_catalogue,True,neutral,gemini,none,neutral,none,,False,content_catalogue:neutral
+bsky_f9326ebfaea061d4,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"The series got renewed for a 3rd season by Netflix nearly 15 years after its initial run. Its conclusion is immensely sincere and gratifying, though I don't really like how they chose to make the 5 episodes over an hour long each. Felt like I was marathoning 2-3 episodes at a time.",0.733,positive,content_catalogue,True,positive,gemini,gratitude,favour,none,,False,content_catalogue:positive;features_ux:negative
 bsky_fdd3afb99f1f2aae,Netflix,bluesky,bluesky,netflix,2026-12-29,False,"Since we're kicking the old Communist chestnut around, I decided to rewatch  Trumbo on Netflix. Just goes to show that Republicunts have no new ideas, no solutions, no plans, NOTHING.
 Just the same old racist, facist, Christian nationalist ideologies, over and over and over 
 AD NAUSEUM.",-0.7032,negative,content_catalogue,True,negative,gemini,anger,neutral,none,,False,content_catalogue:neutral
-bsky_fe12320a700aa144,Netflix,bluesky,bluesky,netflix,2026-12-29,False,Billy Bob Thornton's hit 32 episode legal drama is officially on Netflix. Viewers are already binge watching all four seasons. #Goliath #Netflix,0.128,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,content_catalogue:neutral
+yt_41de04fc2cc29761,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.5949,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_4b0def71d3b7e103,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.7964,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_8757af5cbe0c8d39,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.9421,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_db6aa1d7c6061337,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,-0.5267,negative,people_leadership,True,negative,gemini,frustration,against,none,,False,people_leadership:negative
+yt_ee50b1b31e150cca,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_f36daf3db36fdbe1,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.6369,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_f5d1aba6c881c48b,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.4215,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_f80856d45e626d8d,Netflix,youtube,youtube,netflix subscription,2026-12-29,False,,0.0,neutral,product_quality,True,negative,gemini,disappointment,against,none,,False,product_quality:negative

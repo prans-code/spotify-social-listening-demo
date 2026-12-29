@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T01:21:30Z",
+ "generated_utc": "2026-12-29T13:39:27Z",
  "method": {
   "baseline_days": 14,
   "volume_z": 3.0,
@@ -453,11 +453,11 @@
     },
     {
      "date": "2026-12-29",
-     "volume": 41,
-     "opinions": 18,
-     "positive": 3,
-     "neutral": 4,
-     "negative": 11
+     "volume": 261,
+     "opinions": 61,
+     "positive": 18,
+     "neutral": 15,
+     "negative": 28
     }
    ],
    "events": [
@@ -1216,11 +1216,11 @@
     },
     {
      "date": "2026-12-29",
-     "volume": 60,
-     "opinions": 34,
-     "positive": 14,
-     "neutral": 11,
-     "negative": 9
+     "volume": 417,
+     "opinions": 119,
+     "positive": 43,
+     "neutral": 41,
+     "negative": 35
     }
    ],
    "events": [
@@ -1979,11 +1979,11 @@
     },
     {
      "date": "2026-12-29",
-     "volume": 55,
-     "opinions": 10,
-     "positive": 7,
-     "neutral": 2,
-     "negative": 1
+     "volume": 374,
+     "opinions": 40,
+     "positive": 27,
+     "neutral": 8,
+     "negative": 5
     }
    ],
    "events": [
