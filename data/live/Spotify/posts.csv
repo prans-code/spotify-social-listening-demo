@@ -35697,58 +35697,44 @@ yt_1e705391bd486c2e,Spotify,youtube,youtube,spotify app review,2026-12-30,False,
 yt_940486b33f7577e3,Spotify,youtube,youtube,spotify premium,2026-12-30,False,,-0.0516,negative,features_ux,True,negative,gemini,frustration,neutral,none,,False,features_ux:positive;content_catalogue:negative
 yt_9dae797729e48328,Spotify,youtube,youtube,spotify app review,2026-12-30,False,,0.0,neutral,ads,True,positive,gemini,joy,favour,none,,False,ads:positive
 yt_e8e181b0c2c10914,Spotify,youtube,youtube,spotify app review,2026-12-30,False,,-0.6369,negative,ads,True,neutral,gemini,disappointment,not_applicable,none,Deezer,False,ads:positive;features_ux:negative
-bsky_01056dc13d306e15,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"NEW EPISODE 🎙️ INVEST LIKE PHIL — Ep. 8 of From Credit to Closing with P.H.I.L. is LIVE on Spotify: open.spotify.com/episode/0G9V... The books are moving too — come check out the whole store: p-h-i-l.llc GOD FIRST, ALWAYS.",0.8256,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_01cef99c9c38dfa1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/76QqoE...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_02abe431ba78f500,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"It’s here. A recap of my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_006ff38dc62c28e4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I want a Spotify Wrapped for all the things I said I'd do in January.,0.0772,positive,features_ux,True,neutral,gemini,none,favour,none,,False,features_ux:neutral
+bsky_03033038dd8a5ecf,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"spotify is the great satan so I don't do wrapped, here's 12 of my favorite albums released this year, titles and artists in alt",0.7964,positive,other,True,negative,gemini,frustration,against,cancel,,False,other:negative
+bsky_039f817b3c9171a9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Today’s soundtrack, courtesy of yours truly. 🖤
+
+open.spotify.com/album/6O2Xpj...",0.8625,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_03cccfb0a06a208e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I'm never going to fault people for using streaming in general because It is ultimately the most accesssible form of music and I think thats important, but you should at least consider ditching spotify for their AI bullshit, robbing artists of revenue, and their founder being a pile of shit.",-0.8771,negative,ethics_safety,True,negative,gemini,anger,against,cancel,,False,ethics_safety:negative;pricing:negative
-bsky_04689df225a84f84,Spotify,bluesky,bluesky,spotify,2026-12-31,False,6. (Sittin' On) the Dock of the Bay mtshare.net/l/kJp9wcG,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0607d7ebcbe83aad,Spotify,bluesky,bluesky,spotify,2026-12-31,False,full track on spotify: open.spotify.com/track/72dHBK...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_083a56ee559ac26d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"TONIGHT IT DROPS — 2026 ENDS, FTP DRE BEGINS 2027 LOUD
+
+IT'S ONLY UP FROM HERE Vol. 1 drops at midnight. Maxim round ends 9 PM ET — free vote first, EP at midnight.
+
+unitedmasters.com/m/it-s-only-...
+
+#FTPDRE #ItsOnlyUpFromHere #NYE2026 #Hello2027",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_098f94e730a03283,Spotify,bluesky,bluesky,spotify,2026-12-31,False,HELL YEAH I GOT THE VIDEO🤩,-0.5267,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_0afae0f672b08cb3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Can you listen....please???,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_0b3317159a70c69a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Literally anytime I get a prompt to connect to someones jam on Spotify I accept and try to play the most inappropriate song possible,0.6124,positive,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
 bsky_0be454b9568798fa,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"That gift-card change is a steep jump. If you do stick with Spotify, we offer Spotify Premium 1 Month at DIGILAX for $4.99, with no auto-renewal: digilax.shop/product/spot...",-0.296,negative,pricing,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_0c51289d430eee93,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The whole episode is “Older than Writing”, on my podcast Decoding Trolls. Listen on Substack, Apple and Spotify.
 https://www.decodingtrolls.net/p/podcast-older-than-writing 5/5",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple,False,
-bsky_0d4d880bb2c37d72,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"💬 “Knowledge is one of the best weapons against communicable diseases.”
-
-Thank you, Piotr, for your dedication to European public health!
-
-Full episode:
-YouTube ➡️ youtu.be/Q7c6YfjpBqE 
-Spotify ➡️ bit.ly/ECDConAir83
-
-#Science #SciencePodcasts",0.6239,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,YouTube,False,
+bsky_0e0f0500dc7c1cfa,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"please consider following, subscribing, liking or sharing an episode with someone who might enjoy the conversation too. It really helps this independent podcast reach new listeners!
+Podbean: walktalklisten.podbean.com
+YouTube: www.youtube.com/@[user]
+Spotify: Search for Walk Talk Listen",0.9229,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_0e41f4f8a64a91cd,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"CES 2027 launches CMO Insights track featuring AI marketing leaders
 
 Does Google's AI name your firm? Free check. https://www.ProNetGrowth.com/aicheck/?utm_source=bluesky&utm_medium=post&utm_campaign=news-marketing&utm_content=marketing
 
 #CES #AI",0.5661,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_0f568cc6105e95c4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"YouTube
-youtu.be/Jww-RalJ_aw
-
-Spotify
-open.spotify.com/episode/3bY5...
-
-Apple Podcasts
-podcasts.apple.com/us/podcast/u...
-
-Amazon Music
-music.amazon.co.uk/podcasts/a88...
-
-Substack
-theirthinker.substack.com/p/un-interve... 
-
-Please, subscribe on your favourite platform!",0.5093,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_10356b199f88a023,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The worst part of the current practice by the major music platforms (Spotify, Apple, YouTube …) is that they won’t disclose the music was generated by AI. 
 
 That last screenshot puts it well:
 “but fooling the audience into thinking these acts are real often seems to be integral to their marketing”",-0.6908,negative,ethics_safety,True,negative,gemini,frustration,against,none,Spotify,False,ethics_safety:negative;content_catalogue:negative
-bsky_11eb73fb86563e0b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Is the AI theft any different to what Napster and Spotify did? It's pretty standard practice in the internet age rather than anything to do with Trump,0.4939,positive,ethics_safety,True,neutral,gemini,none,neutral,none,,False,ethics_safety:neutral
-bsky_1387b4dd21e08047,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Smash Mouth topped my year. Here’s how I listened in my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_14e25d76f76ce234,Spotify,bluesky,bluesky,spotify,2026-12-31,False,deixando o spotify em 2026,0.0,neutral,other,True,negative,gemini,none,against,cancel,,False,
-bsky_14e895ea6e5e0e5f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Listen to the full episode on Spotify - open.spotify.com/episode/1z8a... Amazon Music- music.amazon.co.uk/podcasts/254...  and iTunes - podcasts.apple.com/ug/podcast/g... or watch on YouTube - youtu.be/fiqCwKpobjw?...,0.1779,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Amazon Music,False,
-bsky_15767b967f84afca,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The genres I listened to most this year. #SpotifyWrapped 
-www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_174301e24f7899ad,Spotify,bluesky,bluesky,spotify,2026-12-31,False,he looks like he makes artisanal mayonnaise and The Lumineers are his top artist on Spotify Wrapped,0.5106,positive,features_ux,True,neutral,gemini,none,neutral,none,,False,
+bsky_13cc4beac53ab7d2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Jinnkillaaa - Protect | Reggae/Dancehall
+Protect, slice 2: It's all so clear. London dancehall/reggae, own label, 100% masters.
+linktr.ee/Jinnkillaaa
+Spotify: open.spotify.com/track/0tXNeT...",0.8208,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1590f86e5fd6778a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"How is it possible on the eve of 2027, the Spotify app goes another year utterly unchanged and apparently abandoned. If I ran Spotify, at this point I think I'd resign out of embarrassment.",-0.8074,negative,features_ux,True,negative,gemini,frustration,against,cancel,,False,features_ux:negative;people_leadership:negative
 bsky_18598b98b36247dc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#2 Vince Staples-Cry Baby
 
 3 Standouts 
@@ -35757,20 +35743,27 @@ bsky_18598b98b36247dc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#2 Vince
 3. TV Guide 
 
 open.spotify.com/album/5Asm8h...",-0.6597,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_18bbf23f195c9a55,Spotify,bluesky,bluesky,spotify,2026-12-31,False,A play list I genuinely listen to on a regular basis open.spotify.com/album/2p77f1...,0.34,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1a01876a6b626d36,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"so since i only use spotify to discover new bands and then i go buy the album off bandcamp, spotify wrapped doesn't really mean anything to me, it's just the songs i listened to the most but didn't like enough to actually buy the album OR just randomly came up the most on spotify-curated playlists",-0.4697,negative,features_ux,True,neutral,gemini,none,neutral,none,Bandcamp,False,features_ux:neutral
 bsky_1a1e7b6f1b6a73a3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I've got a new love song coming to Spotify. It's called ""Till My Last Breath."" Here are 38 seconds of it, so turn your sound up. I'll post the link the day it's live.",0.6369,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_1a9a281c97556af2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,This song was on my Spotify playlist for a long time and I adore it,0.5574,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
-bsky_1b093440bcdbb416,Spotify,bluesky,bluesky,spotify,2026-12-31,False,www.spotify.com/wrapped-shar...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_1f0aa7c67e213e37,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Our Mutoid Podcast review of the Blake's 7 episode 'Gold' is out now! 
+bsky_1a360c0f9433ffa3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"But I want to know how the hell it all happened. How Creative Archive could have changed the course of history, how the ISPs threw a shit fit, how it ended up on the Wii, a massive side quest into Redux and how it started distributed and ended up more like Spotify. It is FASCINATING",0.6993,positive,other,True,neutral,gemini,surprise,not_applicable,none,,False,other:neutral
+bsky_1aacd2f1702a7773,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"We introduced the 7yo to Tom Lehrer via the fabulous “Hanukkah in Santa Monica.”
 
-Find it at mutoidpodcast.libsyn.com, iTunes/Apple Podcasts, Spotify, Audible and elsewhere. 
+Now, when he’s got control of Spotify, he picks a Tom Lehrer song and plays it on repeat. 
 
-Happy New Year!
+It’s nonstop Vatican Rag this morning. 
 
-#Blakes7",0.6467,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+‘2-4-6-8 time to transubstantiate’",0.6597,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_1bf48815f9b10131,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify Replacers:
+- Qobuz for music
+- Podcast Addict for podcasts
+- Music Bee for desktop media
+- Bandcamp for shopping",0.0,neutral,content_catalogue,True,neutral,gemini,none,neutral,recommend,Qobuz,False,content_catalogue:neutral
+bsky_1e6f53a9aedc2769,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Instead of posting any flavor of Wrapped, Spotify or otherwise, do something so support independent creators over massive companies who choose to fuck over their workers.",-0.0023,neutral,ethics_safety,True,negative,gemini,anger,against,cancel,,False,ethics_safety:negative
 bsky_1f6b0267dcc50f9e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"linktr.ee/Jinnkillaaa
 
 Peggy Gou, Callina Liang, XG, TWICE, Sakura Miyawaki, Jennie, Rosé, Jisoo, Lisa, aespa, Kim Chaewon, Kazuha Nakamura, Huh Yunjin, Hong Eunchae, LE SSERAFIM, KISS OF LIFE, Karina, Winter, Ningning, Giselle",0.5473,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_1fbcb41557aac8af,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Please point this at radical queers, ‘90s dance junkies, and Weird Al autistics, thank you",0.4767,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_21a2dde2efe76aed,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"A comment on Spotify says this film was criticised for its “too generous” depiction of the Japanese soldier at war. I asked who the critics were. Japanese audiences seemed to appreciate it, so I have to presume the critics were American, although I haven’t had an answer. Any thoughts?",-0.8126,negative,other,True,neutral,gemini,none,not_applicable,none,,False,other:neutral
 bsky_230613ab358cb03d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎧
 Album of the Day 450
 
@@ -35784,12 +35777,10 @@ open.spotify.com/album/3hUTxB...
 
 #albumoftheday #musicsky #jazzsky #thecanon",0.793,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_2315fbb66e9fa691,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I just went back and found the day I first listened to this song. like this is my first listen on Spotify and I played it on loop for 2.5 hours,0.5994,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
-bsky_231a693ccf488bec,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Useful read.
-www.nytimes.com/2026/12/30/o...",0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_23ff8a6bd3e1fd8e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/3kZk3M...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_2486d4dc10491e3b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,2. Schrei nach Liebe mtshare.net/l/6oVtEf6,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_24b14d7135269edc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/0X9bvQ...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_25105debe5083187,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Happy New Year's Eve, aka Black Friday for MLMs and wellness gurus. Tomorrow the ""2027, I am ready"" pitches drop: the 30-day reset, the ground-floor opportunity, the coach with ""only 5 spots."" Bestie, January is recruitment season. Follow and rate This Could Be A Cult on Spotify or Apple.",0.8689,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_263e06115514fc43,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I have never known the right names for people or songs my entire life until Spotify came around,0.0,neutral,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_272699ace64754cc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"BESTie's ""Love Options"" reaches a new peak of #46 on the global Spotify chart with 1.815 million streams.",0.6597,positive,content_catalogue,False,neutral,gemini,none,favour,none,,False,content_catalogue:positive
 bsky_28b4af87b630e31f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I’m the worst one to ask when my Spotify Wrapped tells me I’m 68 yrs old and I’m stuck in a time warp with music. HOWEVA, I do declare that “Joy” x RAYE has been my favorite song of this year.",-0.4767,negative,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
 bsky_28e2b4d2311a587c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🆕 New artists added to Goldschool Festival Berlin 2027
 
@@ -35798,13 +35789,17 @@ bsky_28e2b4d2311a587c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🆕 New
 🎶 All my playlists & socials: festivalplaylist.com
 
 #FyreFestivals #Goldschool_Festival_Berlin_2027 #HipHopMusic #UrbanMusic #Berlin",0.2023,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_29853e2c04cd4487,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎶 Coppelius - Zeit & Raum (Offizielle Musikvideographie)
+bsky_29c6a6ee0ade721e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"i have listened before
 
-Kammercore Steam Punk
+it showed up in the polycule spotify mix lol",0.4215,positive,features_ux,True,neutral,gemini,none,favour,none,,False,features_ux:neutral
+bsky_2ba3237f5b35069e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I just searched Spotify (bc I do sometimes find a playlist and then delete, add songs to make my own) but I don’t think yours is even visible to me! These are all memory joggers (ghosts of Christmas past)  for me.",0.0,neutral,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
+bsky_2c5bb04802759205,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify, available on all platforms: open.spotify.com/track/0hOsqT... Playlist second door: open.spotify.com/playlist/4oo...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_2e0f73963bfd25a9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Arcadian Vanguard Presents The Wrestling News
+Your Daily Wrestling Newscast For Thursday, December 31, 2026
 
-https://youtu.be/IUifwzNdPCM",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_29a6fe3165c95ce1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Integrating with Spotify is more expensive than my server and database costs combined 😂,0.4404,positive,pricing,True,negative,gemini,frustration,against,none,,False,pricing:negative
-bsky_2cffbc84d622f0a8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#CHARTS | ""Love Options”, da #BESTie, registra seu maior dia de streams no Spotify Counter, com 1.840.607 reproduções.",0.4588,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+No Clickbait. No Paywall. Just The Wrestling News.
+
+Available at bit.ly/4khVjjq & Apple Podcasts & Podcast Addict & Spotify!",-0.1541,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3031455f324001df,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Song of the Day
 
 Le responsable
@@ -35814,37 +35809,33 @@ Jacques Dutronc
 Stream it on Spotify, Apple, YouTube here: whodiditbetter.ca/song-of-the-...
 
 #MusicSky #ChansonFrancaise #60sMusic",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_318dd274d2abdec5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Cut Glass Moon…
-
-Apple Music: music.apple.com/ca/album/cut...
-
-Spotify: open.spotify.com/album/7lDQdA...
-
-#AppleMusic #Spotify #NewMusicAlert",-0.2732,negative,other,False,neutral,gemini,none,not_applicable,none,Apple Music,False,
+bsky_30d8d662afc9db1e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Last light of 2026 over here in Italy. So much moved this year, and before the countdown I'm playing ""Never Changes"", one of mine, for the people and things I'd like to carry into 2027 exactly as they are. #indiemusic https://open.spotify.com/track/5dyckrZad9suP2EmV4s3gW",0.5106,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_32206aaaaf375e9f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Finally opened Spotify again for the first time in months and discovered it still knows me too well,0.2732,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
-bsky_330fb78112c7a865,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"paying for Premium and still getting upsold is so annoying 😭 full disclosure: we offer Spotify Premium at DIGILAX — 1 month for $4.99, one-time payment with no auto-renewal, if a cheaper option helps: digilax.shop/product/spot...",-0.7547,negative,pricing,False,neutral,gemini,none,not_applicable,none,,False,pricing:negative;ads:negative
-bsky_34a2d9a0c163496c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/1p12OA...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_3733f27d4964ca69,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Spotify Link: open.spotify.com/episode/1GyV...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_34acdda5119389f6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎙️ Decoding Trolls: “Pensées 122”. Listen on Substack, Apple and Spotify, or wherever you listen.
+https://www.decodingtrolls.net/p/podcast-pensees-122 4/4",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_35307d886ace1098,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I’ve gotten to the point of making unique virtual cards for every online purchase. Cancelling the cards is easier than hunting down customer service. It also saved me - a card I used for a plumbing site was used (attempted) for Spotify but they’re all unique so it didn’t go through for them.,0.34,positive,other,True,neutral,gemini,none,neutral,none,,False,other:neutral
+bsky_35ec94d5e2b3277f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Check out the latest track from Nprogram!  open.spotify.com/album/7BXbdz...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_36b1bd830d141e2b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I contain multitudes!!! Happy New Year, got a lot to be happy and sad about!!",0.7556,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_371d42400648f0e5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Was away for a few days so I am just now getting around to posting Tuesday night's show from wrkc.kings.edu
+
+Uploaded here - www.mixcloud.com/DJCalc/dj-ca...
+
+and here - djcalc.com/2026/12/31/d...
+
+Spotify link - open.spotify.com/playlist/3Vk...
+
+Playlist",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3743b77ef37eac0f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my 2017 sounded like. More in my #SpotifyWrapped. 
 www.spotify.com/wrapped-shar...",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_387a31c25ba7f123,Spotify,bluesky,bluesky,spotify,2026-12-31,False,October: Found out my banking card info got leaked because I saw a spotify renewal that wasn't from me.,-0.3182,negative,reliability_bugs,True,negative,gemini,frustration,against,none,,False,reliability_bugs:negative
-bsky_3a647ea1fce827eb,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"JOJI's ""SLOW DANCING IN THE DARK"" has now surpassed 2 billion streams on Spotify.
-
-It's @[user]'s first song to reach this milestone.",0.0258,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_3b5b4cc87b1f5ea9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Give this compilation album a listen: Nirvana - Incesticide open.spotify.com/album/6ICrBz...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3b5d3e8322e78671,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"fav was Ninajirachi & Porter Robinson - WannaCry!
 
 thanks for making a youtube playlist version. I'm not using apple or spotify so that was the only one that worked for me (not that I feel great about google, either 😂)
 
 as a side note I listened to them all from your playlist, still shows no views 🤷",0.8999,positive,features_ux,True,negative,gemini,frustration,against,cancel,spotify,False,features_ux:negative
-bsky_3b7796158774e295,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my 2024 sounded like. More in my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_3b85622aaf22f618,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Die ganze Folge mit ihm und @[user]:
+bsky_3dd04035adc6d6be,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"open.spotify.com/album/4ygxhp...
 
-Spotify: open.spotify.com/episode/39k...
-YouTube: youtu.be/8lATjfE0-S8",-0.5994,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,YouTube,False,
-bsky_3bf95e87c812f7dc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s my first song of 2026. #SpotifyWrapped 
-www.spotify.com/wrapped-shar...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+#NowPlaying",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3e2299f104bafff3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Dirks albums of the year 2026.
 open.spotify.com/album/7ewIPC...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_3eaf8d527e3b25a2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"And Dreamcount by Chimamanda Ngozi Adichie.  Was it worth the 10-year wait? We had a lot to say! 
@@ -35853,12 +35844,21 @@ Spotify: podcasters.spotify.com/pod/show/boo...
 Apple podcasts: podcasts.apple.com/us/podcast/d...
 YouTube: www.youtube.com/watch?v=aojU...
 💙📚👀  🖤✏️  📚🌎",0.899,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple Podcasts,False,
-bsky_3ed65f6c87a82978,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/0o6Ix3...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_3fecc52ad8fdabb7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Didn't quite make it to make music in the last days of 2026. But expect a new album in 2027. 
+bsky_4005a8578d252748,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🚨iOS App apps.apple.com/us/app/arsen...
+❤️Patreon (Code: SAKA50) www.patreon.com/arsenalvisio...
+🛍️Merch: shop.arsenalvisionpodcast.com
+Mobile: podfollow.com/avpmp
+Spotify: spoti.fi/3t5jPdG
+YouTube: youtube.com/arsenalvisio...
+Download: www.arsenalvisionpodcast.com/episodes/epi...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_41d49cb5fcadef12,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Stream the show on podcast player of your choice.
 
-Meanwhile you can listen to my latest release on Apple Music and Spotify
+Spotify: open.spotify.com/episode/6bVx...
 
-Links can be found here: distrokid.com/hyperfollow/...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
+YouTube: youtu.be/V8LN5cgbkas?...
+
+And all other major apps.",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4282f4b46f8844a2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/6qScqW...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_4293558598dab4a1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"youtu.be/qQLEhaDGjco?... they took this off spotify in like 2015 & i haven't heard it since(until now) but it's fire & was one of my favorite back then. R.I.P. rowland s howard, gone 17 years today. one of my biggest influences. truly one of the best to ever do it.",0.9231,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_432920914ba580a2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The Pentagon-Silicon Complex
 
@@ -35869,41 +35869,84 @@ Check out the new Factually! episode with Sharon Weinberger wherever you get pod
 » Spotify: open.spotify.com/show/0fK8WJw...
 
 » YouTube: youtu.be/9Vc1T5w9Chc",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple Podcasts,False,
-bsky_44ccbdbc4fd5b1d4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify et Apple Music : le vrai coût d'une place dans un abonnement familial
+bsky_443c3e817f02fa7e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The whole episode is “Archetyping Bad Faith”, on my podcast Decoding Trolls. Listen on Substack, Apple and Spotify.
+https://www.decodingtrolls.net/p/archetyping-bad-faith 3/3",-0.5423,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_489b9490775cf830,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"...
+~ Bruce B. Gordon & Dr. Gail Gordon
+.
+Photo: My wife, Gail & I were blessed to have a holiday dinner overlooking “my Pacific Office” while strategizing for the New Year. (In Santa Monica, CA, USA. - Dec. 2026).
+...",0.765,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4aae861c461d7583,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"God Loves. Man Kills. Moon Falls.
+Our track for MOONFALL is up NOW on Apple, Spotify, and more!
+Come join @[user], @[user], @[user], & @[user] as they wrap up 2026 with some Roland Emmerich nonsense!
 
-❓ Combien coûte une place dans un abonnement famille Spotify ou Apple Music ?
-❓ Spotify Famille exige-t-il que les membres vivent à la même adresse ?
+rss.com/podcasts/bou...",0.3944,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4b0d120d22002508,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#podcast #Kahvitauko カハヴィタウコ　26回目の配信です。
+Spotify🔗はこちら
 
-#spotify #applemusic #familyplan",0.0,neutral,pricing,False,neutral,gemini,none,not_applicable,none,Apple Music,False,pricing:neutral
-bsky_471371c9f6ef3d44,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The first time I saw Bird x Butterfly perform, I thought, ""wow, they should be famous."" The way Paul and Frances' voices meld together is stunning, and the arrangements on their new record take it even further. Gorgeous stuff. 6/9",0.886,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_4886fd56bcdb48d0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify kündigt Nutzern in Russland ihre Premium-Abos. Der Dienst erkennt Kunden, die ihr Abo in einem anderen Land abgeschlossen haben, und stuft sie auf die Gratisversion herab. Premium gibt es nur mit Angabe des tatsächlichen Aufenthaltslands und einem dort gültigen Zahlungsmittel.",-0.8316,negative,policy_regulation,False,neutral,gemini,none,neutral,none,,False,policy_regulation:neutral
-bsky_4b61db89823cf93a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,4. Chocomilo mtshare.net/l/LCcN5po,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+open.spotify.com/episode/0aSO...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4b6dc1ce1e9d1cb9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/6wCttL...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4bd47bf8258ba4cb,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Capes & Lunatics Podcast Episode #551
+
+Phil and Lilith review new issues of the #GothamCitySirens, #HarleyQuinn #69, #Catwoman #94, and #PoisonIvy #50.
+
+🟣 Apple Podcasts: tinyurl.com/yxcw5jth
+
+🟢 Spotify: tinyurl.com/4w9bhb37
+
+🔴 YouTube: tinyurl.com/ycuj8e6y
+
+ #DCComics #batman",-0.3818,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_4de11af415f7bc25,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify cancelled my subscription. I wonder how much global this problem is. Do you know?
+#Spotify",-0.628,negative,reliability_bugs,True,negative,gemini,frustration,against,cancel,,False,reliability_bugs:negative
+bsky_4df30177bb8b3308,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Hey! Check out this #music #indie #BeachHouse: open.spotify.com/album/1DzLNT...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_50db3877b14c5ebe,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I’d give up Spotify and my AirPods for those days in a heartbeat.,0.0,neutral,other,True,neutral,gemini,none,neutral,none,Apple AirPods,False,
-bsky_5127010ad603d9d8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/1OeqAl...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_5471175a52350548,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"This album is acoustic guitar bliss for me:
+bsky_54603f4e1c296d79,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify says I'm 60 and matched me with a 70-year-old in Colombia. Worth noting that I only listened to 11 hours (via Spotify, that is) this year so their data is botched. Accordingly, I will not be publishing it. It did note that my #1 song is...Hm. www.youtube.com/watch?v=E2Q5...",0.2263,positive,reliability_bugs,True,negative,gemini,frustration,against,none,YouTube,False,reliability_bugs:negative
+bsky_546d1d3afb449ced,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I was hoping the songs on my new album might beat 1000 streams before a month was out. They're currently  averaging 450 after 27 days so have a way to go. 
 
-open.spotify.com/album/3XN2If...",0.5719,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_57ee10b981c7beeb,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Último dia do ano, uma canção para fechar 2026 com calma: «Mel na Boca», de Alcimar Lourenço — compositor e letrista, demo com voz IA identificada.
+Buzzslayers called Freedom Of Speech ""a record that tells a lot of stories."" Listen to it here 
+open.spotify.com/album/5wU7Ys...",0.7906,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_58176b51235d8599,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"""I Ain't Free"" by Catie St. Germain is out now on Apple Music and Spotify.
 
-Ouve no Spotify: ouve, guarda e segue
-open.spotify.com/artist/4sq21...
+Produced by Murray Pulver
+Mixed by Josh Bowman
+Mastered by Allen Hunnie
 
-#MusicaOriginal",-0.296,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_5912fe73419130b5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/4RKFxR...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_5aa1913bc0cb711f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"【Leg by Leg Home】
-Searched for: knotless braids in Lekki.
-Found: Auntie Bisi, her pink rat-tail comb and the 4pm train to Ibadan.
-Rows to finish by Moniya: every one.
-
-Journey 1, leg 1 opens today at 4pm WAT, as the real train moves. Free on Apple Podcasts & Spotify.
-legbyleg.tinycanal.com/…",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,Apple Podcasts,False,
-bsky_5b18943970d0e904,Spotify,bluesky,bluesky,spotify,2026-12-31,False,5. Stand by Me mtshare.net/l/tUBizh8,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_5c72455e8019ad9a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Olympia took my top spot this year. More in my #SpotifyWrapped 
-www.spotify.com/wrapped-shar...",0.2023,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+Photography by Devon Paige Oliveira",-0.4023,negative,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
+bsky_5a471809bc812b5e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#ThursdayRhythm #Playlist #DonnaSummer #Spotify #LatestSoundsAreHere #HAPPYBIRTHDAYDonnaSummer #RIP #RIH #MAYGODHOLDHERSPIRIT 
+open.spotify.com/artist/2eogQ...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_5cf84a1323abae20,Spotify,bluesky,bluesky,spotify,2026-12-31,False,I hate that My Only Vice is a good song cos now Spotify is gonna assume I'm a fan of GTA6 music in 2027 wrapped,0.128,positive,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_5d6c7ccb4dae443a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Hey! Check out this #music #indie #BeachHouse: open.spotify.com/album/1kb26H...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_6024e0eb20cd8a64,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Thanks Richard, now retired so I will have a listen through on Spotify.",0.4404,positive,features_ux,True,positive,gemini,gratitude,favour,buy_or_try,,False,features_ux:positive
-bsky_66999711cf085ad7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Why does the account of slavery in Egypt begin with a list of names?
-Find us now as “The Mishnah TV” on YouTube, Spotify, and Facebook to access all our audiovisual lessons.
-For more information, visit us at www.lamishna.com",-0.7003,negative,other,False,neutral,gemini,none,not_applicable,none,YouTube,False,
+bsky_60bef12613660a79,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Hay, do you fallow me, and like my music but DONT like spotify?
+
+Good news then: i have a #bandcamp : https://ift.tt/TMcq2kF
+
+You should fallow me there.
+
+#art #music #dnb #edm
+💸💕🏳️‍⚧️♿️",0.4453,positive,other,True,negative,gemini,none,against,none,Bandcamp,False,other:negative
+bsky_61819aafa207591f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"NEW EPISODE: @[user] (The Normies) joins me again for the TOP 10 FILMS OF 2026! Hear our picks for the best movies of the year and share your own
+
+Spotify spoti.fi/40SBUNH
+Apple bit.ly/3ARR4Z6
+YouTube youtu.be/buQ07siQgZA?...",0.8491,positive,other,False,neutral,gemini,none,not_applicable,none,Apple,False,
+bsky_65044684d9ed0d3a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"There's a Spotify connector so that Claude can see my library info without handing it login details. It writes AppleScript to control Spotify on my mac and then it has a little routine to wake itself up every few songs to log things, generate new recs, etc. Pretty easy!",0.75,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_652cc65f0cc19c8d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Arch Manning said his Spotify top artists for the year were Olivia Dean, Drake & Justin Beiber. “I feel like an 18-year-old girl.”",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_65f782214a355df5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,31 Marmozets - Co.War.Dice open.spotify.com/album/50CqRr...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_6689b65c35cb5952,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"An old instrument finds its way onto the night shift.
+“Neon Harpsichord” — Serentino
+Spotify · Apple Music · Amazon Music · YouTube Music
+
+https://www.serentino.com/?utm_source=bluesky&utm_medium=social&utm_campaign=serentino-music&utm_content=v-a71cd81e0907e3f5#song=29",0.1779,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_68e2fa2927f7f5ca,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"You can watch on Spotify
+
+open.spotify.com/episode/1rS5...
+
+or
+
+OnlyFans (free to sub)
+onlyfans.com/3009585955/v...",0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,OnlyFans,False,
 bsky_6902b9dfa84c5cd5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The New Year's Visitor on a Headless Horse
 
 LAST Episode of 2026 - New Year’s in Kagoshima and the Toshidon! 🎙️👺⛩️
@@ -35912,72 +35955,90 @@ Spotify:
 open.spotify.com/episode/3T1F...
 
 #Japan #supernatural #paranormal  #shogatsu  #folklore",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_692bdcdb0c3802cf,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎉Happy New Year 🎊
-@[user]
-open.spotify.com/album/0xjUNA...",0.4019,positive,other,False,neutral,gemini,joy,not_applicable,none,,False,
-bsky_6aa900d3874421bc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Same goes for spotify,0.0,neutral,other,True,neutral,gemini,none,neutral,none,,False,
+bsky_694bc2719b97019f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Top 10 Albums 2026: 
+
+1. The Ocean – Solaris
+2. Port Noir – The Dark We Keep
+3. Hippotraktor – Annihilist
+4. Lord Of The Lost – Opvs Noir Vol. 3
+5. Twin Noir – Chapter 3
+
+Lees verder voor de hele top 10: mark.vanketel.net/2026/12/jaar...
+
+Luister op Spotify: open.spotify.com/playlist/1fy...",0.0772,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_6c0e2f76ca05d681,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The spotify WHAT?
 
 Also yeah my kingpin fetish is basically I Have No Mouth And I Must Scream but sexy.",0.5789,positive,features_ux,True,neutral,gemini,surprise,neutral,none,,False,features_ux:neutral
+bsky_6cc3b453c9f958c3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"i like the variety of songs pandora plays but 10 song limit sucks and it comments to buy pandora subscription 
+i have premium in spotify but thats because my brother pays for it 
+all in all i need a new tablet to use spotify and add all my email apps and banking in my tablet",-0.25,negative,pricing,True,negative,gemini,frustration,favour,none,Pandora,False,pricing:positive;features_ux:negative
+bsky_6f1e4f6b9d14ed45,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Someone hacked my Spotify
+
+And added themselves to my account 
+
+Now…",-0.4019,negative,reliability_bugs,True,negative,gemini,frustration,against,none,,False,reliability_bugs:negative
 bsky_70ef1d6438a1c5a8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s how much I listened this year. More in my #SpotifyWrapped 
 www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_71719af8cbfd6742,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Favorite album:
 Shhugar by Baby Nova
 open.spotify.com/album/52ktym...
 Another Canadian artist with raw and melancholy lyrics. I started with “Great White Sharks” but eventually added the whole album to my favorites. She would make a great Bond singer and/or Bond girl.",0.886,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_71871fbe10473d2d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I know… but that is where the listeners are too…. I have the playlist on deezer and Apple music too. But 2025 i have had 80k listeners on Spotify, 2m on pandora, and 1 single listener on deezer…",0.0,neutral,content_catalogue,True,neutral,gemini,none,favour,none,deezer,False,content_catalogue:positive
-bsky_719eaed742946b71,Spotify,bluesky,bluesky,spotify,2026-12-31,False,10. If You Don't Know Me by Now mtshare.net/l/BNzSij6,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_725e03846de6b2eb,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Oh hey, do you guys wanna hear the most bewildering thing on earth? My buddy and his wife are, respectively, #95 and #31 of the most avid listeners to The Reclaimers this year according to their Spotify, all because their kid loves it. Every day I discover a new Kind Of Guy and today it's a toddler.",0.8221,positive,features_ux,True,positive,gemini,surprise,favour,none,,False,features_ux:positive
-bsky_77512ffecaea7b53,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"3.  REDSTAR WU & THE WORLDWIDE SCOURGE by Genesis Owusu
+bsky_71945d736b884fce,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Into the future .... 2027 & Beyond! 
 
-I don't even know where to start with this one. Straddling about fifteen different genres and brimming with all the tunes and politics you could want. Magnificent stuff. Big old Elon burn from the off too.
+Nothing better to do tonite? Try my playlist on Spotify. 3hrs 45min will serve you nicely until pumpkin hour. 
+Activate shuffle, gapless playback with a 9sec crossfade. And GO!
 
-open.spotify.com/album/0nhxoQ...",0.6369,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
-bsky_79b4f40a9cd41ddc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Listen now on Spotify: https://open.spotify.com/album/3zyV27C9xXP4Nhmtdnbk52,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+See you on the other side! ♥️
+
+open.spotify.com/playlist/5o2...",0.7629,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_79e0ae433f02f2a1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,33 Piri - Girl In Stem open.spotify.com/album/17Ro49...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_7b8ed1df30c45255,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Spotify's recommended weekly is finally getting there
 #ThankGod #PostWrapped #TechnoIsCool #Spotify",0.2023,positive,features_ux,True,positive,gemini,gratitude,favour,none,,False,features_ux:positive
 bsky_7bf204303a605c78,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/4xIRXy...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_7ddf3e468692b33c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I had a relationship with my music this year. More in my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_8069bffb43dd8a36,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Esta es la lista de spotify con más de 2750 canciones consideradas para nuestro loop semanal durante el 2026. Seguirá disponible por pocas semanas, hasta que se convierta en la lista de canciones del 2027. Sigue a RoberAwards en Spotify y Feliz año nuevo!
-shorturl.at/1paLJ",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_811253951257dbae,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Listen on Spotify: open.spotify.com/track/0t5gvp...
-World Music Hits playlist on Spotify: open.spotify.com/playlist/7jF...
-linktr.ee/Jinnkillaaa",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_83f792f8a70ca4b6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎵 New festival playlist created for Festival du Bout du Monde 2027! Check out the lineup and get your tickets!
+bsky_7d6c264f15817f90,Spotify,bluesky,bluesky,spotify,2026-12-31,False,There is also a spotify playlist with a track from (almost) all albums (not that I want to endorse that platform): open.spotify.com/playlist/065...,0.2681,positive,other,True,negative,gemini,none,against,none,,False,other:negative
+bsky_833213c35920ed9b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Thank You Trust the Doc Media, for this wonderful review of Daisy Vorakhanh's debut single 'Little Fairy', NOW AVAILABLE to stream across all platforms.
+
+""Daisy Vorakhanh brings soul and quality on her single Little Fairy.”
+
+SPOTIFY: open.spotify.com/track/1lNpuV...
+
+#mayfieldrecords #boutiquelabel",0.88,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_837e257fc0c3eb1c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Each year I compile a list of my favourite albums of the year.
+
+The full list and a Spotify playlist of them all linked here: linktr.ee/imanadultnow
+
+#myfavoritealbumsof2026 #albumsoftheyear #albumsoftheyear2026",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_842b57e6b50d5d9f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Hey! Check out this #music #indie #BeachHouse: open.spotify.com/album/2AF4Yg...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_850da1e44c6aa7ff,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Switched to Tidal music. Fuck Spotify. FUCK Apple Music with the worst UI imaginable. 🖕🏻🖕🏻🖕🏻,-0.9158,negative,features_ux,True,negative,gemini,anger,against,switch,Tidal,False,features_ux:negative
+bsky_85652206990fc4ed,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Not everything needs a spotify replay,0.0,neutral,features_ux,True,negative,gemini,frustration,against,none,,False,features_ux:negative
+bsky_864796389fa89d50,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"this year kinda sucked, but i made the most of it! i moved off of spotify to self hosting my music, and made a pretty successful effort to play more single player games while branching out a lot :)",0.9519,positive,other,True,positive,gemini,joy,against,switch,self hosting,False,other:positive
+bsky_8672fc6787d651ec,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Mikols/Goble Projects' new song, Well I Know, is now playing on Post Me Spotify Links For Playlisting.
+open.spotify.com/track/0t6zIw...",0.4404,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_88a43fe9f0932c27,Spotify,bluesky,bluesky,spotify,2026-12-31,False,You know how Spotify has those daily mixes yeah? Is there a way to do that with some private server software?,0.3736,positive,features_ux,True,neutral,gemini,none,neutral,none,private server,False,features_ux:neutral
+bsky_890ac96eece71717,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎵 New festival playlist created for Die Schlagernacht Frankfurt 2027! Check out the lineup and get your tickets!
 
 🎶 All my playlists & socials: festivalplaylist.com
 
-#FyreFestivals #Festival_du_Bout_du_Monde_2027 #IndieMusic #PopMusic #NewPlaylist",0.8395,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_850da1e44c6aa7ff,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Switched to Tidal music. Fuck Spotify. FUCK Apple Music with the worst UI imaginable. 🖕🏻🖕🏻🖕🏻,-0.9158,negative,features_ux,True,negative,gemini,anger,against,switch,Tidal,False,features_ux:negative
-bsky_87028ef3f6b13e57,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Ok im gonna check my Spotify wrapped,0.296,positive,features_ux,True,neutral,gemini,none,favour,none,,False,features_ux:neutral
-bsky_8814d176bea250c6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"i think all of the ""2026 wrapped"" stuff has been kinda tainted by spotify and youtube and (for some reason?) discord but
-i actually do think its good to review your year! look back and reflect on the successes you had, the demons you defeated, the habits you formed. youll get a clearer sense of self",0.6177,positive,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:neutral
+#FyreFestivals #Die_Schlagernacht_Frankfurt_2027 #PopMusic #LiveMusic #NewPlaylist",0.2225,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_8918a74a3306f621,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Someone Tell 'Em Triple Jay Don't Play‼️💯
 🎧 SPOTIFY 🎧
 Letter to Kendrick — Jayyo Jazzy Jay 🔥🎺🎼
 open.spotify.com/album/7cta0A...
 #JayyoJazzyJay #NewMusic 💯
 You already know the vibes! Until next time, Jazz OUT! 🫡",-0.6149,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_89c85edc701d4c48,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The official credits on Spotify list Malcolm Todd as the sole songwriter and producer for “Earrings.” No additional writers or co‑producers are shown, which means Todd handled the melody, lyrics, and the overall sound himself. The track was recorded in early 2024, shortly before the",0.0772,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8a78cde9a2b2ee3f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs",0.0,neutral,news_events,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_8a7ef2fa09b2efa6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I liked my first Drake song on Spotify, but only because it features Jorja Smith and Black Coffee. When Drake pops in at around 1:30 it was a jump scare followed by a frown",-0.5267,negative,content_catalogue,True,negative,gemini,surprise,neutral,none,,False,content_catalogue:negative
-bsky_8ab4277f02c443b0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"artwork on Slide 1 by shiro4614
-carousel by @[user]
-
-for submissions or more links:
-linktr.ee/wearesynchro...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_8cc708d65b555822,Spotify,bluesky,bluesky,spotify,2026-12-31,False,And I need Square Enix to put the Soul Eater albums onto Spotify,0.0,neutral,content_catalogue,True,neutral,gemini,none,favour,none,,False,content_catalogue:neutral
 bsky_8d68ff4f28579f20,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Season 3 is officially dropping next week! If you've been looking for something new to listen to, and are into anime or DnD, check out Kinari Academy on YouTube or Spotify! 
 
 Can't wait to see you all at the Academy!",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_8e5d2548c3ed14f4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my 2022 sounded like. More in my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.3612,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_8e9497d0bd33b3f8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🆕 New artists added to Boerenrock Festival 2027
+bsky_8eb4b4477adcf964,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Before Bane broke his back, Deacon Blackfire broke his mind.
 
-🔥 Empire, Bökkers, TikTok Tammo, Mooi Wark, Russo (5 total)
+Batman: The Cult, by Starlin & Wrightson, reviewed.
 
-🎶 All my playlists & socials: festivalplaylist.com
+Then our 2026 in review: the best books we read, the worst, and the one we fought about most. Plus the top 10 favorite episodes as voted by our fans!
 
-#FyreFestivals #Boerenrock_Festival_2027 #RockMusic #LiveMusic #Drouwenermond",0.2023,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+Listen on Spotify: buff.ly/WxMlslU",-0.4639,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_8f6d6b0001be1ec9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Ep. 145 is LIVE!  🎉 
 
 Surprise again! We’re back to round off the year to ask, was 2026 the best ever for gaming?
@@ -35994,13 +36055,6 @@ Surprise again! We’re back to round off the year to ask, was 2026 the best eve
 🔗 Free Discord
 
 #Podcast #VideoGames",-0.3561,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_8fc11741367f88da,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"New Year, New World (Symphony).... 
-Splendid performance from Karajan.
-open.spotify.com/album/25YFMw...",0.5859,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_90410275b153cee0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"also, obligatory plug for radio garden. Abandon Spotify. Listen to the radio.
-
-radio.garden",-0.4404,negative,content_catalogue,True,negative,gemini,frustration,against,cancel,Radio Garden,False,content_catalogue:negative
-bsky_9145b6b57f252ae7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,8. Pictures Of You mtshare.net/l/JTDhGXL,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9236113b2165fdfa,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Do You Love Listening to Multi-Genre Music?
 Then GIVE me a Listen on #Spotify
 
@@ -36011,13 +36065,6 @@ Music from the Heart, To Your SOUL!!
 
 #USA #UK #Germany #Australia #Belgium
 #Music #Foryou",0.9415,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_92aea0b5011fa96e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🔊🐺BEAST MODE🐺 - CHANCHO BEATS🔊🎵
-
-🔥NOW STREAMING on Spotify, Apple Music, Amazon Music, Deezer, SoundCloud, and Pandora🔥
-
-**Visuals Featuring: @[user] 
-@[user]",-0.1779,negative,other,False,neutral,gemini,none,not_applicable,none,Spotify,False,
-bsky_9352af6760cc7e98,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Oudejaarsdag in de zorg: tijd, warmte en liefde voor de mens tegenover je — dat telt, ook als het jaar afloopt. Werken vanuit je hart, daarover schreef ik ZORG IS EEN FABRIEK. Bestel mijn boek: publishnl.bookmundo.com/site/userweb... #boek #zorg",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9430d336b989b16b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#ThrowbackThursday #WAAAYBACKWEDNESDAY #Playlist #SadatX #Spotify #NewMusicNow #NewRelease #NewMusic2026 
 #HAPPYBIRTHDAYSadatX 
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰
@@ -36027,141 +36074,144 @@ bsky_957e17ce0723a4db,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The 18 b
 You can prompt a hit. You can't prompt a fanbase.
 
 They didn't lose, they got ghosted. Welcome to the business. #MusicIndustry",0.4512,positive,content_catalogue,True,negative,gemini,none,neutral,none,,False,content_catalogue:negative
-bsky_96e5bcc2c07cd393,Spotify,bluesky,bluesky,spotify,2026-12-31,False,pissed that the dungeon crawler carl audiobook is in german(?) on spotify for some reason. and i really wanna listen to it while i drive,-0.6369,negative,content_catalogue,True,negative,gemini,frustration,favour,none,,False,content_catalogue:negative
-bsky_9713b5e8a75372b4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,HAPPY FOURTH OF JULY MUSIC VIDEO “America The Beautiful” {Solo Piano-Harmonica & Vocal}-ALBUM (2021) “Interlude Songs Of The Almost Naked Kind” Song #31 -Nicholas Jack Marino-at-Apple-Pandora-Amazon-Spotify-YouTube Music-All Others-YouTubeVideos@ www.youtube.com/watch?v=kaZX...,0.6633,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_97b67a5453d78daf,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"1. Glanz Null by Apsilon
+bsky_98c4ffe369e71d89,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Listen to Nate's NFL Thursday Night Football Wager 123126 #football #nfl #free #Amazon #picks  open.spotify.com/episode/1XX1...,0.6124,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_99a00a3f032cdda7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"My new song and the final one this yr is out now! Give it a listen
 
-That's right, a German hip hop album is the album of the year, so enjoy that. Excoriating lyrics about life as a young man of Turkish descent in Berlin. Unbelievably addictive. German music is ace mate, try it.
+Spotify: open.spotify.com/track/7FHrjq...
+sc: soundcloud.com/zentobox/sitch
 
-open.spotify.com/album/2XKf4I...",0.6269,positive,content_catalogue,True,positive,gemini,joy,favour,buy_or_try,,False,content_catalogue:positive
-bsky_98847b07ed9f9649,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"2027 PREDICTIONS EPISODE 🔮
+#furryart #furrymusic #music",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9a739d5433563c8f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"When I left for this work trip on Sunday I put my Spotify likes on shuffle. It's all I've listened to so far. It's been fun to rediscover some deep cuts in there.
 
-- Why Burnham might do something mental 
-- Why the Tories might need to check if they’re being followed
-- Which career Farage might switch to 
+Fuckin BANGER that I completely forgot existed
+open.spotify.com/track/0JfDvC...",0.5994,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_9badae48203e0591,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"September:
 
-Apple: bit.ly/GeoffNorcott...
-Spotify: bit.ly/GeoffNorcott...
-YouTube: tinyurl.com/ymkvsxrz",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_99bcb6223d43b72e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Youtube tracks who you know by ""?si="" and ""&si"" sections on links when you hit ""share"", and the suggestion algorithms on youtube and spotify both can identify you by taste even if you have a separate account, device or none at all. Even a 3rd party browser
-Datacenters read these for patterns",0.5994,positive,ethics_safety,True,negative,gemini,none,against,none,Youtube,False,ethics_safety:negative
-bsky_9a87822ff8174a61,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"New Year's Resolutions for myself:
+• “BbY WOW” by Karol G, Judeline and rusowsky becomes the first song released this year to spend at least 28 consecutive days at #1 on global Spotify. 
 
-Don't lose anything - though I'm almost certain I won't achieve this.
-Update Spotify as much as possible - did an update on Tuesday with songs I got on Shazam and it took forever because of how long I kept putting it off.
-
-#newyearsresolutions",0.4705,positive,features_ux,True,negative,gemini,frustration,favour,none,,False,features_ux:negative
-bsky_9b6b81846497b752,Spotify,bluesky,bluesky,spotify,2026-12-31,False,@[user] I have stopped using Spotify recently and am wondering if there is a premium feed Playlist on YouTube music I can use instead?,-0.2263,negative,other,True,neutral,gemini,none,against,switch,YouTube Music,False,other:neutral
+• Ella Langley’s “Choosin’ Texas” spent 30 weeks at #1 on the Hot 100, the most of any song in history.",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_9bc5eaa89ce82c23,Spotify,bluesky,bluesky,spotify,2026-12-31,False,The day this deluxe was released ❤️,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9bd0badf4980e571,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Song recommendation: ""Stranger"" by BINX — pulled at random from my Spotify playlist. Give it a spin 🎧https://open.spotify.com/track/2bhJPB7RRE0XdktPoVUC8W",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_9ce6bff85bfb3c6b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Morning, prog pedallers. 
 
 open.spotify.com/album/7FjuqI...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_9d49bb8207d01c6a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/4P1zVy...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_9ea1ed714edaf534,Spotify,bluesky,bluesky,spotify,2026-12-31,False,9. En Lo Secreto mtshare.net/l/9vhzEMy,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_a01d52dfc54bfd7f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,7. Wheel Back mtshare.net/l/pMCJQvs,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_a1e91abf3a9a8881,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Whoever runs Spotify and Twitter/X? Who knows. Thank you.,0.3612,positive,people_leadership,True,positive,gemini,gratitude,favour,none,,False,people_leadership:positive
+bsky_9ff32abf7c194250,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"been a long time since ive just sat with friends and had drinks for the new year. we've got our spotify list ready, drinks sorted, board games at our disposal, and snacks on hand :]] if i post here and make no sense u know why",0.765,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_a21fd910041be924,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Mandatory seatbelt check on Spotify before the drop hits. You’re floating peacefully in zero gravity and then suddenly get launched out an airlock at 180 BPM.,0.4767,positive,product_quality,True,positive,gemini,excitement,favour,none,,False,product_quality:positive
 bsky_a2acb72eb451d706,Spotify,bluesky,bluesky,spotify,2026-12-31,False,1. The Legend of Zelda: Ocarina of Time mtshare.net/l/BzrEVVN,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_a2cae34723b6a99e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Stream Menuett in h-Moll (Opus 15) on Spotify:
-open.spotify.com/track/652bbg...
-
-Submitting ""Menuett in h-Moll (Opus 15)"" by Leopold Hertel to the community playlist via @[user] 
-
-#LeopoldHertel #MenuettInHMoll #StringQuartet #ChamberMusic #ClassicalMusic",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_a2e7d38b04540740,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"spotify: heres a playlist of the depressing shit you listened to last year
+me: thanks lemme listen to that on repeat for the last month of the year",-0.5106,negative,features_ux,True,neutral,gemini,none,favour,none,,False,features_ux:neutral
+bsky_a4125b96c576a978,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"@[user] 
+👄👄👄👄👄👄👄👄👄👄👄👄👄
+open.spotify.com/album/6ikdTk...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_a446ad2faf134c9b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"As every year we compiled a Best/End of the Year playlist! Terrific new tunes came out this year, from friends, legends and brand new bands! Check it on Tidal or Spotify:
 
 tidal.com/playlist/959...
 open.spotify.com/playlist/4ji...",0.7772,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Tidal,False,
 bsky_a4af683871cbbb31,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"If you want to check out my Spotify playlist for other stuff you might not have heard, it's public. Big Tom No Bro All Country. I think he's in there a couple more times.",-0.2263,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_a4d4b7627427749d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Met my Spotify Audio Twin and I'm afraid it's turning into an Enemy (2013, dir. Denis Villeneuve) situation.",-0.5423,negative,features_ux,True,neutral,gemini,fear,favour,none,,False,features_ux:neutral
+bsky_a547b56a94f27bf7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"@[user] here's the YouTube video in case you have trouble with spotify:
+
+youtu.be/erG5rgNYSdk?...",-0.4019,negative,reliability_bugs,True,neutral,gemini,none,neutral,none,YouTube,False,reliability_bugs:neutral
 bsky_a5b354008443e545,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Do you just do this on Bluesky now? I was an avid follower back in the day on Twitter and I just came across your 2026 noms playlist on Spotify and want to take part again as my music discovery stagnated in the last year? Thanks!,0.7229,positive,content_catalogue,True,positive,gemini,gratitude,favour,buy_or_try,,False,content_catalogue:positive
-bsky_a5bb7d89637a61a4,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Record of the Year for me is actually from 2017: Slowdive.
-
-By far the most important record to me. 
-
-Second: I hate to say it because Spotify is immoral, but the playlist they made for me not all by my request: Slowcore | A hardcore home for softcore fans. It's public.
-
-Band I went deeper on:",-0.4221,negative,ethics_safety,True,negative,gemini,frustration,against,none,,False,ethics_safety:negative;features_ux:positive
 bsky_a82727c09624088a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Stream Am Wasser (Opus 16, Quartet) on Spotify:
 open.spotify.com/track/2cabRK...",0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_a969bc02e56d2a37,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Spotify asks me a lot to rate him (I usually give him 5 stars),0.0,neutral,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_aa65ca44a11c80a2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,This whole album is straight 🔥🔥🔥  @[user]   open.spotify.com/album/6KpN5C...,-0.6486,negative,content_catalogue,True,positive,gemini,excitement,favour,none,,False,content_catalogue:positive
 bsky_ab5e7b5fda4f4569,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎨 An Online #ArtShow Everyday! 🎨
 
 Good Morning Social Media! Today’s featured #Spotify #Jazz #Playlist is: 🎷 Henri Matisse
 
 You can Listen as well, for FREE on the Pop Culture BLOG at his website: www.JamieRoxx.us Enjoy",0.9156,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_ad403ee31372c0e8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I can believe that, feel like on Spotify the main ad i would get is for some gambling thing",0.3612,positive,ads,True,negative,gemini,frustration,against,none,,False,ads:negative
-bsky_ae4debd721c018d0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Sinds dit jaar brengt Karakter audio-essays van wetenschappers uit alle disciplines uit op Spotify en Apple Podcasts. 
+bsky_adc068fa507f9bbc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Everyone is sharing 2026 Spotify Wrapped tonight, except you cannot hang a playlist above the sofa.
 
-Een arbeidsintensief project, maar met een mooi resultaat: onze jonge podcast behoort tot de meest gedeelde shows!",0.0,neutral,content_catalogue,True,positive,gemini,joy,favour,none,Apple Podcasts,False,content_catalogue:positive
+Map your 2026 trips live in 5s before you pay: https://antirecreation.co.uk/2026bsky
+
+From £21.50 / £52.50 framed / £5.95 PDF. Shop rated 5.0 ★ on Etsy (17 reviews). #2026Wrapped #TravelMap",0.34,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_aff80a7e487584c1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,":((( it happened to me too a
 little after 10. i'm on Tidal now for good i think, but i'll need to get back into spotify asp to sync all my playlists 🫠",0.2382,positive,reliability_bugs,True,negative,gemini,disappointment,against,switch,Tidal,False,reliability_bugs:negative
 bsky_b07f7495bdac4dcd,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Good morning, Nestor! I was commenting on a post you made 12 hours ago like it was this morning!! 😂 Remember when we made our own mix tapes? Spotify is so much easier. 😁",0.9355,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
+bsky_b0ab93fae17c512c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎧 Listen on your favorite platform:
+Spotify: open.spotify.com/track/5MzOMy...
+Apple Music: music.apple.com/us/album/me-...",0.4588,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Spotify,False,
+bsky_b17591a374d24d59,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Today pick for tune of the day is Flowers and Rust by Von Hetrzen Brothers #totd #tuneoftheday #flowersandrust #vonhertzenbrothers,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b3e3e245db2798a1,Spotify,bluesky,bluesky,spotify,2026-12-31,False,#Spotify Link: open.spotify.com/episode/4fSN...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_b7044e501e429dbd,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Would you sit in a chair that a museum had to hang from the ceiling? Folks say Thomas Busby cursed it in 1702. I'd like to see the paperwork.
 podcasts.apple.com/us/podcast/i...
 Follow and rate The Velvet Guillotine on Spotify or Apple.",0.3612,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple,False,
-bsky_b992b6c0ce5eeadc,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Wait for the drop… 💥 Old school never dies.
-
-▶ Full video: https://youtu.be/aK9eDWL7QBQ
-🎧 Spotify: https://open.spotify.com/album/5yvQ2JFEeOQ9xrO3doLJm5
-
-#BackToTheOldSchool #AYMusicSystem #EDM #Kaleidoscope",-0.5478,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_ba41d1d41692d9f6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"📖 New Story: The Ledger of Dry Months
-🎭 Genre: Urban fantasy
-
-""Dawn broke over Vaaldam in shades of rust and gol…""
-
-Read the full story at: https://www.kofitable.com/
-🎧 Listen on Apple Podcasts & Spotify: https://www.kofitable.com/podcasts
-
-#waterrights #ancestralmagic #cartel #shortstory #amwriting",-0.4215,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple Podcasts,False,
-bsky_ba5a02297bc0e553,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"SHARDLINE IS LIVE!!!!!! The very first volume is officially released on Spotify. Twenty tracks of hardwave, powerhouse, and drum and bass fire carrying PhoeniX Cove weight. 
-Listen: 
-open.spotify.com/album/0wZtjk... 
-
-#SHARDLINE #DJPhoeniX #PhoeniXCove #Hardwave #DrumAndBass #NewMusic",-0.5526,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_bc309f264e2ff3e9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Top Viral Moments of 2026 on The Sacred Slope
-#4: Pastor @[user] deese provides insights into this ugliness in white evangelical Christianity that is surfacing through Trump. 
-
-7. Cody Deese - The Pastor This Moment Has Been Waiting For
-
-on Apple YouTube Spotify Thesacredslope.com",-0.5537,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple YouTube,False,
-bsky_bc701efb449fecb8,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I would love to use @[user] , @[user] , or @[user] , but I really would want something that is more targeted. I like separated interfaces to keep my thoughts organized. I don't even like using Spotify for podcasts because I like having a separate app for those.",0.827,positive,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:negative
-bsky_bcfc0190ed6692e2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,tzn suno to jest nic przy spotify który nic nie płaci nikomu a najwięksi artyści są tylko sposobem zachęcenia cię do słuchania spotifajowskiego ejaja i to za jakiś absurdalny hajs - zero wartości dodanej,0.0,neutral,pricing,True,negative,gemini,frustration,against,none,,False,pricing:negative;content_catalogue:negative;features_ux:negative
+bsky_b778fa13cad440ef,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"If that soundtrack happens please consider this was from late wife's final album. There's other songs on Spotify and YouTube if you like this. I need to get her previous albums uploaded. 
+@[user] is organization she founded in Kenya and i still support youtu.be/Sl44RaFC6A8?...",0.7579,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_b8d193ddb04c2e63,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I moved away from spotify finally. Using wacup, a fork of winamp. it uses yt-dlp. after all these years my winamp always has my back.",0.0,neutral,features_ux,True,negative,gemini,none,against,cancel,Winamp,False,features_ux:negative
 bsky_bd9d93584f215dab,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"•The Original Pinettes; they only have one album on Spotify, which is great, but they won Red Bull Street Kings with the song Ain't No City Like The One I Got, which is on youtube. They're the only all woman brass band.",0.9155,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_be270f85e1f5247d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Last week o found out Apple Music will grab all of your playlists, and faved music tidal, Spotify, and a couple of others, and add them to your Apple account. Made my day.",0.0,neutral,features_ux,True,positive,gemini,joy,favour,none,Spotify,False,features_ux:positive
-bsky_c0d304ceba049ab2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Jinnkillaaa - Bad Is An Understatement | Reggae/Dancehall
+bsky_c096c00a23b0a9f2,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Most streamed song by release year on Spotify:
 
-The official animated video for Bad Is An Understatement is now live on Spotify. Watch it there now.
-
-Listen on Spotify: open.spotify.com/track/5OHUJJ...",-0.7906,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+2015: The Night We Met
+2016: Starboy
+2017: Shape of You
+2018: Sunflower
+2019: Blinding Lights
+2020: Heat Waves
+2021: Stay
+2022: As It Was
+2023: Seven
+2024: Die With A Smile
+2025: Ordinary
+2026: SWIM",-0.34,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_c3244a08cfb0004c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Full conversation on the Exit the Matrix With Me Podcast (Spotify, Apple Podcasts or YouTube): exitthematrix.io/podcast
 
 Join the free community: exitthematrix.today/etmwithme",0.6705,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_c45c7e1d9d3da2e5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"The ""all erotica can be read as horror and all horror can be read as erotica"" debate rings true in the multiple Spotify Wrapped mummification art pieces I've seen recently; the horror lies not in the year-long bondage but rather because it's Spotify branded",-0.7227,negative,content_catalogue,True,negative,gemini,disappointment,against,none,,False,content_catalogue:negative
+bsky_c328125be2958527,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Ditching Spotify in 2027, getting back into real music on real formats",0.0,neutral,features_ux,True,negative,gemini,none,against,cancel,,False,features_ux:negative
+bsky_c5700c6189b32fb9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"No skips 
+
+open.spotify.com/album/0NxA1D...",-0.296,negative,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
+bsky_c5a8eb3e5974c969,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Resume of 2026 and best wishes for 2027:,0.7003,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_c5fa7ec2127fe03f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,The problem with Spotify is that it never negs me for not knowing all the obscure music it knows. Listening to records must become an *unfun pedantic exercise* that I undertake to please a part-time barista named Zan. Can you train Claude to do that??,-0.1926,negative,features_ux,True,positive,gemini,none,favour,none,,False,features_ux:positive
 bsky_c62ca67a5dd4325f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"This episode is also available on:
 - Spotify: open.spotify.com/show/6UYBtYm...
 - Apple Podcasts: podcasts.apple.com/id/podcast/o...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_c6acc3c8af8094a0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"My youngest's favorite gifts of late have been CDs - he's started collecting 90s punk and rock music (""classic"" in his mind) without having Spotify in the way. 
+bsky_cb0139e516d80821,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"ALBUMS
 
-I completely support him in this.",0.7178,positive,features_ux,True,negative,gemini,none,against,none,,False,features_ux:negative
-bsky_c8c68341e361a90b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Wish there was a better way to post my YouTube wrapped the way everyone else was posting their Spotify wrapped 2 months ago,0.6808,positive,features_ux,True,neutral,gemini,none,not_applicable,none,YouTube,False,features_ux:neutral
-bsky_c8d0c912fca13975,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#CHARTS | A música “Love Options” de #BESTie sobe TRÊS POSIÇÕES e atinge um novo pico no Spotify Global, ocupando a posição 57 com 1.683.677 streams.",-0.296,negative,news_events,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_d26a53c63451b102,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Lights Out is out now, a new one from me and Vid The Visionary.
+35 Franni Cash - Here I Am open.spotify.com/album/4by63M...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d0cbc5cea3c288a3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Most streamed songs on Spotify in 2026:
 
-Apple Music: music.apple.com/us/song/6852...
-Spotify: open.spotify.com/track/7kRLXy...",0.5267,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+1. Swim
+2. Risk It All
+3. the cure
+4. hate that i made you love me
+5. I Just Might
+6. drop dead
+7. BbY WOW
+8. Dracula (Remix)
+9. Dai Dai
+10. stupid song",-0.7066,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d1fa506b2b210123,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"465 fav tracks of 2026, which is again fewer than last year, when I first dipped under 500. This playlist is going to transform into favs of 2027 over the next few weeks, so get on board (would be crazy to climb from 990 to 1,000 saves!).
+
+Also on Apple Music
+
+open.spotify.com/playlist/14x...",0.2244,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_d3ef97a59463a838,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Wyatt Waddell is maybe the most talented person I know in Chicago, and it's exciting that more people are starting to get hip. Beyond Wyatt's otherworldly pipes, this album is chock full of yacht-rock textures and delightful, curveball chord changes. See his band live if you can! 7/9",0.8976,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_d51ccd3b94b36330,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Apparently I'm going through a phase where every song from the '80s and '90s needs to have a deep house remix. #Spotify has figured this out entirely too well. 😂,0.6461,positive,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
-bsky_d5ec694436e8db2d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"My core memory of Frank Ocean is being in line for the elevator at Umeda Sky Building in 2017 and I pulled out my phone, looked at Spotify, listening to his new song Chanel. I heard a group of chinese dudes behind me go like ""oh Chanel Chanel"", I was like really? Frank Ocean is big in China?",0.6553,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_d774542d019ea84f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Cancelled Spotify… I’d been wanting to do it for awhile. But I’m lazy. Of their ills, the continued recommendation of books and podcasts (which I don’t use Spotify for) was the ill that made me delete and cancel. 
+bsky_d479c2f0a29d3a6e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"No offense to the intern at Spotify who invented Wrapped, but I'm sick of every app giving me a wrap-up of what I did, in this shittiest of years",-0.8848,negative,features_ux,True,negative,gemini,frustration,against,none,,True,features_ux:negative
+bsky_d79237d4a9fefa22,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"It’s the last day of the year! Make a resolution to listen our audio play!  #kolchak #horror #podcast #audioplay #horrorpodcast
 
-My musician kid reminding me that they aren’t great for artists also helped.",-0.5106,negative,features_ux,True,negative,gemini,frustration,against,cancel,,False,features_ux:negative;ethics_safety:negative
-bsky_da182c947baf4373,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/4eEJoo...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_db4dd0770d66954e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎵 New festival playlist created for Borderline Festival 2027! Check out the lineup and get your tickets!
+Amazon:
 
-🎶 All my playlists & socials: festivalplaylist.com
+music.amazon.com/podcasts/edc...
 
-#FyreFestivals #Borderline_Festival_2027 #IndieMusic #RockMusic #NewPlaylist",0.8395,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+Apple:
+
+podcasts.apple.com/us/podcast/k...
+
+Spotify:
+
+  open.spotify.com/show/1lQseIG...",-0.2924,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d7f6899f91b7a5f9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"ICYMI, the Annual New Years Eve Ball Drop Ball Junk Podcast is out.  Frankie & @[user] chat 'Madden'.  Check it out at the link below or dowload & subscribe on Apple Pods, Google Pods & Spotify.  Happy New Year!  Balls!
+
+directory.libsyn.com/episode/inde...",0.4912,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_d9d21bae4336d4a3,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Latest post from the Virtual Beguine on Spotify: open.spotify.com/episode/4Y3R...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_dd1cff4b73e54a7f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,The Denon is brilliant I'm sure; suggest she streams her stuff or plays it at hi-res thru Qobuz. It pays artists far better than streaming/buying via Spotify/AppleMusic and the quality delivered by a 24 bit amplitude at a 96khz sample rate is astounding. I only use AppleMusic as a player now.,0.9153,positive,ethics_safety,True,negative,gemini,disappointment,against,switch,Qobuz,False,ethics_safety:negative
+bsky_de1f98feb50d3198,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Enjoy NYE with a Son Of Dave playlist on Spotify
+(Or if you have a problem with that get Qobuz)
+open.spotify.com/playlist/2VP...",0.128,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_de99823752ac851f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"pretty much the same for other things - Spotify has a shitload of AI music, but it's getting minimal listens, Amazon has loads of AI books but they're getting read basically never. And hosting isn't free, so they'd ideally not have them on there!",0.6132,positive,content_catalogue,True,negative,gemini,disappointment,against,none,Amazon,False,content_catalogue:negative
 bsky_dedc02ef03214ce6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"LISTEN TO THE BIG 2026 SPECIAL NOW:
 Apple: tinyurl.com/fqpodapple
@@ -36175,7 +36225,11 @@ Out now on Spotify and all streaming platforms
 YouTube: www.youtube.com/watch?v=2xDM...
 #DerbonPosse #DrillBabyDrill #Grime #UKGrime #UKDrill #NewMusic",-0.694,negative,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_dfdd9aaa8896c333,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"For your 2027 playlist, one of mine from Tucson: ""In Deep"" by DJLocZmyth, written, produced, and performed by me. Clip attached. Spotify: open.spotify.com/track/7mJ32t... EGO: youtube.com/playlist?lis... #NewMusic #HipHop #IndependentArtist",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e03405a2c3347c8d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Idk that this song got the attention it deserves. It is such a cute lil bop. Cozy winter vibes...can't explain don't ask. It just slaps.,0.3818,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e09626a031bd4514,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🚨🎉 Party with the LBC Crew! 🎉🚨 ‬
+As we move from 2026 to 2027… we will be counting down to the New Year with the Top 20 Movies of the 90’s!
+‪⏰ Listen before 10:30 PM to get instructions on how to sync this with your midnight countdown!‬
+Listen on all Podcast Apps, Spotify and: youtu.be/gF82a2uXwic",0.8114,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e0e197367b9574c7,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"agora sim, ao contrário do que o spotify faz, retrospectiva de fim de ano. bandas e álbuns",0.0,neutral,features_ux,True,positive,gemini,joy,favour,none,,False,features_ux:positive
 bsky_e244be912d057e2a,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎙️ Where do you listen to podcasts?
 
 One listener opens Spotify. Another swears by Apple Podcasts. Give both the latest episode in one tap from your bio.
@@ -36183,29 +36237,13 @@ One listener opens Spotify. Another swears by Apple Podcasts. Give both the late
 https://tt.gt
 
 #LinkInBio #BioPage #PodcastMarketing #PodcastHost #AudioCreator",0.0516,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e2b1da514c653977,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Podbean: www.podbean.com/eas/pb-wf4wk...
-
-Apple Podcasts: podcasts.apple.com/us/podcast/c...
-
-YouTube: youtu.be/gCMLGCEg40s?...
-
-Spotify: open.spotify.com/episode/1GGX...
-
-Consume! Then ask your Alexa to play our latest episode before you consume again!",0.4559,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e49e117b05d941cd,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Lovely.
-
-Anywhere else you put the show? Not a Spotify user.",0.5859,positive,other,True,neutral,gemini,none,neutral,none,,False,
+bsky_e470f431ae863ace,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Listen to Robin: The Robin Hood Virus Worldwide – AGI Guardian (FREE Audiobook), episode 2, on Spotify for Creators: open.spotify.com/episode/4Ajc...
+Listen to all audiobook chapters of my 45 books at:
+www.boomlakeproductions.com
+Prospective agents,  please contact [email]",0.7456,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_e4dc12ac9fe9bcac,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Nah. He was a cunt. www.youmustrememberthispodcast.com/episodes/the...,-0.5574,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e55b69601d6b9d25,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Do you want music streaming platforms like Apple Music, Spotify, YouTube Music, etc. to offer an option to filter out AI-generated music? Do yourself a favour and sign this petition.
-The more of us that sign it, the better.
-
-c.org/GKBzhPZ578",0.8225,positive,ethics_safety,True,negative,gemini,frustration,neutral,recommend,Spotify,False,ethics_safety:negative
-bsky_e55f101de77b1822,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"No listen-again facility at BigglesFM I'm afraid 😞
-I could also put the playlist on Amazon Music if you prefer?
-I didn't use streaming services at all, let alone paid-for, until DJ Professor Dan @[user] enlightened me on 'The MC Hammer Principle'
-I pay for Spotify and Amazon now😲",0.128,positive,content_catalogue,True,positive,gemini,surprise,favour,none,Amazon Music,False,content_catalogue:positive
-bsky_e70711792728ba1b,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"#ThrowbackThursday #NowPlaying #Experience  & #Education by #SadatX on #Spotify #HAPPYBIRTHDAYSadatX 
-open.spotify.com/album/3rkXs8...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_e5274fdfbc01d8f6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Happy New Year’s Eve, and I’ve already found love 💙
+￼https://open.spotify.com/track/6qn9YLKt13AGvpq9jfO8py?si=lQPVAEV7SAeT8tKXd5CJCg&utm_source=native-share-menu&context=spotify%3Aplaylist%3A37i9dQZF1DX1YMPNuWL6BX",0.9201,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_e72ee83543356a10,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"A little brightness for the middle of the day.
 “Crispy” — Serentino
 Spotify · Apple Music · Amazon Music · YouTube Music
@@ -36215,18 +36253,17 @@ bsky_e794d4a6e1d031be,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Ok but th
 bsky_e866a55e3c6e1364,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Free 1-Year Spotify & Netflix  Trick for 2027
 Happy New Year — bookmark this before it gets buried.
 www.nyraai.site",0.7783,positive,pricing,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e8b2d92b76deaf65,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Drop a giant
+bsky_e9e3324d4332589f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"And “Ghost” by Neutral Milk Hotel.  
 
-open.spotify.com/album/39sDIm...",-0.2732,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_e918a2c7fe85089e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I've used it! Streamed Spotify through it for our Lancer campaign combat music. It worked okay, bit buggy at times, and the browser had some real UI/UX issues that were annoying, but it always worked overall for me.",-0.3382,negative,features_ux,True,neutral,gemini,none,neutral,none,,False,features_ux:negative;reliability_bugs:negative
-bsky_e94f30654dfa1e01,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"One thing to know about this record is that it’s consistently among the top five Tori Amos tracks streamed on Spotify (currently second, between “Cornflake Girl” and “Crucify”).
-
-The year I moved away from home to attend ballet school full-time in Seattle, this played at *every single* house party.",0.7391,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+This EP is toned down but still good.  They were annoyed with the emo tinged heaviness that I was obsessed with at the time.",-0.1531,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_eab8682ad8ca36b6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my 2023 sounded like. More in my #SpotifyWrapped. 
 www.spotify.com/wrapped-shar...",0.3612,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_eaead61c272a861e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Rising Filipina artist GEHLEE continues to make waves in the entertainment industry, earning another meaningful milestone in her growing career as she receives the Net Makabata Star Award in the Female Category at the 2026 Anak TV Awards. Story by Justin Francisco.
 
 #Philippines",0.9062,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_eb205af3288d72a0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿🥁🏴󠁧󠁢󠁳󠁣󠁴󠁿
+open.spotify.com/album/3oFmvJ...",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_ec1fcbbde049e62d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"These are some REALLY hard choices - I'm an ARMY to the core and Body to Body was a banger, but so was RedRed and Divine, and UNIQUE was arguably my favourite song of the entire year (it made my Spotify #1 this year). UNIQUE out of honesty or Body to Body out of loyalty? What to choose?",0.9201,positive,content_catalogue,True,positive,gemini,joy,favour,none,,False,content_catalogue:positive
 bsky_ecf633233caa4958,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"▶️ Expelled from the KMT - Brian Ting on Taiwan First and China's Influence
 
 Apple
@@ -36237,62 +36274,55 @@ open.spotify.com/episode/6mmG...
 
 SoundCloud
 on.soundcloud.com/BJcXlcEaBuZC...",0.1027,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_efc611945b52ffe5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"415 songs! I didn't recognize ANY of the artists except Steve Earle!
+bsky_f16f1252b6c4bdc0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Who Do U.S. Sanctions Really Isolate? | Michael Hudson
 
-If you want to see my Spotify playlists you can search for ""renniepet"". I have one playlist for each of my books, I refer to them as the ""sound track"" for the stories. Older, more traditional stuff compared to your songs.",0.2225,positive,content_catalogue,True,neutral,gemini,none,favour,none,,False,content_catalogue:neutral
-bsky_f0ee62b71f79d442,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🆕#266 翔平への愛と愛国心のカケラ (ゲスト: 村上由鶴)
+Full Episode:
+YouTube: www.youtube.com/watch?v=Bb5a...
+Spotify: open.spotify.com/episode/43TT...",-0.3513,negative,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f2524aaa5ac5b1e6,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"5 BILLION Spotify streams and counting! 🎸
 
-愛国心あるって言うとヤバいやつみたいになるけど「愛国心のカケラ」全員持ってる説。「おむすびのおいしい国」…大谷とナショナリズム。坊主の高校球児を見て涙。
+Nearly 50 years after their debut, how popular is Van Halen today?
 
-👀Youtube youtu.be/qo4rOZWoawc?si…
-🔗Spotifyな�� linktr.ee/radioyasangogokko",0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+I crunched the numbers for my latest Van Halen News Desk article.
+
+www.vhnd.com/2026/12/31/v...
+
+#VanHalen #ClassicRock #VHND",0.4753,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_f5c97bfaadebe57c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/5JaA2g...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_f62f151de54dccc9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"c.org/SDwZyVPxnh
-I suppose I take apart in this petition to demand AI music filter to be turned off for all users who would wish to not listen to AI music. YouTube music Spotify Apple music you name it.",0.296,positive,ethics_safety,True,negative,gemini,frustration,neutral,recommend,Spotify,False,ethics_safety:negative
-bsky_f66d7f75970739c5,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"All year I’ve been begging this kid to go to sleep.
-
-Tonight I promised he could stay up till midnight.
-
-It’s 7:12. He’s out.
-
-I am Not Tired · Cyber Quackers
-Spotify https://bit.ly/3WhXSJV
-Apple Music https://apple.co/4sB2neE
-#NewYearsEve #Parenting",0.6002,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple Music,False,
 bsky_f8746a4dccfc7723,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my 2025 sounded like. More in my #SpotifyWrapped. 
 www.spotify.com/wrapped-shar...",0.3612,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f8995865952234c9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,Spotify (podcasts),0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_f8ba4ff623e75bc9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"I agree with Spotify that I have aged 15 years in the last 12 months...
+
+...but, unlike Spotify, I think there may be bigger reasons than ""The Cure headlined Rock en Seine this year, so I played a lot of their old albums"".",0.6448,positive,features_ux,True,neutral,gemini,none,favour,none,,False,features_ux:neutral
 bsky_fa9a5d89962e0dd9,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"🎵11 Spotify Podcast MP3 Downloaders in 2026 - Free & Tested
 👉Blog: bit.ly/4BaLQRr
 
 Spotify will not export a podcast as MP3 — here are 11 downloaders that will, each tested on the same episode.
 #podcast #music #spotify #mp3 #free #blog",0.765,positive,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_fbd546174e54f41e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,And the Spotify link...,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_fc2e1edab5da951d,Spotify,bluesky,bluesky,spotify,2026-12-31,False,open.spotify.com/album/5HaHem...,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_fc3bced620700c5f,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"In the Veil this week, it's The Dusties 2026!!
+bsky_fc49031e78645a4e,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Oh look, there is a new K-07 album on Spotify. 12 new songs. Happy New Year!
 
-🎮 Super Mario Galaxy 2
-🎮 The best 'old' games of 2026
-🎮 'Old' games we want to play in 2027
-🎮 Guess the Outro face-off
+open.spotify.com/album/4jB4Ys...",0.6114,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_fc72bddb18cee1fb,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Hello, New York! 👋 Derbon Posse is here with grime music from the UK. Start your listening with Eyes Everywhere.
+Spotify: open.spotify.com/track/1oRZNw...
+YouTube: www.youtube.com/watch?v=8LMC...
 
-Links:
-Apple Podcasts
-Pocket Casts
-Spotify
-Patreon
-All Links",0.9078,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,Apple Podcasts,False,
-bsky_fc3dcca5c880183c,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Here’s what my twin and I have in common. More in my #SpotifyWrapped. 
-www.spotify.com/wrapped-shar...",0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,,False,
+#DerbonPosse #UnitedStates #UKGrime",0.2481,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 bsky_fd6b0b861e77d264,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"Bernard Allison - Listen to Loving You #Bluesmusic #Rhythm&Blues #Electricblues
 
 open.spotify.com/album/2RA2RC...",0.5994,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-bsky_fe6e826aa7530673,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"""Gold"" please like, comment, subscribe, and share #newmusic #newmusicalert #fyp #cunningimpulse #christian follow us on YouTube, Spotify, and Facebook",0.7184,positive,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
+bsky_feb7b8ff50bbd6b0,Spotify,bluesky,bluesky,spotify,2026-12-31,False,"open.spotify.com/playlist/0kw...
+
+Spotify stinks and this is the first one where a song was delisted (November, Xiu Xiu cover of ""Ceremony"")
+2023 was pretty lousy but that was my own damn fault.
+If you know you know, if you know.  If you don't, extrapolate.",-0.8294,negative,product_quality,True,negative,gemini,disappointment,against,none,,False,product_quality:negative
 yt_3347285126478cd2,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.7783,positive,features_ux,True,positive,gemini,joy,against,switch,cosmos,False,features_ux:positive
-yt_4ac3717d554c45e5,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_3715b959f6c82b64,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.5106,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 yt_5bd4bb812d261cf2,Spotify,youtube,youtube,spotify premium,2026-12-31,False,,0.0,neutral,content_catalogue,False,neutral,gemini,none,not_applicable,none,,False,
-yt_6d0c0aa8036b164e,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.7717,positive,features_ux,True,positive,gemini,none,favour,none,SoundCloud,False,features_ux:positive
-yt_852d49da1f43b22c,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.6705,positive,ads,False,neutral,gemini,none,not_applicable,none,Brave,False,
-yt_934b7dce2345a30c,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.3008,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
-yt_a251e828eb895f37,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,-0.1027,negative,pricing,True,negative,gemini,frustration,against,none,Soundcloud,False,pricing:negative
+yt_5c4ab5e4345455ad,Spotify,youtube,youtube,spotify premium,2026-12-31,False,,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_7a06c3e9e215e92a,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.0,neutral,other,False,neutral,gemini,none,not_applicable,none,,False,
+yt_962ca8a69ff212a7,Spotify,youtube,youtube,spotify premium,2026-12-31,False,,0.296,positive,other,False,neutral,gemini,none,not_applicable,none,,False,
 yt_b166a52093becd6e,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.9741,positive,features_ux,True,positive,gemini,joy,favour,none,Tidal,False,features_ux:positive
-yt_c1888c24d82cefb9,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,SimpMusic,False,
-yt_e9efd2e94c3532f1,Spotify,youtube,youtube,spotify app review,2026-12-31,False,,0.0,neutral,features_ux,False,neutral,gemini,none,not_applicable,none,Apple Music,False,
+yt_de48e7d2530c3f58,Spotify,youtube,youtube,spotify premium,2026-12-31,False,,0.0,neutral,other,False,neutral,gemini,surprise,not_applicable,none,,False,
