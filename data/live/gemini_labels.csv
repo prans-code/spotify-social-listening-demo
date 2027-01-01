@@ -42573,3 +42573,25 @@ yt_8b4e19879202cfd7,positive,content_catalogue,True,excitement,favour,none,,Fals
 yt_8d4243d92a2a165d,negative,ethics_safety,True,frustration,against,cancel,,False,ethics_safety:negative,gemini-3.5-flash-lite,live-v2
 yt_cb80bc7fc38d4a7c,neutral,content_catalogue,True,none,neutral,none,,False,content_catalogue:neutral,gemini-3.5-flash-lite,live-v2
 yt_d9104b245045aa39,negative,content_catalogue,True,disappointment,against,none,,False,content_catalogue:negative,gemini-3.5-flash-lite,live-v2
+bsky_2484bd54357f1524,neutral,content_catalogue,True,none,neutral,none,,False,content_catalogue:neutral,gemini-3.5-flash-lite,live-v2
+bsky_2c44c9af250c1e57,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_4e7020f5cd012d48,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_8a3246aff8c9cbdb,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_adc14d5a54d3cbbc,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_ce8decfad2ef375f,negative,features_ux,True,frustration,against,none,Tidal,False,features_ux:negative;content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+yt_098ad34564716162,negative,customer_service,True,frustration,against,none,,False,customer_service:negative,gemini-3.5-flash-lite,live-v2
+bsky_93455488163e184d,neutral,content_catalogue,True,none,neutral,none,,False,content_catalogue:neutral,gemini-3.5-flash-lite,live-v2
+bsky_944f7369dd780099,neutral,news_events,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_dfc09d942804dcb1,positive,content_catalogue,True,surprise,favour,none,TUBI,False,content_catalogue:positive,gemini-3.5-flash-lite,live-v2
+bsky_e13514319b35cfa0,negative,content_catalogue,True,frustration,against,none,,False,content_catalogue:negative,gemini-3.5-flash-lite,live-v2
+yt_32a04a4c6c52e8eb,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+yt_33426f00163c0fc0,negative,product_quality,True,disappointment,against,none,,False,product_quality:negative,gemini-3.5-flash-lite,live-v2
+yt_4c73795c9f4fb172,positive,customer_service,True,gratitude,favour,buy_or_try,,False,customer_service:positive,gemini-3.5-flash-lite,live-v2
+yt_63be0b5cb6800cac,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_3637716d22275ba9,neutral,news_events,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_c0ff42482998438b,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_d561b57f751e3701,neutral,other,False,none,not_applicable,none,YouTube Music,False,,gemini-3.5-flash-lite,live-v2
+bsky_f38af32846d1724c,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+bsky_fe16d5f5349acdfd,neutral,other,False,none,not_applicable,none,YouTube Music,False,,gemini-3.5-flash-lite,live-v2
+yt_9977fffcf1cd468f,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
+yt_bfe633e75ed1623f,neutral,other,False,none,not_applicable,none,,False,,gemini-3.5-flash-lite,live-v2
