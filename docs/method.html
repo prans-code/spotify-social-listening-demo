@@ -44,6 +44,10 @@ shown. A sample of 200 is enough to estimate a day's sentiment shares within abo
 the project inside free usage limits. The sample is chosen by a fixed hash of each post's ID, so it does not change
 when a day is collected again.</p>
 
+<p>Net mood figures come with a <b>margin of error</b>: if the same day were sampled again and again, the result would
+fall inside it about 95 times in 100. It covers the luck of the sample only. It does not cover mistakes by the AI, or
+the fact that Bluesky and YouTube users are not typical customers.</p>
+
 <h2>3. Labelling with AI</h2>
 <p>Google's Gemini (gemini-3.5-flash-lite, free tier) reads each sampled post and returns three things: whether the
 post is an <b>opinion</b> at all, its <b>sentiment</b> (positive, neutral or negative) and its main <b>subject</b>
@@ -62,6 +66,7 @@ so one earlier spike does not hide the next).</li>
 <li><b>Negativity or positivity jump:</b> a larger share of negative (or positive) opinions than usual. A
 two-proportion z-test of 3 or more, a rise of at least 10 percentage points and at least 30 opinion posts that day.</li>
 </ul>
+<p>On the main page, unusual days in a row are shown as one moment, led by the strongest day.</p>
 <p>For each event, news headlines from the day before to the day after are fetched from
 <a href="https://www.gdeltproject.org/">GDELT</a>, a free worldwide news index, with
 <a href="https://open-platform.theguardian.com/">the Guardian's Open Platform</a> as a backup. Gemini then reads

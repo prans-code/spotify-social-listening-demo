@@ -171,6 +171,8 @@ details.tv th:first-child, details.tv td:first-child { text-align: left; }
 .event.quiet .when { font-size: .92rem; font-weight: 600; } .event.quiet p { margin: 0; font-size: .9rem; }
 .event.quiet b { color: var(--ink-2); font-weight: 700; }
 .event h3 { font-family: Fraunces, Georgia, serif; font-size: 1.35rem; margin: 6px 0 6px; line-height: 1.2; }
+.alsodays { margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid var(--line); list-style: none; font-size: .88rem; color: var(--ink-2); }
+.alsodays li + li { margin-top: 6px; } .alsodays b { color: var(--ink); }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge { font-size: .75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: var(--lime); color: var(--on-lime); border: 1.5px solid var(--ink); }
 .badge.soft { background: var(--mid); color: var(--ink); border-color: transparent; }
@@ -282,7 +284,7 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
 
   <section class="block reveal" aria-labelledby="hMood">
     <div class="sechead"><div><div class="kicker">Over time</div><h2 id="hMood">How the mood moved</h2></div>
-      <div class="legend" aria-hidden="true"><span><i class="dot" style="background:var(--ink)"></i>Net mood (positive minus negative)</span><span><i class="dot" style="background:var(--lime);box-shadow:0 0 0 1.5px var(--ink)"></i>Event</span></div></div>
+      <div class="legend" aria-hidden="true"><span><i class="dot" style="background:var(--ink)"></i>Net mood (positive minus negative)</span><span><i class="dot" style="background:var(--ink);opacity:.15"></i>Margin of error</span><span><i class="dot" style="background:var(--lime);box-shadow:0 0 0 1.5px var(--ink)"></i>Event</span></div></div>
     <div class="card">
       <div class="chart" id="cMood" role="img" aria-label="Net mood per day with events marked"></div>
       <p class="small muted" id="moodNote" style="margin:6px 0 0" hidden></p>
@@ -313,7 +315,7 @@ footer.site .cols { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
       <div class="ramp" aria-hidden="true">More negative <i style="background:var(--neg)"></i><i style="background:color-mix(in srgb,var(--neg) 45%,var(--mid))"></i><i style="background:var(--mid)"></i><i style="background:color-mix(in srgb,var(--pos) 45%,var(--mid))"></i><i style="background:var(--pos)"></i> More positive
         <span class="rk"><i style="background:var(--mid);box-shadow:0 0 0 2px var(--lime),0 0 0 3.5px var(--ink)"></i> Event day</span>
         <span class="rk" id="waitKey"><i style="background:repeating-linear-gradient(135deg,var(--mid) 0 3px,transparent 3px 6px);outline:1px solid var(--line)"></i> Not labelled yet</span></div>
-      <p class="small muted" style="margin:8px 0 0">The number in each day is its net mood: the share of positive opinions minus the share of negative ones. Tap an event day to read what happened.</p></div>
+      <p class="small muted" style="margin:8px 0 0">The number in each day is its net mood: the share of positive opinions minus the share of negative ones. One day is a small sample, so a modest gap between two days can be chance: point at a day to see its margin of error. Tap an event day to read what happened.</p></div>
   </section>
 
   <section class="block reveal" aria-labelledby="hQuotes">
@@ -406,6 +408,21 @@ function sum(rows) {
 }
 const inRange = r => r.d >= S.from && r.d <= S.to;
 const netOf = r => r.o >= 20 ? pct(r.sent[0] - r.sent[2], r.o) : null;
+// 95% sampling margin of a net mood, in points. It does not cover labelling mistakes.
+function marginOf(r) {
+  if (!r.o) return 0;
+  const p = r.sent[0] / r.o, n = r.sent[2] / r.o;
+  return 196 * Math.sqrt(Math.max(0, p + n - (p - n) ** 2) / r.o);
+}
+// Unusual days in a row are shown as one moment, led by the strongest explained day.
+function moments(events) {
+  const out = [];
+  for (const e of [...events].sort((a, b) => a.date.localeCompare(b.date))) {
+    const last = out[out.length - 1];
+    if (last && addDays(last[last.length - 1].date, 1) === e.date) last.push(e); else out.push([e]);
+  }
+  return out.map(days => ({ days, lead: [...days].sort((a, b) => (!!b.explanation - !!a.explanation) || b.score - a.score)[0] }));
+}
 
 // ---------------------------------------------------------------- tooltip
 const tip = $('tip');
@@ -434,6 +451,14 @@ function moodChart(rows, events) {
   vals.forEach((v, i) => { if (v === null) { pen = false; return; } d += (pen ? 'L' : 'M') + x(i).toFixed(1) + ',' + y(v).toFixed(1); pen = true; });
   const step = Math.max(1, Math.ceil(n / (W < 500 ? 4 : 7)));
   const ticks = rows.map((r, i) => (i % step === 0 && (n - 1 - i >= step * 0.8 || i === 0)) || i === n - 1 ? `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${dd(r.d)}</text>` : '').join('');
+  let band = '', seg = [];
+  const inside = v => y(Math.max(bot, Math.min(top, v))).toFixed(1);
+  const flush = () => {
+    if (seg.length > 1) band += `<path d="M${seg.map(i => x(i).toFixed(1) + ',' + inside(vals[i] + marginOf(rows[i]))).join('L')}L${[...seg].reverse().map(i => x(i).toFixed(1) + ',' + inside(vals[i] - marginOf(rows[i]))).join('L')}Z" fill="var(--ink)" fill-opacity=".1"/>`;
+    seg = [];
+  };
+  vals.forEach((v, i) => { if (v === null) flush(); else seg.push(i); });
+  flush();
   const ev = new Map(events.map(e => [e.date, e]));
   const marks = rows.map((r, i) => {
     const e = ev.get(r.d); if (!e) return '';
@@ -442,11 +467,11 @@ function moodChart(rows, events) {
     return `<a href="#ev-${r.d}"><circle cx="${x(i)}" cy="${y(v)}" r="7" fill="var(--lime)" stroke="var(--ink)" stroke-width="2" data-tip="${esc(t)}"/></a>`;
   }).join('');
   const hits = rows.map((r, i) => {
-    const v = vals[i], t = `<b>${ddy(r.d)}</b><br>${v === null ? 'Too few opinions to score' : `Net mood ${v > 0 ? '+' : ''}${v.toFixed(0)}<br>${r.sent[0]} positive · ${r.sent[1]} neutral · ${r.sent[2]} negative`}`;
+    const v = vals[i], t = `<b>${ddy(r.d)}</b><br>${v === null ? 'Too few opinions to score' : `Net mood ${v > 0 ? '+' : ''}${v.toFixed(0)}, give or take ${Math.ceil(marginOf(r))}<br>${r.sent[0]} positive · ${r.sent[1]} neutral · ${r.sent[2]} negative`}`;
     const w = (W - m.l - m.r) / Math.max(1, n - 1);
     return `<rect x="${x(i) - w / 2}" y="${m.t}" width="${w}" height="${H - m.t - m.b}" fill="transparent" data-tip="${esc(t)}"/>`;
   }).join('');
-  el.innerHTML = `<svg width="${W}" height="${H}" class="draw">${grid}${ticks}${hits}<path class="line" d="${d}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>${marks}</svg>`;
+  el.innerHTML = `<svg width="${W}" height="${H}" class="draw">${grid}${band}${ticks}${hits}<path class="line" d="${d}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>${marks}</svg>`;
   const p = el.querySelector('path.line'); if (p && p.getTotalLength) p.style.setProperty('--len', Math.ceil(p.getTotalLength()));
 }
 function volChart(rows, events) {
@@ -491,8 +516,8 @@ function calendar(rows, events) {
   const best = [...scored].sort((a, b) => b[1] - a[1])[0], worst = [...scored].sort((a, b) => a[1] - b[1])[0];
   const sgn = n => (n > 0 ? '+' : '') + n.toFixed(0);
   $('calSum').innerHTML = scored.length ? [
-    `<span>Best day: <b>${ddy(best[0].d)}</b> (${sgn(best[1])})</span>`,
-    `<span>Worst day: <b>${ddy(worst[0].d)}</b> (${sgn(worst[1])})</span>`,
+    `<span>Best day: <b>${ddy(best[0].d)}</b> (${sgn(best[1])} ±${Math.ceil(marginOf(best[0]))})</span>`,
+    `<span>Worst day: <b>${ddy(worst[0].d)}</b> (${sgn(worst[1])} ±${Math.ceil(marginOf(worst[0]))})</span>`,
     `<span><b>${scored.length}</b> of ${rows.length} days scored</span>`].join('') : '';
   const first = rows[0].d, last = rows[rows.length - 1].d;
   let html = '';
@@ -508,7 +533,7 @@ function calendar(rows, events) {
       const net = netOf(r), e = ev.has(s), wait = r.v > 0 && r.s === 0;
       if (e) evN++;
       const dark = net !== null && Math.abs(net) >= 30;
-      const tip = `<b>${ddy(s)}</b><br>${wait ? 'Posts not labelled yet' : net === null ? `Too few opinions to score (${r.o})` : `Net mood ${sgn(net)}<br>${r.sent[0]} positive · ${r.sent[1]} neutral · ${r.sent[2]} negative`}<br>${fmt(r.v)} posts collected${e ? '<br><b>Event day</b>: tap to read' : ''}`;
+      const tip = `<b>${ddy(s)}</b><br>${wait ? 'Posts not labelled yet' : net === null ? `Too few opinions to score (${r.o})` : `Net mood ${sgn(net)}, give or take ${Math.ceil(marginOf(r))}<br>${r.sent[0]} positive · ${r.sent[1]} neutral · ${r.sent[2]} negative`}<br>${fmt(r.v)} posts collected${e ? '<br><b>Event day</b>: tap to read' : ''}`;
       const cls = `day${wait ? ' wait' : ''}${e ? ' ev' : ''}${dark ? ' dark' : ''}`;
       const style = wait ? '' : ` style="background:${calColour(net)}"`;
       const inner = `<span class="n">${d}</span><span class="v">${net === null || wait ? '' : sgn(net)}</span>`;
@@ -534,14 +559,14 @@ function headline(T, A, rows, events) {
   const last7 = sum(rows.slice(-7)), prev7 = sum(rows.slice(-14, -7));
   let trend = '';
   if (rows.length >= 14 && last7.o >= 30 && prev7.o >= 30) {
-    const dlt = last7.net - prev7.net;
-    trend = dlt >= 6 ? ', and warming up' : dlt <= -6 ? ', and cooling' : '';
+    const dlt = last7.net - prev7.net, sure = Math.abs(dlt) > Math.hypot(marginOf(last7), marginOf(prev7));   // bigger than chance
+    trend = !sure ? '' : dlt >= 6 ? ', and warming up' : dlt <= -6 ? ', and cooling' : '';
   }
   $('headline').innerHTML = `People are ${mood} about ${name}${trend}.`;
   const neg = pct(A.sent[2], A.o), pos = pct(A.sent[0], A.o);
   const topNeg = Object.entries(A.asp).sort((a, b) => b[1][2] - a[1][2])[0];
   const topPos = Object.entries(A.asp).sort((a, b) => b[1][0] - a[1][0])[0];
-  let lede = `${pos.toFixed(0)}% of opinions were positive and ${neg.toFixed(0)}% negative, from ${fmt(A.o)} opinion posts.`;
+  let lede = `${pos.toFixed(0)}% of opinions were positive and ${neg.toFixed(0)}% negative, from ${fmt(A.o)} opinion posts. Net mood is ${Math.round(A.net)}, give or take ${Math.ceil(marginOf(A))}.`;
   const an = k => (D.aspects[k] || k).toLowerCase();
   if (topNeg && topPos && topNeg[0] === topPos[0] && topNeg[1][2] > 0 && topPos[1][0] > 0) lede += ` ${an(topNeg[0]).replace(/^./, c => c.toUpperCase())} drew both the most complaints and the most praise.`;
   else {
@@ -635,25 +660,29 @@ function quietCard(days) {
 function eventList(events, rows = []) {
   if (!events.length && !rows.length) { $('evList').innerHTML = '<div class="card"><p class="empty" style="margin:0">No unusual days in this period. Try a longer period.</p></div>'; return; }
   const sig = s => s.type === 'volume' ? `${SIG.volume}: ${fmt(s.value)} posts (usually ${fmt(s.usual)})` : `${SIG[s.type]}: ${Math.round(100 * s.value)}% (usually ${Math.round(100 * s.usual)}%)`;
-  const evDates = new Set(events.map(e => e.date)), items = [];
+  const byDate = new Map(), items = [];
+  for (const m of moments(events)) for (const e of m.days) byDate.set(e.date, m);
   let run = [];
   for (const r of [...rows].sort((a, b) => b.d.localeCompare(a.d))) {
-    if (evDates.has(r.d)) { if (run.length) items.push({ quiet: run }); run = []; items.push(events.find(e => e.date === r.d)); }
+    const m = byDate.get(r.d);
+    if (m) { if (run.length) items.push({ quiet: run }); run = []; if (!items.includes(m)) items.push(m); }
     else run.push(r);
   }
   if (run.length) items.push({ quiet: run });
-  for (const e of events) if (!items.includes(e)) items.push(e);   // an event outside the day rows
-  $('evList').innerHTML = items.map(e => {
-    if (e.quiet) return quietCard(e.quiet);
+  for (const m of byDate.values()) if (!items.includes(m)) items.push(m);   // an event outside the day rows
+  $('evList').innerHTML = items.map(m => {
+    if (m.quiet) return quietCard(m.quiet);
+    const e = m.lead, rest = m.days.filter(o => o !== e);
     const x = e.explanation, nm = new Set(e.news_match || []), news = e.news || [];
     const match = x ? news.filter((_, i) => nm.has(i)) : [], other = x ? news.filter((_, i) => !nm.has(i)) : news;
     const [y, mo, d] = e.date.split('-');
-    return `<article class="card event" id="ev-${e.date}"><div class="when">${+d} ${MONTHS[+mo - 1]}<small>${y}</small></div><div>
+    return `<article class="card event" id="ev-${e.date}"><div class="when">${+d} ${MONTHS[+mo - 1]}<small>${y}</small>${rest.length ? `<small>${m.days.length} unusual days in a row</small>` : ''}</div><div>
       <div class="badges">${e.signals.map(s => `<span class="badge">${esc(sig(s))}</span>`).join('')}${x ? `<span class="badge soft">AI confidence: ${esc(x.confidence)}</span>` : ''}</div>
       <h3>${x ? esc(x.headline.replace(/\.\s*$/, '')) : 'Explanation coming soon'}</h3>${x ? '' : '<p class="small muted" style="margin:0">The AI explanation will be added on a later daily run (the free daily AI allowance ran out). Until then, the headlines below have not been checked for relevance.</p>'}
       ${x ? `<p style="margin:0 0 6px">${esc(x.summary)}</p><p class="small muted" style="margin:0">Likely trigger: <b style="color:var(--ink)">${esc(x.trigger)}</b></p>` : ''}
       ${match.length ? `<div class="news">${match.map(newsCard).join('')}</div>` : (x && e.news_source && e.news_source !== 'news search failed' ? '<p class="small muted">No matching news headline found.</p>' : '')}
       ${other.length ? `<details class="more"><summary>Other headlines from those days (${other.length})</summary><div class="news">${other.slice(0, 6).map(newsCard).join('')}</div></details>` : ''}
+      ${rest.length ? `<ul class="alsodays">${rest.map(o => `<li id="ev-${o.date}"><b>${dd(o.date)}</b> ${o.signals.map(s => esc(sig(s))).join(', ')}${o.explanation ? `. ${esc(o.explanation.headline.replace(/\.\s*$/, ''))}` : ''}</li>`).join('')}</ul>` : ''}
     </div></article>`;
   }).join('');
 }
@@ -667,7 +696,7 @@ function brief(T) {
 }
 function table(rows) {
   $('tblDays').innerHTML = `<table><thead><tr><th>Day</th><th>Collected</th><th>Opinions</th><th>Positive</th><th>Neutral</th><th>Negative</th><th>Net</th></tr></thead><tbody>` +
-    [...rows].reverse().map(r => { const n = netOf(r); return `<tr><td>${dd(r.d)}</td><td>${fmt(r.v)}</td><td>${fmt(r.o)}</td><td>${r.sent[0]}</td><td>${r.sent[1]}</td><td>${r.sent[2]}</td><td>${n === null ? '–' : (n > 0 ? '+' : '') + n.toFixed(0)}</td></tr>`; }).join('') + '</tbody></table>';
+    [...rows].reverse().map(r => { const n = netOf(r); return `<tr><td>${dd(r.d)}</td><td>${fmt(r.v)}</td><td>${fmt(r.o)}</td><td>${r.sent[0]}</td><td>${r.sent[1]}</td><td>${r.sent[2]}</td><td>${n === null ? '–' : (n > 0 ? '+' : '') + n.toFixed(0) + ' ±' + Math.ceil(marginOf(r))}</td></tr>`; }).join('') + '</tbody></table>';
 }
 
 // ---------------------------------------------------------------- picker + render

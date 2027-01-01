@@ -117,6 +117,17 @@ python -I src/build_method_page.py            # -> docs/method.html
 
 `python -I src/export_dashboard.py --mode archive` rebuilds the Reddit archive page.
 
+### Tests and the daily alarm
+
+```
+pip install pytest
+python -m pytest -q
+```
+
+The tests need no keys and no internet. They check that personal details are masked, that no YouTube wording is saved, and that the alarm works. GitHub runs them on every pull request.
+
+The last step of the daily job, `src/check_health.py`, turns the run red when Bluesky posts stop for more than 2 days, YouTube comments stop for more than 5, or more than 600 posts are waiting for a label.
+
 ### Project layout
 
 ```
