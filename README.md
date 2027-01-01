@@ -28,7 +28,7 @@ Four pages:
 | Page | What it shows |
 |---|---|
 | `docs/index.html` | Main page: headline, mood over time with events, praise and complaints by subject, emotions, plans to act, mood calendar, example posts, AI weekly brief |
-| `docs/technical.html` | Technical view: every labelled post with filters, explorer, topics, drivers, period comparison, AI versus VADER |
+| `docs/technical.html` | Technical view: every labelled Bluesky post with filters, explorer, topics, drivers, period comparison, AI versus VADER |
 | `docs/archive.html` | Reddit archive: 2,113 posts about Spotify, Netflix and Nike, February 2025 to February 2026 (no longer updated) |
 | `docs/method.html` | About the method: collection, sampling, labelling, AI versus VADER, limits |
 
@@ -65,6 +65,7 @@ Each sampled post is sent to Gemini (`gemini-3.5-flash-lite`, free tier), 20 pos
 ## Data and ethics
 
 - **Public posts only.** No usernames, handles, display names or author IDs are stored. Post IDs are one-way hashes. Handles, usernames and e-mail addresses inside post text are replaced with `[user]` or `[email]`.
+- **YouTube comments are never shown or saved as text.** They are read once to label them, then only the labels are kept, for 30 days. The technical view therefore shows Bluesky posts only.
 - **Short text only.** The dashboard holds no IDs, usernames or links, and each post's text is cut to its first 600 characters.
 - **Free-tier AI.** Under Google's free tier, the text sent to Gemini (public posts, already masked) may be used by Google to improve its products.
 - **Platform terms.** Check Bluesky's and YouTube's current terms before reusing this code to collect data, and keep collection small and polite.

@@ -107,7 +107,8 @@ def load_brand(path: Path, live: bool) -> pd.DataFrame:
     df = pd.read_csv(path, dtype={"id": str})
     df["created_date"] = pd.to_datetime(df["created_date"])
     if live:
-        df = df[df["sentiment_label"] != "pending"].copy()
+        # This page shows and groups wording, so it leaves out YouTube comments, whose text is not saved.
+        df = df[(df["sentiment_label"] != "pending") & df["text"].notna()].copy()
         df = df[df["created_date"] > df["created_date"].max() - pd.Timedelta(days=LIVE_DAYS)].copy()
         df["is_opinion"] = df["is_opinion"].astype(str).str.lower().eq("true")
     else:
