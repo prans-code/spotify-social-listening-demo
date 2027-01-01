@@ -25,7 +25,7 @@ nav a { margin-right:14px; }
 <nav><a href="index.html">Main page</a><a href="technical.html">Technical view</a><a href="archive.html">Reddit archive</a></nav>
 <h1>About the method</h1>
 <p>How posts are collected, which ones are kept, and how each one gets a sentiment label. Figures below were
-computed from the live data on 31 December 2026.</p>
+computed from the live data on 1 January 2027.</p>
 
 <h2>1. Collecting posts</h2>
 <ul>
@@ -43,6 +43,10 @@ official route now needs Reddit's approval. The Reddit data collected earlier is
 shown. A sample of 200 is enough to estimate a day's sentiment shares within about 7 percentage points, and it keeps
 the project inside free usage limits. The sample is chosen by a fixed hash of each post's ID, so it does not change
 when a day is collected again.</p>
+
+<p>Net mood figures come with a <b>margin of error</b>: if the same day were sampled again and again, the result would
+fall inside it about 95 times in 100. It covers the luck of the sample only. It does not cover mistakes by the AI, or
+the fact that Bluesky and YouTube users are not typical customers.</p>
 
 <h2>3. Labelling with AI</h2>
 <p>Google's Gemini (gemini-3.5-flash-lite, free tier) reads each sampled post and returns three things: whether the
@@ -62,6 +66,7 @@ so one earlier spike does not hide the next).</li>
 <li><b>Negativity or positivity jump:</b> a larger share of negative (or positive) opinions than usual. A
 two-proportion z-test of 3 or more, a rise of at least 10 percentage points and at least 30 opinion posts that day.</li>
 </ul>
+<p>On the main page, unusual days in a row are shown as one moment, led by the strongest day.</p>
 <p>For each event, news headlines from the day before to the day after are fetched from
 <a href="https://www.gdeltproject.org/">GDELT</a>, a free worldwide news index, with
 <a href="https://open-platform.theguardian.com/">the Guardian's Open Platform</a> as a backup. Gemini then reads
@@ -77,11 +82,11 @@ difference yourself.</p>
 <div class="card big">
 <div><b>51%</b>of live opinion posts get the same label from both methods</div>
 <div><b>0.25</b>Cohen's kappa: agreement beyond chance (1 = perfect, 0 = chance)</div>
-<div><b>13,502</b>live opinion posts compared</div>
+<div><b>13,717</b>live opinion posts compared</div>
 </div>
 <div class="card"><table>
 <thead><tr><th>Brand</th><th>Labelled posts</th><th>Not opinions</th><th>Same label</th><th>Positive: AI</th><th>Positive: VADER</th></tr></thead>
-<tbody><tr><th scope='row'>Apple Music</th><td>11,600</td><td>82%</td><td>56%</td><td>61%</td><td>53%</td></tr><tr><th scope='row'>Netflix</th><td>11,600</td><td>38%</td><td>51%</td><td>36%</td><td>51%</td></tr><tr><th scope='row'>Spotify</th><td>11,600</td><td>64%</td><td>49%</td><td>34%</td><td>52%</td></tr></tbody></table></div>
+<tbody><tr><th scope='row'>Apple Music</th><td>11,800</td><td>82%</td><td>56%</td><td>61%</td><td>53%</td></tr><tr><th scope='row'>Netflix</th><td>11,800</td><td>38%</td><td>51%</td><td>36%</td><td>51%</td></tr><tr><th scope='row'>Spotify</th><td>11,800</td><td>64%</td><td>49%</td><td>34%</td><td>52%</td></tr></tbody></table></div>
 
 <h2>6. The earlier test on Reddit posts</h2>
 <p>Before the live version, the same comparison was run on 200 archived Reddit posts, sampled so that

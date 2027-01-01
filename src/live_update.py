@@ -19,7 +19,10 @@ What it does, per brand in config/brands.json:
    not). Labels are cached in data/live/gemini_labels.csv. When the daily
    request budget or the free quota runs out, the rest stay "pending" and are
    labelled on the next run.
-5. Drops posts older than KEEP_DAYS.
+5. Drops posts older than KEEP_DAYS, and YouTube rows older than YOUTUBE_KEEP_DAYS.
+6. Never saves the wording of YouTube comments. YouTube allows comment text to
+   be stored for 30 days, and everything saved here stays in the public git
+   history for good. The text is used for labelling, then left out of the file.
 """
 from __future__ import annotations
 
@@ -47,6 +50,7 @@ STATUS_PATH = LIVE_DIR / "status.json"
 
 SAMPLE_PER_DAY = 200
 KEEP_DAYS = 90
+YOUTUBE_KEEP_DAYS = 30
 BATCH_SIZE = 20
 MAX_REQUESTS_PER_RUN = 300        # stays well inside the free tier's daily limit
 MIN_SECONDS_BETWEEN_CALLS = 4.5   # free tier allows about 15 requests a minute
@@ -113,6 +117,8 @@ def update_counts(prepared: dict[str, pd.DataFrame]) -> pd.DataFrame:
 def merge_sample(brand: str, fresh: pd.DataFrame) -> pd.DataFrame:
     path = LIVE_DIR / brand / "posts.csv"
     old = pd.read_csv(path, dtype={"id": str}) if path.exists() else pd.DataFrame(columns=POST_COLUMNS)
+    # A YouTube comment that was never labelled has no saved text: take it again if it was collected again.
+    old = old[~((old["platform"] == "youtube") & (old["sentiment_label"] == "pending"))]
     both = pd.concat([old, fresh.reindex(columns=POST_COLUMNS)], ignore_index=True)
     both = both.drop_duplicates("id", keep="first")       # keep existing labels
     both["_rank"] = both["id"].map(stable_rank)
@@ -122,6 +128,8 @@ def merge_sample(brand: str, fresh: pd.DataFrame) -> pd.DataFrame:
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     both = both[(both["created_date"] >= cutoff) & (both["created_date"] <= today)]   # no made-up future dates
+    yt_cutoff = (datetime.now(timezone.utc) - timedelta(days=YOUTUBE_KEEP_DAYS)).strftime("%Y-%m-%d")
+    both = both[(both["platform"] != "youtube") | (both["created_date"] >= yt_cutoff)]
     both["sentiment_label"] = both["sentiment_label"].fillna("pending")
     both["sentiment_source"] = both["sentiment_source"].fillna("pending")
     return both.sort_values(["created_date", "id"]).reset_index(drop=True)
@@ -203,7 +211,7 @@ def load_cache() -> pd.DataFrame:
 def label_pending(samples: dict[str, pd.DataFrame], max_requests: int,
                   batch_size: int = BATCH_SIZE) -> tuple[int, str]:
     cache = load_cache()
-    todo = {b: d[~d["id"].isin(cache["id"])] for b, d in samples.items()}
+    todo = {b: d[~d["id"].isin(cache["id"]) & d["text"].notna()] for b, d in samples.items()}
     if sum(len(d) for d in todo.values()) == 0:
         return 0, "nothing to label"
     # Newest day first, taking brands in turn, so that if the quota runs out
@@ -273,6 +281,10 @@ def apply_labels(samples: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     return out
 
 
+def without_youtube_text(d: pd.DataFrame) -> pd.DataFrame:
+    return d.assign(text=d["text"].mask(d["platform"] == "youtube"))
+
+
 # ---------------------------------------------------------------- main
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -303,7 +315,7 @@ def main() -> None:
               "labelled_this_run": labelled, "labelling_note": note, "brands": {}}
     for b, d in samples.items():
         (LIVE_DIR / b).mkdir(parents=True, exist_ok=True)
-        d.to_csv(LIVE_DIR / b / "posts.csv", index=False, encoding="utf-8")
+        without_youtube_text(d).to_csv(LIVE_DIR / b / "posts.csv", index=False, encoding="utf-8")
         pending = int((d["sentiment_label"] == "pending").sum())
         opinions = int((d["is_opinion"] == True).sum())  # noqa: E712
         status["brands"][b] = {"sampled": len(d), "pending": pending, "opinions": opinions,

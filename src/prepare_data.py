@@ -54,11 +54,14 @@ _HANDLE_RE = re.compile(r"(?<![\w.])@[A-Za-z0-9_.-]{2,}")
 _EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 _SOCIAL_LABEL_RE = re.compile(r"\b(IG|Insta|Instagram|TikTok|Twitter|Twitch|Snapchat|Snap)\s*:\s*@?[A-Za-z0-9_.]{2,}", re.IGNORECASE)
 _PROFILE_URL_RE = re.compile(r"\b(instagram\.com|tiktok\.com|twitter\.com|x\.com|twitch\.tv)/@?[A-Za-z0-9_.]+", re.IGNORECASE)
+# International (+880 1712 345678), local starting with 0 (01712-345678) or North American (555-123-4567)
+_PHONE_RE = re.compile(r"(?<![\w.,/=-])(?:\+\d[\d ().-]{7,14}\d|0\d{2,4}[ -]?\d{3}[ -]?\d{3,4}|\(?[2-9]\d{2}\)?[ .-]\d{3}[ .-]\d{4})(?![\w-])")
 _INVITE_RE = re.compile(r"[^\s]+ (has invited you)")   # Spotify Blend invitations name the sender
 
 
 def mask_identifiers(text: str) -> str:
     text = _EMAIL_RE.sub("[email]", text)
+    text = _PHONE_RE.sub("[phone]", text)
     text = _PROFILE_URL_RE.sub(r"\1/[user]", text)
     text = _SOCIAL_LABEL_RE.sub(r"\1: [user]", text)
     text = _INVITE_RE.sub(r"[user] \1", text)

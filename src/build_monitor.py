@@ -253,7 +253,8 @@ def briefs(frames: dict[str, pd.DataFrame], use_ai: bool) -> dict:
             wk, bf = o[o["created_date"] >= cut], o[(o["created_date"] < cut) & (o["created_date"] >= before_cut)]
             if len(wk) < 20:
                 continue
-            sample = wk.assign(r=wk["id"].map(lambda i: hashlib.sha256(i.encode()).hexdigest())).sort_values("r").head(80)
+            worded = wk[wk["text"].notna()]           # the text of YouTube comments is not saved
+            sample = worded.assign(r=worded["id"].map(lambda i: hashlib.sha256(i.encode()).hexdigest())).sort_values("r").head(80)
             prompt = BRIEF_PROMPT.format(topic=name, this_week=aspect_counts(wk), before=aspect_counts(bf),
                                          posts="\n".join(f"- [{r.sentiment_label}] {str(r.text)[:280]}" for r in sample.itertuples()))
             try:
